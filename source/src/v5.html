@@ -1761,6 +1761,16 @@ html.a-motion .smw.ill .dk{stroke-dashoffset:0;animation:none!important}html.a-m
   #problem .pvc{transition:none}
 }
 
+/* v20 — external profiles */
+.a-prof{margin:22px 0 4px;display:flex;flex-direction:column;gap:10px}
+.a-prof-h{font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+.a-prof-l{display:flex;flex-wrap:wrap;gap:8px}
+.a-prof-l a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;font-size:13.5px;line-height:1.2;color:var(--ink);border:1px solid var(--line);background:linear-gradient(180deg,color-mix(in srgb,var(--ink) 7%,transparent),color-mix(in srgb,var(--ink) 2%,transparent));transition:border-color .3s,color .3s,box-shadow .3s}
+.a-prof-l a::after{content:"↗";font-size:11px;opacity:.6}
+.a-prof-l a:hover{color:var(--acc);border-color:color-mix(in srgb,var(--acc) 55%,transparent);box-shadow:0 0 18px color-mix(in srgb,var(--acc) 22%,transparent)}
+.fcontact a.fprof{font-size:13.5px;opacity:.7}
+@media (max-width:760px){.a-prof-l a{font-size:13px;padding:7px 12px}}
+
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
 </head>
@@ -1876,6 +1886,7 @@ html.a-motion .smw.ill .dk{stroke-dashoffset:0;animation:none!important}html.a-m
         <h2 class="h2 rv" data-i18n="aH"></h2>
         <p class="lead rv" data-i18n="aP"></p>
         <ul class="a-points rv"><li><span data-i18n="c1"></span></li><li><span data-i18n="c2"></span></li></ul>
+        <div class="a-prof rv"><span class="a-prof-h" data-i18n="aProf"></span><div class="a-prof-l"><a href="https://www.linkedin.com/in/ilana-unger-7841a62a3/" target="_blank" rel="me noopener"><span data-i18n="prLi"></span></a><a href="https://aic.org.il/lawyers/adv-ilana-unger/" target="_blank" rel="me noopener"><span data-i18n="prAic"></span></a><a href="https://pravoisrael.us/team/ilana-unger-2/" target="_blank" rel="me noopener"><span data-i18n="prPr"></span></a></div></div>
         <div class="cta-row rv" style="justify-content:flex-start">
           <a href="#contact" data-cm class="btn btn-p"><span data-i18n="aCta"></span></a>
           <button class="btn btn-g" data-film><i class="play"></i><span data-i18n="heroVid"></span></button>
@@ -2001,7 +2012,7 @@ html.a-motion .smw.ill .dk{stroke-dashoffset:0;animation:none!important}html.a-m
     <div class="fbrand"><a href="#top" class="logo"><b data-i18n="logo"></b><small data-i18n="logoSub"></small></a>
       <p class="fdisc" data-i18n="disc"></p><p class="lic" data-i18n="fLic"></p></div>
     <nav class="flinks" aria-label="Legal"><h6 data-i18n="fLegalH"></h6><button data-legal="privacy" data-i18n="fPriv"></button><button data-legal="cookies" data-i18n="fCookP"></button><button data-cookie-settings data-i18n="fCook"></button><button data-legal="accessibility" data-i18n="fAcc"></button><button data-legal="terms" data-i18n="fTerms"></button></nav>
-    <div class="fcontact"><h6 data-i18n="fContH"></h6><a href="https://wa.me/972528445721" target="_blank" rel="noopener" data-wa>WhatsApp</a><a href="tel:+972528445721" class="ltr">052-8445721</a><a href="mailto:ilana.unger.law@gmail.com" class="ltr">ilana.unger.law@gmail.com</a><a href="https://instagram.com/ilana.unger.law" target="_blank" rel="noopener" class="ltr">@ilana.unger.law</a></div>
+    <div class="fcontact"><h6 data-i18n="fContH"></h6><a href="https://wa.me/972528445721" target="_blank" rel="noopener" data-wa>WhatsApp</a><a href="tel:+972528445721" class="ltr">052-8445721</a><a href="mailto:ilana.unger.law@gmail.com" class="ltr">ilana.unger.law@gmail.com</a><a href="https://instagram.com/ilana.unger.law" target="_blank" rel="noopener" class="ltr">@ilana.unger.law</a><a href="https://www.linkedin.com/in/ilana-unger-7841a62a3/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prLi"></span></a><a href="https://aic.org.il/lawyers/adv-ilana-unger/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prAic"></span></a><a href="https://pravoisrael.us/team/ilana-unger-2/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prPr"></span></a></div>
     <div class="fbot"><span>© 2026 Ilana Unger Law Office</span><span data-i18n="fRights"></span></div>
   </div>
 </footer>

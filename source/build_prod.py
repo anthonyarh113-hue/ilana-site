@@ -308,6 +308,7 @@ for s in SERVICES:
  <p>{D["disc"]}</p><p class="lic">{D["fLic"]}</p>
  <nav><a href="{PATH[l]}#privacy">{u["priv"]}</a><a href="{PATH[l]}#cookies">{u["cook"]}</a><a href="{PATH[l]}#accessibility">{u["acc"]}</a><a href="{PATH[l]}#terms">{u["terms"]}</a></nav>
  <p>© {datetime.date.today().year} Ilana Unger Law Office &ensp; <a href="tel:{CFG["phone_intl"]}" dir="ltr">{CFG["phone_local"]}</a> &ensp; <a href="mailto:{CFG["email"]}">{CFG["email"]}</a></p>
+ <nav class="prof">{''.join(f'<a href="{u}" target="_blank" rel="me noopener">{n}</a>' for n,u in zip(('LinkedIn','AIC','Pravo Israel'),CFG['same_as'][1:4]))}</nav>
 </div></footer>
 {svc_modal(l, d['h1'])}
 </body></html>'''
@@ -345,7 +346,7 @@ L.append('> Israeli lawyer (member of the Israel Bar Association) who represents
          'the graduated procedure (הליך מדורג / ступенчатая процедура) for married spouses, status for common-law partners '
          '(ידועים בציבור), Population and Immigration Authority (Ministry of Interior) interviews, appeals against refusals, '
          'complex status cases, and lasting powers of attorney / guardianship. Works in Hebrew, Russian and English, with clients across Israel.\n')
-L.append(f'- Phone / WhatsApp: {CFG["phone_intl"]} ({CFG["phone_local"]})\n- E-mail: {CFG["email"]}\n- Instagram: {CFG["same_as"][0]}\n- Languages: Hebrew, Russian, English\n- Area served: all of Israel (in person, phone or video)\n- First consultation: {CFG["first_consult_en"]}\n')
+L.append(f'- Phone / WhatsApp: {CFG["phone_intl"]} ({CFG["phone_local"]})\n- E-mail: {CFG["email"]}\n- Instagram: {CFG["same_as"][0]}\n- LinkedIn: {CFG["same_as"][1]}\n- Profile at the Israeli Association for International Couples (AIC): {CFG["same_as"][2]}\n- Profile at Pravo Israel law firm: {CFG["same_as"][3]}\n- Languages: Hebrew, Russian, English\n- Area served: all of Israel (in person, phone or video)\n- First consultation: {CFG["first_consult_en"]}\n')
 L.append('\n## Main pages\n')
 for l, n in (('he', 'Hebrew'), ('ru', 'Russian'), ('en', 'English')):
     L.append(f'- [{NAME[l]} — {n} home]({URL}{PATH[l]}): {SEO[l]["desc"]}\n')

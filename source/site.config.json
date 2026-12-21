@@ -4,7 +4,10 @@
   "phone_local": "052-8445721",
   "email": "ilana.unger.law@gmail.com",
   "same_as": [
-    "https://www.instagram.com/ilana.unger.law/"
+    "https://www.instagram.com/ilana.unger.law/",
+    "https://www.linkedin.com/in/ilana-unger-7841a62a3/",
+    "https://aic.org.il/lawyers/adv-ilana-unger/",
+    "https://pravoisrael.us/team/ilana-unger-2/"
   ],
   "address": {
     "streetAddress": "",
@@ -22,5 +25,19 @@
   "google_site_verification": "",
   "bing_site_verification": "",
   "yandex_verification": "",
-  "indexnow_key": "dbd71db2aa9c1d315a877222384cc25e"
+  "indexnow_key": "dbd71db2aa9c1d315a877222384cc25e",
+  "profiles": [
+    {
+      "key": "prLi",
+      "url": "https://www.linkedin.com/in/ilana-unger-7841a62a3/"
+    },
+    {
+      "key": "prAic",
+      "url": "https://aic.org.il/lawyers/adv-ilana-unger/"
+    },
+    {
+      "key": "prPr",
+      "url": "https://pravoisrael.us/team/ilana-unger-2/"
+    }
+  ]
 }
