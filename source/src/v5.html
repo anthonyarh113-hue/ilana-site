@@ -1771,6 +1771,23 @@ html.a-motion .smw.ill .dk{stroke-dashoffset:0;animation:none!important}html.a-m
 .fcontact a.fprof{font-size:13.5px;opacity:.7}
 @media (max-width:760px){.a-prof-l a{font-size:13px;padding:7px 12px}}
 
+/* v20b — hero H1 is the keyword line; guide hub on home */
+h1.eyebrow{margin:0;font-weight:inherit;line-height:inherit}
+.guide .g-head{display:flex;flex-direction:column;gap:12px;max-width:760px;margin-bottom:34px}
+.glist{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.glist a{display:flex;flex-direction:column;gap:8px;height:100%;padding:20px 22px;border-radius:20px;text-decoration:none;color:var(--ink);border:1px solid var(--line);background:linear-gradient(165deg,color-mix(in srgb,var(--ink) 8%,transparent),color-mix(in srgb,var(--ink) 2%,transparent));transition:border-color .35s,box-shadow .35s,transform .35s var(--ease,ease)}
+.glist b{font-family:var(--serif);font-weight:400;font-size:21px;line-height:1.2;display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+html[lang=he] .glist b{font-weight:500}
+.glist b::after{content:"→";font-family:var(--sans);font-size:15px;color:var(--acc);transition:transform .35s}
+html[dir=rtl] .glist b::after{content:"←"}
+.glist small{font-size:14px;line-height:1.5;color:var(--mut)}
+.glist a:hover{border-color:rgba(var(--acc-rgb),.55);box-shadow:0 0 34px -10px rgba(var(--acc-rgb),.5);transform:translateY(-2px)}
+.glist a:hover b::after{transform:translateX(4px)}
+html[dir=rtl] .glist a:hover b::after{transform:translateX(-4px)}
+.glist li:first-child{grid-column:span 2}
+.glist li:first-child a{border-color:rgba(var(--acc-rgb),.45)}
+@media (max-width:760px){.glist{grid-template-columns:1fr}.glist li:first-child{grid-column:auto}.glist b{font-size:19px}}
+
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
 </head>
@@ -1826,8 +1843,8 @@ html.a-motion .smw.ill .dk{stroke-dashoffset:0;animation:none!important}html.a-m
   <section class="hero" id="hero">
     <div class="sdeco" aria-hidden="true"><i class="dl"></i><i class="dc c1"></i><i class="dc c2"></i></div>
     <div class="wrap hero-c">
-      <span class="eyebrow" data-i18n="heroEye"></span>
-      <h1 class="h1" data-i18n="heroH"></h1>
+      <h1 class="eyebrow" data-i18n="heroEye"></h1>
+      <p class="h1" data-i18n="heroH"></p>
       <p class="lead" data-i18n="heroSub"></p>
       <div class="cta-row">
         <a href="#contact" data-cm class="btn btn-p" data-track="cta_hero"><span data-i18n="heroCta"></span></a>
@@ -1954,6 +1971,11 @@ html.a-motion .smw.ill .dk{stroke-dashoffset:0;animation:none!important}html.a-m
     <div class="rev-dots" id="revDots"></div>
     <p class="rev-foot"><svg width="15" height="15" fill="currentColor"><use href="#i-fb"/></svg><span data-i18n="rFoot"></span></p>
     <p class="rev-note" data-i18n="revNote"></p>
+  </section>
+
+  <section class="sec guide" id="guide">
+    <div class="sword" data-i18n="w_guide" aria-hidden="true"></div><div class="sdeco" aria-hidden="true"><i class="dl"></i><i class="dc c1"></i><i class="dc c2"></i></div>
+    <div class="wrap">{{GUIDES}}</div>
   </section>
 
   <section class="sec faq" id="faq">

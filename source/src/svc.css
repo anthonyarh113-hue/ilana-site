@@ -77,3 +77,26 @@ html[data-theme=day] .sm-box input:not([type=checkbox]){background:rgba(255,255,
 .sm-box .ok{padding:16px;border-radius:14px;background:rgba(var(--acc-rgb),.14);color:var(--ink)}
 .hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}
 .sm-ovl[hidden]{display:none}
+/* v20 — guide hub: key facts, tables, sources */
+.kf{margin-top:30px;padding:22px 24px;border-radius:20px;background:var(--card);border:1px solid rgba(var(--acc-rgb),.35);box-shadow:0 24px 60px -34px rgba(0,0,0,.6)}
+.kf h2{font-size:13px;font-family:var(--sans);font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+html[lang=he] .kf h2{letter-spacing:.04em;font-size:14px}
+.kf ul{list-style:none;display:grid;gap:10px;padding:0}
+.kf li{position:relative;padding-inline-start:22px;color:var(--ink);font-size:16px;line-height:1.5}
+.kf li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:10px;height:2px;border-radius:2px;background:linear-gradient(90deg,var(--acc),transparent)}
+html[dir=rtl] .kf li::before{background:linear-gradient(270deg,var(--acc),transparent)}
+section table{width:100%;border-collapse:separate;border-spacing:0;margin:6px 0 16px;font-size:15.5px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+section th,section td{padding:12px 14px;text-align:start;border-bottom:1px solid var(--line);vertical-align:top}
+section th{font-weight:600;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+html[lang=he] section th{letter-spacing:0;font-size:14px}
+section td{color:var(--mut)}section td:first-child{color:var(--ink)}
+section tr:last-child td{border-bottom:0}
+section a{color:var(--acc);text-decoration:underline;text-decoration-color:rgba(var(--acc-rgb),.4);text-underline-offset:3px}
+section a:hover{text-decoration-color:var(--acc)}
+.src ul{list-style:none;padding:0}.src li{font-size:15px}
+.src a{text-decoration:none;border-bottom:1px solid rgba(var(--acc-rgb),.35)}
+.others+.others{margin-top:34px}
+@media (max-width:640px){section table{font-size:14px}section th,section td{padding:10px}.kf{padding:18px}}
+
+h1{font-size:clamp(30px,3.7vw,48px);line-height:1.1;text-wrap:balance}
+@media (max-width:640px){h1{font-size:clamp(27px,7.4vw,32px)}}

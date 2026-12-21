@@ -1,37 +1,52 @@
 # Ilana Unger — full service information
 
-## Graduated procedure for married spouses (en)
+## Graduated Procedure: Guide for Spouses (en)
 URL: https://ilanaungerlaw.com/en/graduated-procedure-spouses/
 
-Married to an Israeli citizen, with a spouse who is not Israeli? The road to status runs through the Population and Immigration Authority’s graduated procedure — several years of renewable visas and checks that the relationship is genuine. I guide couples through every stage.
+Married to an Israeli citizen, and your spouse isn’t Israeli? The route to status runs through the graduated procedure (hahalich hamedurag) of the Population and Immigration Authority: about four and a half years of temporary permits, interviews and relationship checks, ending in citizenship or permanent residency. The graduated procedure is my specialisation — here is everything that matters under the updated rules.
 
 ### What the graduated procedure is
-It is the process through which a foreign spouse gains status in Israel step by step. Usually a temporary B/1 visa with a work permit comes first, then temporary residency (A/5) with an Israeli ID and social rights, and finally citizenship. At each stage the Authority checks that the marriage is genuine and that the couple’s centre of life is in Israel.
+It is the route by which a foreign spouse of an Israeli citizen receives status step by step. Throughout, the Authority checks three things: that the relationship is genuine and exclusive, that the couple lives together with their centre of life in Israel, and that there is no criminal or security bar. Married couples fall under procedure 5.2.0008; unmarried and same-sex couples under procedure 5.2.0009 — see common-law partner status.
 
-### How long it takes
-The procedure takes several years. Exact stages and timeframes are set by the Authority’s procedures, which are updated from time to time, and depend on your circumstances — for example whether the Israeli spouse is a citizen or a permanent resident. At the consultation we map out a realistic timeline for your case.
+### Stages and timeline
+StageStatusLengthFiling and reviewB/1 — stay and workup to ~6 monthsApprovalA/5 — temporary residencyfirst yearRenewalsA/5up to 2 years eachEndcitizenship or permanent residencyafter 4 years in A/5Since July 2026 a renewal can be granted for two years instead of one — at the Authority’s discretion. Full detail: graduated procedure stages and timeline.
 
-### Documents usually required
-IDs and valid passports of both spouses
-Marriage certificate and proof of its registration
-Birth certificates and civil-status documents — often apostilled with a notarised translation
-Police clearance from the country of origin
-Evidence of a shared life: lease, joint accounts, photos, correspondence
-The exact list depends on the country and the stage — this is where small mistakes cause long delays.
+### How to apply
+If the foreign spouse is already in Israel, the application is filed online on gov.il by the Israeli spouse or by a lawyer representing you. If the couple is abroad, both attend an Israeli mission and file online after entering Israel. Once the file is open an interview is set, and missing documents may be requested: you have 45 days, extendable by up to 45 more. Otherwise the file is closed.
+
+### Documents required
+Among others: form Ash/6, a foreign passport valid for at least two years, birth certificate, a recent personal-status certificate (under six months old), marriage certificate, a police clearance for every applicant over 14, an explanatory letter and affidavits, and proof of the relationship and shared residence for at least the past year. Full list and common mistakes: graduated procedure documents.
+
+### The interview
+The interview tests whether the relationship is genuine and exclusive and whether you live together. Spouses are usually interviewed separately and their answers compared, and interviews are repeated before renewals. How to prepare: Ministry of Interior interview preparation.
+
+### The end: citizenship or permanent residency
+After four years in A/5 you can apply to end the procedure. For citizenship you need, among other things, to have lived in Israel for 3 of the 4 years, including the last two consecutively, and to make a declaration of loyalty. More: citizenship after the graduated procedure.
+
+### When something goes wrong
+A refusal — appealing a Ministry of Interior refusal
+Separation, death or violence — when the graduated procedure stops
+The foreign spouse’s children — children in the graduated procedure
+A missed renewal date — renewing your permit
+
 
 ### How I help
-An initial review of your situation and its risks
-A complete, well-prepared document file
-Preparation for the Ministry of Interior interview — for each spouse
-Tracking renewal dates and correspondence with the Authority
-Handling requests for documents and refusals, including appeals
+An early review of your circumstances and risks — before filing
+A complete, orderly file so it isn’t closed over missing documents
+Interview preparation for each spouse
+Tracking renewal dates through to the end
+Handling requests, refusals and appeals
+Consultations in English, Hebrew and Russian, across Israel.
 
+**How long does the graduated procedure take for married couples?** About four and a half years: up to about six months on a B/1 permit while the application is reviewed, then 4 years of A/5 temporary residency. After that you can apply for citizenship or permanent residency.
 
-**Do we have to live in Israel during the procedure?** Yes. One condition is that the couple’s centre of life is in Israel, and the Authority checks this throughout.
+**Can the foreign spouse work during the procedure?** Yes. The B/1 permit granted during review allows stay and work, and in A/5 status the spouse receives an Israeli ID card as a temporary resident.
 
-**What happens if we separate mid-way?** The procedure is usually stopped. In some cases — for example with joint children or after a substantial part of the procedure — status may be requested on humanitarian grounds.
+**Do we have to live in Israel during the procedure?** Yes. The couple’s centre of life must be in Israel, and this is checked at every renewal. For citizenship at the end you also need to have lived in Israel for 3 of the 4 A/5 years.
 
-**Can the foreign spouse work at the start?** In most cases the first visa includes a work permit. It is worth checking which visa was actually issued.
+**What changed in the graduated procedure in July 2026?** The Authority updated procedure 5.2.0008: after the first year, renewals can be granted for up to two years each, and in exceptional cases a file can be opened without one document that cannot be obtained, if real efforts are shown. The overall length did not change.
+
+**Do I need a lawyer for the graduated procedure?** It isn’t mandatory, but mistakes in documents, the interview or renewal dates cause delays and refusals. A lawyer can file on your behalf and handle all correspondence with the Authority.
 
 ## Status for common-law partners (en)
 URL: https://ilanaungerlaw.com/en/common-law-partners-status/
@@ -49,7 +64,7 @@ That there is no criminal or other bar
 Strong evidence includes a joint lease, accounts in both names, photos over time, correspondence and letters from family and friends.
 
 ### How it differs from marriage
-The common-law procedure is usually longer and more often ends in permanent residency rather than direct citizenship. If you are considering marriage, check in advance how it would affect your procedure.
+For common-law partners the procedure is longer: if the Israeli partner is a citizen, 3 years on B/1 and 4 years on A/5 — 7 years in total, ending in permanent residency. For married couples it takes about four and a half years. Full table: graduated procedure stages and timeline.
 
 ### How I help
 Assessing whether there are grounds and what is missing
@@ -60,7 +75,7 @@ Guidance through renewals, document requests and refusals
 
 **Can same-sex couples apply?** Yes. The procedure covers same-sex couples, married or not.
 
-**How long must we live together before applying?** There is no single magic number — the Authority weighs all evidence of a stable relationship. We review your evidence at the consultation.
+**How long must we live together before applying?** The procedure sets no minimum relationship length, but requires proof of a genuine relationship and shared residence for at least the past year.
 
 **Can we apply if my partner is in Israel without a visa?** This is a sensitive situation that needs careful review before any filing. Contact me before approaching the Authority.
 
@@ -95,6 +110,8 @@ Support after the interview — including responding to requests or a refusal
 
 **What happens after the interview?** The Authority decides, sometimes after requesting more documents. If a refusal arrives, there are deadlines for objecting or appealing.
 
+**Is there an interview at renewals too?** Yes. Under the graduated-procedure rules, every permit renewal is preceded by an interview and fresh checks.
+
 ## Appealing a Ministry of Interior refusal (en)
 URL: https://ilanaungerlaw.com/en/appeal-refusal/
 
@@ -110,7 +127,7 @@ Choose the route: a request for reconsideration, an objection, or an appeal to t
 Appeals against Population Authority decisions on entry and status go to the Appeals Tribunal. A strong appeal rests on the facts, new evidence where available, and the relevant procedures and case law. In some cases a further petition to the administrative court is possible.
 
 ### Deadlines
-Every step has a time limit, usually stated in the decision letter. Missing it can close the door on an appeal — so send me the decision as early as possible.
+A graduated-procedure decision can be challenged by an internal appeal under procedure 1.6.0001 within 21 days, or before the Appeals Tribunal under section 13C3 of the Entry into Israel Law. A new application can usually be filed only a year after the last decision, unless circumstances have changed significantly. A missed deadline can close the door — send me the decision straight away.
 
 ### How I help
 Analysing the reasons and giving an honest view of the prospects
@@ -177,38 +194,244 @@ Clear explanations for your family, in their language
 
 **Is it valid if I don’t speak Hebrew?** Yes. What matters is that you understand it — so I explain it in your language.
 
-## Ступенчатая процедура для супругов (ru)
+## Graduated Procedure: Stages and Timeline (en)
+URL: https://ilanaungerlaw.com/en/graduated-procedure-stages-timeline/
+
+The graduated procedure takes several years, and the length depends mainly on whether you are married or living together without marriage. Here are the stages and how long each lasts under the procedures updated in July 2026.
+
+### Married couples (procedure 5.2.0008)
+While the application is reviewed, the foreign spouse receives a B/1 stay-and-work permit, usually for up to six months. After approval, a first A/5 temporary residency permit is issued for one year, and from the second year renewals of up to two years each. That makes 4 years in A/5, after which you can apply for citizenship or permanent residency.
+
+### Common-law and same-sex couples (procedure 5.2.0009)
+SituationB/1A/5TotalIsraeli partner is a citizen3 years4 years7 yearsIsraeli partner is a permanent resident4 years5 years9 yearsEl Salvador marriage2 years4 years6 yearsSame-sex marriage—4 years4 yearsUnder this procedure the end result is permanent residency. The regional manager may shorten the periods in special cases.
+
+### What B/1 and A/5 mean
+B/1 — a temporary stay-and-work permit, without an Israeli ID card.
+A/5 — temporary residency: an ID card as a temporary resident and, as a rule, National Insurance and health insurance rights.
+
+
+### What is checked at each stage
+Before every renewal there is an interview and a fresh check of the relationship’s genuineness and exclusivity, shared residence and any criminal or security bar. You also need a foreign passport valid for at least two years. Filing dates: renewing your permit in the graduated procedure.
+
+### What can slow the procedure down
+Missing or unauthenticated documents when the file is opened
+A late renewal application
+Inconsistencies at the interview leading to further checks
+Long stays abroad that raise questions about your centre of life
+
+
+**How long does the graduated procedure take in Israel?** For married spouses about four and a half years (up to six months on B/1 and 4 years on A/5). For common-law partners of a citizen, 7 years (3 years B/1 and 4 years A/5).
+
+**Can the graduated procedure be shortened?** Under the common-law procedure the regional manager may shorten the periods in special cases. Usually the procedure runs its full length.
+
+**How long is each permit valid?** The first permit is for one year. Since the July 2026 update, later renewals can be granted for up to two years each, at the Authority’s discretion.
+
+**What is the difference between B/1 and A/5?** B/1 is a temporary stay-and-work permit. A/5 is temporary residency with an Israeli temporary-resident ID card.
+
+## Graduated Procedure Documents: Full Checklist (en)
+URL: https://ilanaungerlaw.com/en/graduated-procedure-documents/
+
+Most delays in the graduated procedure start with documents: a certificate that is too old, a missing apostille or translation, or thin proof of shared life. Here is the checklist under the updated procedures, with the points where people trip up most often.
+
+### Core documents
+Application form Ash/6
+Two recent passport photos of each partner
+The Israeli partner’s ID card
+A foreign passport valid for at least two years
+Birth certificate, and name-change documents if relevant
+A personal-status certificate issued in the last six months (an affidavit if the country issues none)
+Marriage certificate (for spouses)
+A police clearance for every applicant over 14
+
+
+### Proof of the relationship and shared life
+You need an explanatory letter signed by both partners about the relationship and your life together, affidavits, and proof of shared residence for at least the past year: a joint lease, bills in both names, a bank account, letters from relatives, photos over time. Varied evidence over a long period persuades more than a pile of photos from one event.
+
+### Apostille and translation
+Foreign personal-status documents usually need authentication (apostille or consular legalisation) and a notarised translation. An unauthenticated document is one of the most common reasons for a request for more documents.
+
+### Children joining
+Minor children of the foreign partner need a birth certificate, passport and the other parent’s position. Conditions: children in the graduated procedure.
+
+### If a document is missing
+The Authority sends a list of what is missing. If it isn’t supplied within 45 days the file is cancelled; the team head may extend by up to 45 more days. Since July 2026, in exceptional cases the branch manager may allow a file to open without one document, if you have shown real efforts to obtain it and official confirmation that it can’t be obtained. It must still be produced before the procedure ends.
+
+### Common mistakes
+A personal-status certificate older than six months
+A passport valid for less than two years
+A translation without notarisation
+An explanatory letter too vague, or inconsistent with what is said at the interview
+Evidence only from the months just before filing
+
+
+**What documents are needed for the graduated procedure?** Among others: form Ash/6, a foreign passport valid for two years, birth certificate, a recent personal-status certificate, marriage certificate, police clearance, an explanatory letter and affidavits, and proof of shared residence for the past year.
+
+**How long do I have to supply missing documents?** 45 days from receiving the list, extendable by up to 45 more days. Otherwise the file is cancelled.
+
+**Do foreign documents need an apostille?** Usually yes: foreign personal-status documents need authentication (apostille or consular legalisation) and a notarised translation.
+
+**What if a document cannot be obtained from my home country?** Since July 2026, in exceptional cases a file can be opened without one document if you show real efforts and official confirmation that it cannot be obtained. Check this with a lawyer before filing.
+
+## Renewing Your Permit in the Graduated Procedure (en)
+URL: https://ilanaungerlaw.com/en/graduated-procedure-permit-renewal/
+
+In the graduated procedure the foreign partner’s permit is renewed several times, and before each renewal the Authority re-checks the relationship. Filing late is one of the most expensive mistakes. Here is what you need to know.
+
+### When to file
+The renewal application is filed online three months before the permit expires. Put the date in your calendar as soon as you receive a new permit.
+
+### If you are late
+An application filed more than 180 days after the permit expired is closed automatically, without notice. That can mean the procedure stops and you are left without status. If you are already late, speak to a lawyer immediately, before taking any other step.
+
+### What the renewal checks
+That the relationship is still genuine and exclusive
+That you still live together with your centre of life in Israel
+That no new criminal or security bar has arisen
+That circumstances have not changed
+A foreign passport valid for at least two years
+There is usually an interview too. How to prepare: interview preparation.
+
+### How long a renewal lasts
+The first permit is for one year. Since the July 2026 update, later renewals can be granted for up to two years — at the Authority’s discretion, not automatically. Under the common-law procedure, if a decision can’t be made on the day, the permit is extended by six months pending the decision.
+
+### Travelling abroad during the procedure
+Short trips are a normal part of life, but long stays abroad can raise questions about your centre of life. For married spouses they also affect the citizenship condition: 3 of the 4 A/5 years in Israel, including the last two consecutively.
+
+**When should I file a renewal in the graduated procedure?** Three months before the permit expires, online.
+
+**What if my permit expired and I didn’t file a renewal?** An application filed more than 180 days after expiry is closed automatically. Even a short delay is risky — speak to a lawyer straight away.
+
+**Is there an interview at every renewal?** Under the procedures, every renewal is preceded by an interview and a fresh check of the relationship, shared residence and any bar.
+
+**Can a renewal be granted for two years?** Yes, since July 2026 renewals after the first year can be granted for up to two years, at the Authority’s discretion.
+
+## Citizenship After the Graduated Procedure (en)
+URL: https://ilanaungerlaw.com/en/citizenship-after-graduated-procedure/
+
+After years of renewals comes the final stage — applying to end the graduated procedure. There are conditions and deadlines here too, and married spouses choose between citizenship and permanent residency.
+
+### Married couples
+After four years in A/5 you can apply to end the procedure; the Israeli spouse must notify the Authority three months beforehand. The couple chooses between citizenship and permanent residency.
+
+### Citizenship conditions
+Living in Israel for 3 of the 4 A/5 years, including the last two consecutively
+Meeting the conditions of section 7 of the Citizenship Law
+A declaration of loyalty
+Before a decision, the relationship, shared residence and any bar are checked again. Since July 2026 a deputy branch manager can also approve citizenship applications.
+
+### Common-law and same-sex couples
+At the end of procedure 5.2.0009 you apply for permanent residency at the office holding your file, and both partners attend in person. If the conditions aren’t yet met, the office manager may extend A/5 for one more year.
+
+### What can cause delays at this stage
+Long stays abroad that break the residence condition for citizenship
+An unreported change in personal status
+A criminal or security bar coming to light
+
+
+**When do you get citizenship in the graduated procedure?** Married spouses can apply for citizenship after 4 years in A/5 if they lived in Israel for 3 of the 4 years, including the last two consecutively, and meet the other conditions.
+
+**Do common-law partners get citizenship at the end?** Under procedure 5.2.0009 the end result is permanent residency. Citizenship is not part of that procedure.
+
+**What is the difference between citizenship and permanent residency?** A citizen gets an Israeli passport and the right to vote in Knesset elections. A permanent resident lives and works in Israel with most rights, but without an Israeli passport or a Knesset vote.
+
+**Do we need to give notice before ending the procedure?** Yes. For married couples the Israeli spouse notifies the Authority three months before applying to end the procedure.
+
+## Children of the Foreign Partner in the Procedure (en)
+URL: https://ilanaungerlaw.com/en/children-graduated-procedure/
+
+If the foreign partner has children from a previous relationship, they can join the procedure — but there are extra conditions, the most important being the other parent’s position.
+
+### Documents
+For each minor child: a birth certificate, passport and the other parent’s position. Children over 14 also need a police clearance.
+
+### The other parent’s position
+The Authority notifies the other parent by registered mail, and they have six months to respond. No response counts as no objection. If they object to the child moving to Israel, the child will not receive status in the procedure.
+
+### Objection only to permanent residency
+Under the common-law procedure, if the other parent objects only to permanent residency, the child can receive A/5 but permanent residency only at 18.
+
+### Children over 15
+For a child over 15 you must show custody for at least two years before filing.
+
+**Can the foreign partner’s children get status in the graduated procedure?** Yes, minor children can join, subject to the other parent’s position and further conditions — for example at least two years’ custody for children over 15.
+
+**What if the other parent does not respond?** They have six months to respond to a registered-mail notice. No response counts as no objection.
+
+**What if the other parent objects?** If they object to the child moving to Israel, the child will not receive status in the procedure. In that case it is worth discussing the possible legal routes.
+
+## When the Graduated Procedure Stops (en)
+URL: https://ilanaungerlaw.com/en/graduated-procedure-termination/
+
+The graduated procedure rests on the couple’s relationship, so when the relationship ends the procedure usually stops. But that isn’t always the end: in some situations you can ask to stay.
+
+### When the procedure stops
+The couple separated or stopped living together
+The Israeli partner died
+A criminal or security bar came to light
+Ending the procedure is governed by dedicated Authority procedures.
+
+### Death of the Israeli partner
+The procedure does not continue as usual, but you can ask for continued status to be considered — depending on the stage reached and the foreign partner’s ties to Israel, such as shared children.
+
+### Domestic violence
+Where the relationship ended because of violence by the Israeli partner, a procedure allows status to be considered despite the separation. Documentation matters: police complaints, medical records, contacts with social services. If you are in this situation, you do not have to stay in a dangerous relationship to keep your status.
+
+### What to do now
+If the procedure stops and there are no humanitarian grounds, the Authority may require you to leave within a short time of the decision. That is why it is important to see a lawyer early, before a decision, to check whether there is a basis for continued status — shared children in Israel, an advanced stage of the procedure, or humanitarian circumstances.
+
+**What happens to the graduated procedure after divorce or separation?** Usually it stops. In some cases — shared children in Israel, an advanced stage, or violence — you can ask for continued status to be considered.
+
+**What happens if the Israeli partner dies?** A dedicated procedure covers continued status after a death. The outcome depends on the stage of the procedure and ties to Israel.
+
+**I am in a violent relationship — will I lose my status if I leave?** Not necessarily. A procedure allows status to be considered despite the separation where the relationship ended because of violence. Contact a lawyer and support services, and keep records.
+
+## Ступенчатая процедура: гид для супругов (ru)
 URL: https://ilanaungerlaw.com/ru/stupenchataya-procedura/
 
-Вы в браке с гражданином или гражданкой Израиля, а ваш супруг — иностранец? Путь к статусу проходит через ступенчатую процедуру Управления по делам населения и иммиграции: несколько лет продлеваемых виз и проверки подлинности отношений. Я сопровождаю пары на всех этапах.
+Вы в браке с гражданином или гражданкой Израиля, а супруг — иностранец? Путь к статусу идёт через ступенчатую процедуру (הליך מדורג) Управления по делам населения и иммиграции: около четырёх с половиной лет временных разрешений, собеседований и проверок отношений, а в конце — гражданство или постоянное жительство. Ступенчатая процедура — моя специализация. Здесь собрано всё главное по обновлённым правилам МВД.
 
 ### Что такое ступенчатая процедура
-Это процесс, в котором иностранный супруг получает статус в Израиле постепенно. Обычно сначала выдаётся временная виза B/1 с разрешением на работу, затем статус временного жителя (A/5) с теудат зеут и социальными правами, а в конце процедуры — гражданство. На каждом этапе МВД проверяет, что брак настоящий и центр жизни пары — в Израиле.
+Это путь, по которому иностранный супруг гражданина Израиля получает статус постепенно. Всё время МВД проверяет три вещи: что отношения настоящие и единственные, что пара живёт вместе и центр жизни — в Израиле, и что нет уголовных или security-препятствий. Для женатых пар действует процедура 5.2.0008. Для пар без брака и однополых — процедура 5.2.0009, о ней на странице статус для пар без брака.
 
-### Сколько это длится
-Процедура занимает несколько лет. Точные сроки и этапы определяют процедуры (נהלים) Управления по делам населения, которые периодически обновляются, а также ваши обстоятельства — например, является ли израильский супруг гражданином или постоянным жителем. На консультации мы составим реалистичный план для вашего случая.
+### Этапы и сроки
+ЭтапСтатусСрокПодача и проверкаB/1 — пребывание и работадо ~полугодаОдобрениеA/5 — временное жительствопервый годПродленияA/5до 2 лет каждоеФиналгражданство или ПМЖпосле 4 лет в A/5С июля 2026 года продление могут дать сразу на два года, а не на год, — но это на усмотрение МВД. Подробно — на странице этапы и сроки ступенчатой процедуры.
+
+### Как подать заявление
+Если иностранный супруг уже в Израиле — заявление подаётся онлайн на gov.il израильским супругом или представляющим вас адвокатом. Если пара за границей — оба приходят в представительство Израиля, а после въезда подают онлайн-заявление. После открытия дела назначают собеседование и могут запросить дополнительные документы: на это даётся 45 дней, и можно попросить продление ещё до 45 дней. Если не успеть — дело закрывают.
 
 ### Какие документы нужны
-Теудат зеут и действующие паспорта обоих супругов
-Свидетельство о браке и подтверждение его регистрации
-Свидетельства о рождении и документы о семейном положении — часто с апостилем и нотариальным переводом
-Справка об отсутствии судимости из страны происхождения
-Доказательства совместной жизни: договор аренды, общие счета, фото, переписка
-Точный список зависит от страны и этапа — именно здесь маленькая ошибка часто приводит к задержке.
+В том числе: анкета אש/6, иностранный паспорт со сроком действия не менее двух лет, свидетельство о рождении, свежая справка о семейном положении (не старше полугода), свидетельство о браке, справка об отсутствии судимости на каждого заявителя старше 14 лет, объяснительное письмо и аффидевиты, доказательства отношений и совместного проживания как минимум за последний год. Полный список и частые ошибки — на странице документы для ступенчатой процедуры.
 
-### Чем я помогаю
-Предварительно разбираю ситуацию и выявляю риски
-Готовлю полный и выверенный пакет документов
-Готовлю к собеседованию в МВД — каждого из супругов
-Слежу за сроками продлений и веду переписку с МВД
-Отвечаю на запросы и отказы, включая обжалование
+### Собеседование
+На собеседовании проверяют подлинность отношений, их исключительность и совместное проживание. Обычно супругов опрашивают по отдельности и сравнивают ответы, а повторные собеседования проходят и перед продлениями. Как готовиться — на странице собеседование в МВД Израиля.
+
+### Финал: гражданство или постоянное жительство
+После четырёх лет в A/5 можно просить завершить процедуру. Для гражданства, среди прочего, нужно прожить в Израиле 3 из 4 лет, включая последние два года подряд, и принести присягу верности. Подробнее — гражданство после ступенчатой процедуры.
+
+### Если что-то пошло не так
+Пришёл отказ — обжалование отказа МВД
+Развод, смерть супруга или насилие — прекращение ступенчатой процедуры
+Дети иностранного супруга — дети в ступенчатой процедуре
+Пропущен срок продления — продление визы в процедуре
 
 
-**Нужно ли жить в Израиле во время процедуры?** Да. Одно из условий — центр жизни пары в Израиле, и МВД проверяет это на протяжении всей процедуры.
+### Как я сопровождаю
+Предварительно разбираю ситуацию и риски — до подачи
+Собираю полный и выверенный пакет, чтобы дело не закрыли из-за «дозапросов»
+Готовлю к собеседованию каждого из супругов
+Слежу за сроками продлений до самого конца процедуры
+Отвечаю на запросы МВД, отказы и веду апелляции
+Консультации на русском, иврите и английском, по всему Израилю.
 
-**Что будет, если пара расстанется?** Обычно процедура прекращается. В отдельных случаях — например, при общих детях или если пройдена значительная часть процедуры — можно просить статус по гуманитарным основаниям.
+**Сколько длится ступенчатая процедура для супругов?** Около четырёх с половиной лет: до полугода на визе B/1, пока рассматривают заявление, и затем 4 года временного жительства A/5. После этого можно просить гражданство или постоянное жительство.
 
-**Можно ли работать в начале процедуры?** Чаще всего первая виза включает разрешение на работу. Стоит проверить, какая именно виза вам выдана.
+**Можно ли работать во время ступенчатой процедуры?** Да. Виза B/1, которую дают на время проверки, разрешает пребывание и работу, а в статусе A/5 супруг получает теудат зеут временного жителя.
+
+**Обязательно ли жить в Израиле во время процедуры?** Да. Центр жизни пары должен быть в Израиле, и МВД проверяет это при каждом продлении. А для гражданства в конце нужно прожить в Израиле 3 из 4 лет статуса A/5.
+
+**Что изменилось в ступенчатой процедуре в июле 2026?** МВД обновило процедуру 5.2.0008: после первого года продления могут давать на срок до двух лет, и появилась исключительная возможность открыть дело без одного недоступного документа — если доказать реальные попытки его получить. Общая длительность процедуры не изменилась.
+
+**Нужен ли адвокат для ступенчатой процедуры?** Не обязательно, но ошибки в документах, на собеседовании или в сроках продления приводят к задержкам и отказам. Адвокат может подать заявление от вашего имени и вести всю переписку с МВД.
 
 ## Статус для пар без брака (ru)
 URL: https://ilanaungerlaw.com/ru/grazhdanskij-brak-status/
@@ -226,7 +449,7 @@ URL: https://ilanaungerlaw.com/ru/grazhdanskij-brak-status/
 Хорошие доказательства — общий договор аренды, счета на обоих, фото за длительный период, переписка, письма родственников и друзей.
 
 ### Отличие от супругов
-Процедура для пар без брака обычно дольше, и по её итогам чаще выдаётся постоянное жительство, а не сразу гражданство. Если вы думаете о браке — стоит заранее понять, как это повлияет на процедуру.
+Для пар без брака процедура дольше: если израильский партнёр — гражданин, это 3 года на B/1 и 4 года на A/5, всего 7 лет, а в конце — постоянное жительство. Для супругов процедура занимает около четырёх с половиной лет. Полная таблица — на странице этапы и сроки ступенчатой процедуры.
 
 ### Чем я помогаю
 Оцениваю, есть ли основания для заявления и чего не хватает
@@ -237,7 +460,7 @@ URL: https://ilanaungerlaw.com/ru/grazhdanskij-brak-status/
 
 **Могут ли подать однополые пары?** Да. Процедура распространяется и на однополые пары — как в браке, так и без него.
 
-**Сколько нужно прожить вместе до подачи?** Единой цифры нет — МВД смотрит на совокупность доказательств устойчивости отношений. На консультации оценим ваши доказательства.
+**Сколько нужно прожить вместе до подачи?** Минимального срока отношений процедура не устанавливает, но требует доказательств настоящих отношений и совместного проживания как минимум за последний год.
 
 **Можно ли подать, если партнёр находится в Израиле без визы?** Это деликатная ситуация, которая требует внимательной проверки до любой подачи. Обратитесь ко мне до визита в МВД.
 
@@ -272,6 +495,8 @@ URL: https://ilanaungerlaw.com/ru/sobesedovanie-mvd/
 
 **Что происходит после собеседования?** МВД принимает решение, иногда запрашивает дополнительные документы. Если пришёл отказ — на возражение или обжалование есть сроки.
 
+**Бывает ли собеседование при продлении визы?** Да. По процедурам ступенчатой процедуры перед каждым продлением разрешения проводятся собеседование и повторные проверки.
+
 ## Обжалование отказа МВД (ru)
 URL: https://ilanaungerlaw.com/ru/obzhalovanie-otkaza-mvd/
 
@@ -287,7 +512,7 @@ URL: https://ilanaungerlaw.com/ru/obzhalovanie-otkaza-mvd/
 Апелляции на решения Управления по делам населения о въезде и статусе подаются в Трибунал по апелляциям (בית הדין לעררים). Сильная апелляция опирается на факты, новые доказательства, если они есть, а также на процедуры МВД и судебную практику. В ряде случаев затем можно обратиться в административный суд.
 
 ### Сроки
-У каждого шага есть ограничение по времени — обычно оно указано в письме с решением. Пропущенный срок может закрыть возможность обжалования, поэтому пришлите мне решение как можно раньше.
+Решение в ступенчатой процедуре можно обжаловать внутренней апелляцией по процедуре 1.6.0001 в течение 21 дня или в Трибунале по апелляциям по статье 13כג Закона о въезде в Израиль. Новое заявление обычно можно подать только через год после последнего решения, если обстоятельства существенно не изменились. Пропущенный срок может закрыть эту возможность — пришлите мне решение сразу.
 
 ### Чем я помогаю
 Разбираю причины отказа и честно оцениваю шансы
@@ -330,7 +555,7 @@ URL: https://ilanaungerlaw.com/ru/slozhnye-sluchai/
 
 **Дело стоит уже несколько месяцев. Что можно сделать?** Можно потребовать от МВД принять решение, а в подходящих случаях — предпринять юридические шаги.
 
-## Долгосрочная доверенность и опекунство (ru)
+## Доверенность и опекунство (ru)
 URL: https://ilanaungerlaw.com/ru/doverennost-opeka/
 
 Долгосрочная доверенность (ייפוי כוח מתמשך) позволяет заранее выбрать, кто будет принимать решения за вас, если в будущем вы не сможете делать это сами, — в вопросах имущества, здоровья и личных делах. Это способ сохранить вашу волю и избавить семью от сложных процедур.
@@ -354,38 +579,244 @@ URL: https://ilanaungerlaw.com/ru/doverennost-opeka/
 
 **Действителен ли документ, если я не говорю на иврите?** Да. Важно, чтобы вы понимали документ, — поэтому я объясняю его на вашем языке.
 
-## הליך מדורג לבני זוג נשואים (he)
+## Этапы и сроки ступенчатой процедуры (ru)
+URL: https://ilanaungerlaw.com/ru/etapy-sroki-stupenchatoj-procedury/
+
+Ступенчатая процедура занимает несколько лет, и срок зависит прежде всего от того, в браке вы или живёте вместе без регистрации. Здесь собраны этапы и сроки каждого из них по процедурам МВД, обновлённым в июле 2026 года.
+
+### Супруги (процедура 5.2.0008)
+Пока рассматривают заявление, иностранный супруг получает визу B/1 на пребывание и работу — обычно до полугода. После одобрения выдают первое разрешение на временное жительство A/5 на год, а со второго года — продления до двух лет каждое. Всего 4 года в статусе A/5, после чего можно просить гражданство или постоянное жительство.
+
+### Пары без брака и однополые пары (процедура 5.2.0009)
+СитуацияB/1A/5ВсегоПартнёр-израильтянин — гражданин3 года4 года7 летПартнёр-израильтянин — постоянный житель4 года5 лет9 летБрак в Сальвадоре2 года4 года6 летОднополый брак—4 года4 годаПо этой процедуре в конце выдаётся постоянное жительство. В особых случаях начальник региона может сократить сроки.
+
+### Что такое B/1 и A/5
+B/1 — временное разрешение на пребывание и работу. Теудат зеут к нему не выдают.
+A/5 — временное жительство: теудат зеут временного жителя и, как правило, права в Битуах Леуми и медицинская страховка.
+
+
+### Что проверяют на каждом этапе
+Перед каждым продлением — собеседование и повторная проверка подлинности и исключительности отношений, совместного проживания и отсутствия уголовных и security-препятствий. Нужен и иностранный паспорт, действующий не менее двух лет. Подробно о сроках подачи — на странице продление визы в ступенчатой процедуре.
+
+### Что может затянуть процедуру
+Неполные или незаверенные документы при открытии дела
+Поздняя подача на продление
+Противоречия на собеседовании и дополнительные проверки
+Долгое пребывание за границей, из-за которого возникает вопрос о центре жизни
+
+
+**Сколько длится ступенчатая процедура в Израиле?** Для супругов — около четырёх с половиной лет (до полугода на B/1 и 4 года на A/5). Для пар без брака с партнёром-гражданином — 7 лет (3 года B/1 и 4 года A/5).
+
+**Можно ли сократить ступенчатую процедуру?** В процедуре для пар без брака начальник региона может сократить сроки в особых случаях. Обычно процедура идёт полный срок.
+
+**На какой срок выдают каждое разрешение?** Первое разрешение — на год. С обновления июля 2026 года следующие продления могут выдавать на срок до двух лет, на усмотрение МВД.
+
+**Чем отличается B/1 от A/5?** B/1 — временное разрешение на пребывание и работу. A/5 — временное жительство с теудат зеут временного жителя.
+
+## Документы для ступенчатой процедуры (ru)
+URL: https://ilanaungerlaw.com/ru/dokumenty-stupenchataya-procedura/
+
+Большинство задержек в ступенчатой процедуре начинается с документов: справка устарела, нет апостиля или перевода, доказательства совместной жизни слабые. Вот список по обновлённым процедурам МВД — с пунктами, на которых спотыкаются чаще всего.
+
+### Основные документы
+Анкета-заявление אש/6
+По две свежие фотографии каждого из партнёров
+Теудат зеут израильского партнёра
+Иностранный паспорт со сроком действия не менее двух лет
+Свидетельство о рождении и документы о смене имени, если она была
+Справка о семейном положении, выданная за последние полгода (если страна её не выдаёт — аффидевит)
+Свидетельство о браке (для супругов)
+Справка об отсутствии судимости на каждого заявителя старше 14 лет
+
+
+### Доказательства отношений и совместной жизни
+Нужны объяснительное письмо, подписанное обоими партнёрами, о ваших отношениях и совместной жизни, аффидевиты и доказательства совместного проживания как минимум за последний год: общий договор аренды, счета на обоих, банковский счёт, письма от родственников, фото за разные периоды. Разнообразные доказательства за долгий срок убеждают сильнее, чем пачка фото с одного события.
+
+### Апостиль и перевод
+Иностранные документы о семейном положении обычно нужно заверить (апостиль или консульская легализация) и сделать нотариальный перевод. Незаверенный документ — одна из самых частых причин дозапроса.
+
+### Если едут дети
+Для несовершеннолетних детей иностранного партнёра нужны свидетельство о рождении, паспорт и позиция второго родителя. Условия — на странице дети в ступенчатой процедуре.
+
+### Если документа не хватает
+МВД присылает список недостающего. Если документы не поданы за 45 дней — дело закрывают; руководитель группы может продлить срок ещё до 45 дней. С июля 2026 года в исключительных случаях начальник отделения может разрешить открыть дело без одного документа — если вы доказали реальные попытки его получить и есть официальное подтверждение, что это невозможно. Сам документ всё равно нужно предоставить до конца процедуры.
+
+### Частые ошибки
+Справка о семейном положении старше полугода
+Паспорт действует меньше двух лет
+Перевод без нотариального заверения
+Слишком общее объяснительное письмо, которое расходится со словами на собеседовании
+Доказательства только за последние месяцы перед подачей
+
+
+**Какие документы нужны для ступенчатой процедуры?** В том числе: анкета אש/6, иностранный паспорт со сроком не менее двух лет, свидетельство о рождении, свежая справка о семейном положении, свидетельство о браке, справка о несудимости, объяснительное письмо и аффидевиты, доказательства совместного проживания за последний год.
+
+**Сколько времени дают на недостающие документы?** 45 дней с момента получения списка, с возможностью продления ещё до 45 дней. Иначе дело закрывают.
+
+**Нужен ли апостиль на документы из-за границы?** Как правило, да: иностранные документы о семейном положении заверяют (апостиль или консульская легализация) и переводят у нотариуса.
+
+**Что делать, если документ из страны происхождения невозможно получить?** С июля 2026 года в исключительных случаях дело можно открыть без одного документа, если доказать реальные попытки его получить и есть официальное подтверждение невозможности. Это стоит проверить с адвокатом до подачи.
+
+## Продление визы в ступенчатой процедуре (ru)
+URL: https://ilanaungerlaw.com/ru/prodlenie-vizy-stupenchataya-procedura/
+
+В ступенчатой процедуре разрешение иностранного партнёра продлевают несколько раз, и перед каждым продлением МВД заново проверяет отношения. Опоздание с подачей — одна из самых дорогих ошибок. Вот что нужно знать.
+
+### Когда подавать
+Заявление на продление подают онлайн за три месяца до окончания разрешения. Отметьте дату в календаре сразу, как только получили новое разрешение.
+
+### Что будет при опоздании
+Заявление, поданное позже чем через 180 дней после окончания разрешения, закрывается автоматически и без уведомления. Это может означать остановку процедуры и пребывание без статуса. Если вы уже опоздали — обратитесь к адвокату сразу, до любых других шагов.
+
+### Что проверяют при продлении
+Что отношения по-прежнему настоящие и единственные
+Что вы живёте вместе и центр жизни — в Израиле
+Что не появилось уголовных или security-препятствий
+Что обстоятельства не изменились
+Иностранный паспорт со сроком действия не менее двух лет
+Обычно проходит и собеседование. Как готовиться — на странице собеседование в МВД.
+
+### На какой срок продлевают
+Первое разрешение выдают на год. С обновления июля 2026 года следующие продления могут давать на срок до двух лет — на усмотрение МВД, не автоматически. В процедуре для пар без брака: если решение нельзя принять в день подачи, разрешение продлевают на полгода до решения.
+
+### Поездки за границу во время процедуры
+Короткие поездки — нормальная часть жизни, но долгое пребывание за границей может вызвать вопрос о центре жизни. А для супругов оно влияет и на условие гражданства: 3 из 4 лет статуса A/5 в Израиле, включая последние два года подряд.
+
+**Когда подавать на продление визы в ступенчатой процедуре?** За три месяца до окончания разрешения, онлайн.
+
+**Что будет, если разрешение истекло, а я не подал на продление?** Заявление, поданное позже чем через 180 дней после окончания разрешения, закрывается автоматически. Даже короткое опоздание создаёт риск — лучше сразу обратиться к адвокату.
+
+**Бывает ли собеседование при каждом продлении?** По процедурам МВД перед каждым продлением проводятся собеседование и повторная проверка отношений, совместного проживания и отсутствия препятствий.
+
+**Можно ли получить продление сразу на два года?** Да, с июля 2026 года после первого года продления могут давать на срок до двух лет — на усмотрение МВД.
+
+## Гражданство или ПМЖ после процедуры (ru)
+URL: https://ilanaungerlaw.com/ru/grazhdanstvo-posle-stupenchatoj-procedury/
+
+После нескольких лет продлений наступает последний этап — просьба завершить ступенчатую процедуру. Здесь тоже есть условия и сроки, а супругам нужно выбрать между гражданством и постоянным жительством.
+
+### Супруги
+После четырёх лет в статусе A/5 можно просить завершить процедуру, и израильский супруг должен уведомить МВД за три месяца. Пара выбирает между гражданством и постоянным жительством.
+
+### Условия гражданства
+Прожить в Израиле 3 из 4 лет статуса A/5, включая последние два года подряд
+Соответствовать условиям статьи 7 Закона о гражданстве
+Принести присягу верности
+Перед решением снова проверяют отношения, совместное проживание и отсутствие препятствий. С июля 2026 года заявления на гражданство может утверждать и заместитель начальника отделения.
+
+### Пары без брака и однополые пары
+В конце процедуры 5.2.0009 просят постоянное жительство в отделении, где ведётся дело, и оба партнёра приходят лично. Если условия ещё не выполнены, начальник отделения может продлить A/5 ещё на год.
+
+### Что может задержать на этом этапе
+Долгое пребывание за границей, нарушающее условие о проживании для гражданства
+Изменение семейного положения, о котором не сообщили
+Выявленное уголовное или security-препятствие
+
+
+**Когда дают гражданство в ступенчатой процедуре?** Супруги могут просить гражданство после 4 лет в статусе A/5, если прожили в Израиле 3 из 4 лет, включая последние два года подряд, и выполняют остальные условия.
+
+**Получают ли пары без брака гражданство в конце процедуры?** По процедуре 5.2.0009 в конце выдаётся постоянное жительство. Гражданство в эту процедуру не входит.
+
+**Чем гражданство отличается от ПМЖ?** Гражданин получает израильский паспорт и право голосовать на выборах в Кнессет. Постоянный житель живёт и работает в Израиле с большинством прав, но без израильского паспорта и голоса на выборах в Кнессет.
+
+**Нужно ли заранее уведомлять о завершении процедуры?** Да. Для супругов — израильский супруг уведомляет МВД за три месяца до просьбы о завершении процедуры.
+
+## Дети партнёра в ступенчатой процедуре (ru)
+URL: https://ilanaungerlaw.com/ru/deti-v-stupenchatoj-procedure/
+
+Если у иностранного партнёра есть дети от прошлых отношений, они могут присоединиться к процедуре — но условий больше, и главное из них — позиция второго родителя.
+
+### Какие документы нужны
+На каждого несовершеннолетнего ребёнка: свидетельство о рождении, паспорт и позиция второго родителя. Для детей старше 14 лет — ещё и справка о несудимости.
+
+### Позиция второго родителя
+МВД отправляет второму родителю уведомление заказным письмом, и у него есть шесть месяцев на ответ. Если ответа нет — считается, что возражений нет. Если он возражает против переезда ребёнка в Израиль, ребёнок не получит статус в рамках процедуры.
+
+### Возражение только против ПМЖ
+В процедуре для пар без брака: если второй родитель возражает только против постоянного жительства, ребёнок может получить A/5, а ПМЖ — только в 18 лет.
+
+### Дети старше 15 лет
+Для ребёнка старше 15 лет нужно доказать опеку не менее двух лет до подачи заявления.
+
+**Могут ли дети иностранного партнёра получить статус в ступенчатой процедуре?** Да, несовершеннолетние дети могут присоединиться — с учётом позиции второго родителя и дополнительных условий, например опеки не менее двух лет для детей старше 15.
+
+**Что будет, если второй родитель не отвечает?** У него есть шесть месяцев на ответ на уведомление заказным письмом. Если ответа нет — считается, что возражений нет.
+
+**Что будет, если второй родитель против?** Если он возражает против переезда ребёнка в Израиль, ребёнок не получит статус в рамках процедуры. В такой ситуации стоит обсудить возможные юридические пути.
+
+## Прекращение ступенчатой процедуры (ru)
+URL: https://ilanaungerlaw.com/ru/prekrashchenie-stupenchatoj-procedury/
+
+Ступенчатая процедура держится на отношениях пары, поэтому, когда отношения заканчиваются, процедура обычно останавливается. Но это не всегда конец: есть ситуации, когда можно просить остаться.
+
+### Когда процедура прекращается
+Пара рассталась или перестала жить вместе
+Израильский партнёр умер
+Выявлено уголовное или security-препятствие
+Прекращение процедуры регулируется отдельными процедурами МВД.
+
+### Смерть израильского партнёра
+В этом случае процедура не продолжается как обычно, но можно просить рассмотреть сохранение статуса — с учётом того, на каком этапе процедура, и связи иностранного партнёра с Израилем, например общих детей.
+
+### Насилие в семье
+Если отношения закончились из-за насилия со стороны израильского партнёра, есть процедура, по которой можно рассмотреть статус несмотря на расставание. Важно документировать: жалобы в полицию, медицинские документы, обращения в социальные службы. Если вы в такой ситуации — вы не обязаны оставаться в опасных отношениях, чтобы сохранить статус.
+
+### Что делать сейчас
+Если процедура остановлена и гуманитарных оснований нет, МВД может потребовать выехать из страны в короткий срок после решения. Поэтому важно обратиться к адвокату заранее, до решения, и проверить, есть ли основания для сохранения статуса — общие дети в Израиле, продвинутый этап процедуры или гуманитарные обстоятельства.
+
+**Что будет со ступенчатой процедурой после развода или расставания?** Обычно процедура прекращается. В отдельных случаях — общие дети в Израиле, продвинутый этап или насилие — можно просить рассмотреть сохранение статуса.
+
+**Что будет, если израильский партнёр умер?** Для этого случая есть отдельная процедура рассмотрения статуса. Решение зависит от этапа процедуры и связи с Израилем.
+
+**Я в отношениях с насилием — потеряю ли я статус, если уйду?** Не обязательно. Есть процедура, которая позволяет рассмотреть статус несмотря на расставание, если отношения закончились из-за насилия. Обратитесь к адвокату и в службы помощи и сохраняйте документы.
+
+## הליך מדורג לבני זוג נשואים: המדריך המלא (he)
 URL: https://ilanaungerlaw.com/hlich-medurag-nesuim/
 
-נישאתם לאזרח או לאזרחית ישראל, ובן או בת הזוג אינם ישראלים? הדרך למעמד עוברת דרך ההליך המדורג של רשות האוכלוסין וההגירה — כמה שנים של אשרות שמתחדשות ושל בדיקת כנות הקשר. אני מלווה זוגות לאורך כל הדרך.
+נישאתם לאזרח או לאזרחית ישראל ובן או בת הזוג אינם ישראלים? הדרך למעמד עוברת בהליך המדורג של רשות האוכלוסין וההגירה: כארבע וחצי שנים של רישיונות זמניים, ראיונות ובדיקת כנות הקשר, ובסופן אזרחות או תושבות קבע. ההליך המדורג הוא התחום שבו אני עוסקת — כאן ריכזתי את כל מה שחשוב לדעת לפי הנוהל המעודכן.
 
 ### מהו ההליך המדורג
-זהו התהליך שבו בן הזוג הזר מקבל מעמד בישראל בהדרגה. בשלב הראשון ניתן בדרך כלל רישיון ישיבה זמני מסוג B/1 עם היתר עבודה, בהמשך מעמד של תושב ארעי (A/5) עם תעודת זהות וזכויות סוציאליות, ובסוף ההליך — אזרחות. בכל שלב בודקת הרשות שהקשר כן ושמרכז החיים בישראל.
+ההליך המדורג הוא המסלול שבו בן זוג זר של אזרח ישראלי מקבל מעמד בישראל בהדרגה. הרשות בודקת לאורך כל הדרך שלושה דברים עיקריים: שהקשר כן ובלעדי, שבני הזוג גרים יחד ושמרכז החיים שלהם בישראל, ושאין מניעה פלילית או ביטחונית. הנוהל לבני זוג נשואים הוא 5.2.0008; לזוגות שאינם נשואים ולבני אותו מין חל נוהל 5.2.0009 — עליו בעמוד ידועים בציבור.
 
-### כמה זמן זה לוקח
-ההליך נמשך כמה שנים. המשך המדויק והשלבים נקבעים בנהלי רשות האוכלוסין, שמתעדכנים מעת לעת, ותלויים גם בנסיבות שלכם — למשל אם בן הזוג הישראלי אזרח או תושב קבע. בפגישת הייעוץ נבנה לוח זמנים ריאלי למקרה שלכם.
+### השלבים ולוח הזמנים
+שלבמעמדמשךהגשה ובדיקהב/1 — שהייה ועבודהעד כחצי שנהאישורא/5 — תושבות ארעיתשנה ראשונהחידושיםא/5עד שנתיים בכל חידושסיוםאזרחות או תושבות קבעאחרי 4 שנים ב-א/5מאז עדכון יולי 2026 אפשר לקבל חידוש לשנתיים במקום שנה — אבל זה נתון לשיקול דעת הרשות. פירוט מלא בעמוד שלבי ההליך ולוחות זמנים.
+
+### איך מגישים
+אם בן הזוג הזר נמצא בישראל — הבקשה מוגשת באופן מקוון באתר gov.il על ידי בן הזוג הישראלי או עורך דין שמייצג אתכם. אם בני הזוג בחו״ל — שניהם מתייצבים בנציגות ישראל, ואחרי הכניסה לארץ מגישים את הבקשה המקוונת. אחרי פתיחת התיק נקבע ראיון, ולפעמים מבקשים השלמות: על מסמכים חסרים יש 45 יום, וניתן לבקש הארכה של עד 45 יום נוספים.
 
 ### אילו מסמכים נדרשים
-תעודות זהות ודרכונים בתוקף של שני בני הזוג
-תעודת נישואין ואישורים על רישום הנישואין
-תעודות לידה ומסמכי מצב אישי, לעיתים עם אפוסטיל ותרגום נוטריוני
-אישור על היעדר רישום פלילי ממדינת המוצא
-הוכחות לקשר ולחיים משותפים: חוזה שכירות, חשבונות משותפים, תמונות, התכתבויות
-הרשימה המדויקת תלויה במדינת המוצא ובשלב ההליך — זו אחת הנקודות שבהן טעות קטנה גורמת לעיכוב.
+בין היתר: טופס אש/6, דרכון זר בתוקף לשנתיים לפחות, תעודת לידה, תעודת מצב אישי עדכנית (עד חצי שנה), תעודת נישואין, תעודת יושר לכל מבקש מעל גיל 14, מכתב הסבר ותצהירים, והוכחות לקשר ולמגורים משותפים בשנה האחרונה לפחות. הרשימה המלאה והטעויות הנפוצות — בעמוד מסמכים להליך המדורג.
 
-### איך אני עוזרת
-בדיקה מקדימה של הנסיבות וזיהוי סיכונים
-הכנת תיק מסמכים מלא ומסודר
-הכנה לראיון במשרד הפנים — לכל אחד מבני הזוג
-מעקב אחר מועדי חידוש והתכתבות מול הרשות
-טיפול בדרישות להשלמות ובסירובים, כולל ערר
+### הראיון
+בראיון בודקים את כנות הקשר, הבלעדיות והמגורים המשותפים. בדרך כלל מראיינים כל אחד מבני הזוג בנפרד ומשווים את התשובות, וראיונות חוזרים גם לפני חידושים. איך מתכוננים נכון — בעמוד הכנה לראיון במשרד הפנים.
+
+### סוף ההליך: אזרחות או תושבות קבע
+אחרי 4 שנים במעמד א/5 אפשר לבקש לסיים את ההליך. לאזרחות צריך, בין היתר, לשהות בישראל 3 מתוך 4 השנים, כולל השנתיים האחרונות ברצף, ולהצהיר אמונים. פירוט בעמוד סיום ההליך ואזרחות.
+
+### כשמשהו משתבש
+סירוב — ערר על החלטת משרד הפנים
+פרידה, פטירה או אלימות — הפסקת ההליך המדורג
+ילדים של בן הזוג הזר — ילדים בהליך המדורג
+פספוס מועד חידוש — חידוש רישיון בהליך
 
 
-**האם צריך לגור בישראל במהלך ההליך?** כן. אחד התנאים הוא שמרכז החיים של בני הזוג בישראל, והרשות בודקת זאת לאורך ההליך.
+### איך אני מלווה
+בדיקה מקדימה של הנסיבות וזיהוי סיכונים לפני ההגשה
+תיק מסמכים מלא ומסודר — כדי שלא יבוטל על השלמות
+הכנה לראיון לכל אחד מבני הזוג
+מעקב אחר מועדי חידוש עד סוף ההליך
+טיפול בדרישות, בסירובים ובעררים
+ייעוץ בעברית, ברוסית ובאנגלית, בכל הארץ.
 
-**מה קורה אם נפרדים באמצע ההליך?** בדרך כלל ההליך מופסק. במקרים מסוימים — למשל כשיש ילדים משותפים או כשעבר חלק ניכר מההליך — אפשר לבקש מעמד מטעמים הומניטריים.
+**כמה זמן נמשך ההליך המדורג לבני זוג נשואים?** כארבע וחצי שנים: עד כחצי שנה ברישיון ב/1 בזמן הבדיקה, ואחר כך 4 שנים בתושבות ארעית א/5. בסופן אפשר לבקש אזרחות או תושבות קבע.
 
-**האם בן הזוג יכול לעבוד בתחילת ההליך?** ברוב המקרים האשרה הראשונה כוללת היתר עבודה. כדאי לבדוק את סוג האשרה שניתנה בפועל.
+**האם בן הזוג הזר יכול לעבוד במהלך ההליך?** כן. רישיון ב/1 שניתן בזמן בדיקת הבקשה מאפשר שהייה ועבודה, ובמעמד א/5 בן הזוג מקבל תעודת זהות של תושב ארעי.
+
+**האם צריך לגור בישראל במהלך ההליך?** כן. מרכז החיים של בני הזוג צריך להיות בישראל, והרשות בודקת זאת בכל חידוש. לאזרחות בסוף ההליך צריך גם לשהות בישראל 3 מתוך 4 שנות ה-א/5.
+
+**מה השתנה בהליך המדורג ביולי 2026?** הרשות עדכנה את נוהל 5.2.0008: אחרי השנה הראשונה אפשר לקבל חידושים של עד שנתיים כל אחד, וניתנה אפשרות חריגה לפתוח תיק בלי מסמך אחד שלא ניתן להשיג — אם מוכיחים מאמץ אמיתי. משך ההליך הכולל לא השתנה.
+
+**האם חייבים עורך דין להליך המדורג?** לא חובה, אבל טעויות במסמכים, בראיון או במועדי החידוש גורמות לעיכובים ולסירובים. עורך דין יכול להגיש את הבקשה בשמכם ולטפל בכל התכתובת מול הרשות.
 
 ## מעמד לידועים בציבור (he)
 URL: https://ilanaungerlaw.com/yeduim-batzibur/
@@ -403,7 +834,7 @@ URL: https://ilanaungerlaw.com/yeduim-batzibur/
 הוכחות טובות הן חוזה שכירות משותף, חשבונות על שם שניכם, תמונות לאורך זמן, התכתבויות, מכתבים מבני משפחה וחברים.
 
 ### ההבדל מזוגות נשואים
-ההליך לידועים בציבור ארוך יותר בדרך כלל, ובסופו ניתן לרוב מעמד של תושב קבע — לא אזרחות ישירה. אם אתם שוקלים להינשא, כדאי לבדוק מראש איך זה ישפיע על ההליך.
+לידועים בציבור ההליך ארוך יותר: כשבן הזוג הישראלי אזרח — 3 שנים ב-ב/1 ו-4 שנים ב-א/5, סך הכול 7 שנים, ובסופו תושבות קבע. לבני זוג נשואים ההליך נמשך כארבע וחצי שנים. הטבלה המלאה — בעמוד שלבי ההליך המדורג.
 
 ### איך אני עוזרת
 בדיקה האם יש בסיס לבקשה ומה חסר
@@ -414,7 +845,7 @@ URL: https://ilanaungerlaw.com/yeduim-batzibur/
 
 **האם זוגות בני אותו מין יכולים להגיש?** כן. הנוהל חל גם על בני זוג מאותו מין, נשואים או ידועים בציבור.
 
-**כמה זמן צריך לגור יחד לפני הבקשה?** אין מספר קסם אחד — הרשות בוחנת את מכלול הראיות ליציבות הקשר. בפגישה נבדוק מה מצב הראיות שלכם.
+**כמה זמן צריך לגור יחד לפני הבקשה?** הנוהל לא קובע משך קשר מינימלי, אבל דורש הוכחות לקשר כן ולמגורים משותפים בשנה האחרונה לפחות.
 
 **האם אפשר להגיש כשבן הזוג שוהה בישראל בלי אשרה?** זה מצב רגיש שדורש בדיקה זהירה לפני כל הגשה. פנו אליי לפני שאתם פונים לרשות.
 
@@ -449,6 +880,8 @@ URL: https://ilanaungerlaw.com/hachana-leraayon/
 
 **מה קורה אחרי הראיון?** הרשות מקבלת החלטה, ולעיתים מבקשת מסמכים נוספים. אם מתקבל סירוב — יש מועדים להגשת השגה או ערר.
 
+**האם יש ראיון גם בחידושים?** כן. לפי נוהלי ההליך המדורג, לפני כל חידוש רישיון מתקיימים ראיון ובדיקות מחדש.
+
 ## ערר על סירוב משרד הפנים (he)
 URL: https://ilanaungerlaw.com/arar-al-siruv/
 
@@ -464,7 +897,7 @@ URL: https://ilanaungerlaw.com/arar-al-siruv/
 ערר על החלטות רשות האוכלוסין בענייני כניסה ומעמד מוגש לבית הדין לעררים. ערר טוב נשען על עובדות, על ראיות חדשות כשיש, ועל הנהלים והפסיקה הרלוונטיים. במקרים מסוימים אפשר לפנות בהמשך לבית המשפט לעניינים מנהליים.
 
 ### מועדים
-לכל שלב יש מגבלת זמן, והיא מופיעה בדרך כלל במכתב ההחלטה. החמצת מועד עלולה לסגור את האפשרות לערער — לכן שלחו לי את ההחלטה מוקדם ככל האפשר.
+על החלטה בהליך המדורג אפשר להגיש ערר פנימי לפי נוהל 1.6.0001 בתוך 21 יום, או לפנות לבית הדין לעררים לפי סעיף 13כג לחוק הכניסה לישראל. בקשה חדשה אפשר להגיש בדרך כלל רק שנה אחרי ההחלטה האחרונה, אלא אם חל שינוי מהותי בנסיבות. מועד מוחמץ עלול לסגור את האפשרות — שלחו לי את ההחלטה מיד.
 
 ### איך אני עוזרת
 ניתוח נימוקי הסירוב והערכת הסיכויים בכנות
@@ -530,3 +963,194 @@ URL: https://ilanaungerlaw.com/yipui-koach-mitmashech/
 **האם אפשר לבטל או לשנות אותו?** כן, כל עוד הממנה כשיר לכך, בהתאם לכללים שבחוק.
 
 **האם המסמך תקף גם אם אני לא דובר/ת עברית?** כן. חשוב שתבינו את המסמך — לכן ההסבר נעשה בשפה שלכם.
+
+## שלבי ההליך המדורג ולוחות זמנים (he)
+URL: https://ilanaungerlaw.com/shlavei-hlich-medurag/
+
+ההליך המדורג אורך כמה שנים, והמשך תלוי בעיקר בשאלה אם אתם נשואים או ידועים בציבור. ריכזתי כאן את השלבים ואת משך כל שלב לפי הנהלים שעודכנו ביולי 2026.
+
+### בני זוג נשואים (נוהל 5.2.0008)
+בזמן בדיקת הבקשה בן הזוג הזר מקבל רישיון ב/1 לשהייה ועבודה, בדרך כלל עד חצי שנה. אחרי אישור הבקשה ניתן רישיון ראשון של תושבות ארעית א/5 לשנה, ומהשנה השנייה — חידושים של עד שנתיים כל אחד. סך הכול 4 שנים במעמד א/5, ואחריהן אפשר לבקש אזרחות או תושבות קבע.
+
+### ידועים בציבור ובני אותו מין (נוהל 5.2.0009)
+מצבב/1א/5סה״כבן הזוג הישראלי אזרח3 שנים4 שנים7 שניםבן הזוג הישראלי תושב קבע4 שנים5 שנים9 שניםנישואי אל סלבדורשנתיים4 שנים6 שניםנישואים חד־מיניים—4 שנים4 שניםבסוף ההליך לפי נוהל זה ניתנת תושבות קבע. מנהל המרחב רשאי לקצר את התקופות במקרים מיוחדים.
+
+### מה זה ב/1 ומה זה א/5
+ב/1 — רישיון ישיבה ועבודה זמני. אין בו תעודת זהות ישראלית.
+א/5 — תושבות ארעית: תעודת זהות של תושב ארעי, ובדרך כלל גם זכויות בביטוח הלאומי ובביטוח בריאות.
+
+
+### מה בודקים בכל שלב
+לפני כל חידוש יש ראיון ובדיקה מחדש של כנות הקשר, הבלעדיות, המגורים המשותפים והיעדר מניעה פלילית או ביטחונית. צריך גם דרכון זר בתוקף לשנתיים לפחות. פרטים על המועדים — בעמוד חידוש רישיון בהליך המדורג.
+
+### מה יכול להאריך את ההליך
+מסמכים חסרים או לא מאומתים בפתיחת התיק
+בקשת חידוש שהוגשה באיחור
+סתירות בראיון שמובילות לבדיקה נוספת
+שהייה ארוכה בחו״ל שמעוררת שאלה לגבי מרכז החיים
+
+
+**כמה זמן לוקח ההליך המדורג?** לבני זוג נשואים כארבע וחצי שנים (עד חצי שנה ב-ב/1 ו-4 שנים ב-א/5). לידועים בציבור עם בן זוג אזרח — 7 שנים (3 שנים ב/1 ו-4 שנים א/5).
+
+**האם אפשר לקצר את ההליך המדורג?** בנוהל לידועים בציבור מנהל המרחב רשאי לקצר את התקופות במקרים מיוחדים. בדרך כלל ההליך נמשך את מלוא התקופה.
+
+**לכמה זמן ניתן כל רישיון?** הרישיון הראשון ניתן לשנה. מאז עדכון יולי 2026 החידושים הבאים יכולים להינתן לעד שנתיים כל אחד, לפי שיקול דעת הרשות.
+
+**מה ההבדל בין ב/1 ל-א/5?** ב/1 הוא רישיון שהייה ועבודה זמני. א/5 הוא תושבות ארעית עם תעודת זהות של תושב ארעי.
+
+## מסמכים להליך המדורג: הרשימה המלאה (he)
+URL: https://ilanaungerlaw.com/mismachim-hlich-medurag/
+
+רוב העיכובים בהליך המדורג מתחילים במסמכים: תעודה ישנה מדי, חסר אפוסטיל או תרגום, או הוכחות דלות לחיים משותפים. זו הרשימה לפי הנהלים המעודכנים, עם הנקודות שבהן אנשים נתקלים הכי הרבה.
+
+### המסמכים הבסיסיים
+טופס בקשה אש/6
+שתי תמונות פספורט עדכניות של כל אחד מבני הזוג
+תעודת זהות של בן הזוג הישראלי
+דרכון זר בתוקף לשנתיים לפחות
+תעודת לידה, ומסמכי שינוי שם אם היה
+תעודת מצב אישי שהונפקה בחצי השנה האחרונה (אם המדינה לא מנפיקה — תצהיר)
+תעודת נישואין (לנשואים)
+תעודת יושר לכל מבקש מעל גיל 14
+
+
+### הוכחות לקשר ולחיים משותפים
+צריך מכתב הסבר חתום על ידי שני בני הזוג על הקשר ועל החיים המשותפים, תצהירים, והוכחות למגורים משותפים בשנה האחרונה לפחות: חוזה שכירות משותף, חשבונות על שם שניכם, חשבון בנק, מכתבים מבני משפחה, תמונות לאורך זמן. הוכחות מגוונות ולאורך זמן משכנעות יותר מערימה של תמונות מאירוע אחד.
+
+### אפוסטיל ותרגום
+מסמכי מצב אישי מחו״ל צריכים בדרך כלל אימות (אפוסטיל או אימות קונסולרי) ותרגום נוטריוני. מסמך לא מאומת הוא אחת הסיבות השכיחות לדרישת השלמה.
+
+### ילדים שמצטרפים
+לילדים קטינים של בן הזוג הזר צריך תעודת לידה, דרכון ועמדת ההורה האחר. על התנאים — בעמוד ילדים בהליך המדורג.
+
+### אם חסר מסמך
+הרשות שולחת רשימת השלמות. אם המסמכים לא מוגשים תוך 45 יום התיק מבוטל, וראש הצוות רשאי להאריך בעד 45 יום נוספים. מאז יולי 2026, במקרים חריגים מנהל הלשכה רשאי לאפשר פתיחת תיק בלי מסמך אחד — אם הוכחתם מאמץ אמיתי להשיג אותו ויש אישור רשמי שאי אפשר. את המסמך עדיין צריך להמציא לפני סוף ההליך.
+
+### טעויות נפוצות
+תעודת מצב אישי ישנה מחצי שנה
+דרכון שתוקפו פחות משנתיים
+תרגום בלי אימות נוטריוני
+מכתב הסבר כללי מדי, שלא תואם את מה שנאמר בראיון
+הוכחות רק מהתקופה האחרונה לפני ההגשה
+
+
+**אילו מסמכים צריך להליך המדורג?** בין היתר: טופס אש/6, דרכון זר בתוקף לשנתיים, תעודת לידה, תעודת מצב אישי עדכנית, תעודת נישואין, תעודת יושר, מכתב הסבר ותצהירים, והוכחות למגורים משותפים בשנה האחרונה.
+
+**כמה זמן יש להשלים מסמכים חסרים?** 45 יום מקבלת רשימת ההשלמות, עם אפשרות להארכה של עד 45 יום נוספים. אחרת התיק מבוטל.
+
+**האם צריך אפוסטיל על המסמכים מחו״ל?** בדרך כלל כן: מסמכי מצב אישי מחו״ל צריכים אימות (אפוסטיל או אימות קונסולרי) ותרגום נוטריוני.
+
+**מה עושים אם אי אפשר להשיג מסמך ממדינת המוצא?** מאז יולי 2026 אפשר במקרים חריגים לפתוח תיק בלי מסמך אחד, אם מוכיחים מאמץ אמיתי ויש אישור רשמי שאי אפשר להשיג אותו. כדאי לבדוק את זה מול עורך דין לפני ההגשה.
+
+## חידוש רישיון בהליך המדורג (he)
+URL: https://ilanaungerlaw.com/hidush-rishyon-hlich-medurag/
+
+בהליך המדורג הרישיון של בן הזוג הזר מתחדש כמה פעמים, ולפני כל חידוש הרשות בודקת מחדש את הקשר. איחור בהגשה הוא אחת הטעויות היקרות ביותר — הנה מה שצריך לדעת.
+
+### מתי מגישים
+את בקשת החידוש מגישים באופן מקוון שלושה חודשים לפני שהרישיון מסתיים. כדאי לסמן את התאריך כבר כשמקבלים רישיון חדש.
+
+### מה קורה אם מאחרים
+בקשה שמוגשת יותר מ-180 יום אחרי תום הרישיון נסגרת אוטומטית, בלי הודעה. המשמעות עלולה להיות עצירת ההליך ושהייה בלי מעמד. אם כבר איחרתם — פנו לעורך דין מיד, לפני כל צעד נוסף.
+
+### מה בודקים בחידוש
+שהקשר עדיין כן ובלעדי
+שאתם עדיין גרים יחד ומרכז החיים בישראל
+שאין מניעה פלילית או ביטחונית חדשה
+שאין שינוי בנסיבות
+דרכון זר בתוקף לשנתיים לפחות
+בדרך כלל יש גם ראיון. איך מתכוננים — בעמוד הכנה לראיון.
+
+### לכמה זמן ניתן החידוש
+הרישיון הראשון ניתן לשנה. מאז עדכון יולי 2026 החידושים הבאים יכולים להינתן לעד שנתיים — לפי שיקול דעת הרשות, לא באופן אוטומטי. בנוהל לידועים בציבור: אם אי אפשר להחליט ביום הבקשה, הרישיון מוארך בחצי שנה עד להחלטה.
+
+### נסיעות לחו״ל בזמן ההליך
+נסיעות קצרות הן חלק מהחיים, אבל שהייה ארוכה בחו״ל עלולה לעורר שאלה לגבי מרכז החיים — ולבני זוג נשואים היא משפיעה גם על התנאי לאזרחות: 3 מתוך 4 שנות ה-א/5 בישראל, כולל השנתיים האחרונות ברצף.
+
+**מתי צריך להגיש בקשה לחידוש רישיון בהליך המדורג?** שלושה חודשים לפני תום הרישיון, באופן מקוון.
+
+**מה קורה אם הרישיון פג ולא הגשתי חידוש?** בקשה שמוגשת יותר מ-180 יום אחרי תום הרישיון נסגרת אוטומטית. גם איחור קצר יוצר סיכון — כדאי לפנות לעורך דין מיד.
+
+**האם יש ראיון בכל חידוש?** לפי הנהלים, לפני כל חידוש מתקיימים ראיון ובדיקות מחדש של הקשר, המגורים המשותפים והיעדר מניעה.
+
+**האם אפשר לקבל חידוש לשנתיים?** כן, מאז יולי 2026 אחרי השנה הראשונה אפשר לקבל חידושים של עד שנתיים — לפי שיקול דעת הרשות.
+
+## סיום ההליך המדורג: אזרחות או תושבות קבע (he)
+URL: https://ilanaungerlaw.com/siyum-hlich-medurag-ezrachut/
+
+אחרי שנים של חידושים מגיע השלב האחרון — בקשה לסיים את ההליך המדורג. גם כאן יש תנאים ומועדים, ובני זוג נשואים צריכים לבחור בין אזרחות לתושבות קבע.
+
+### בני זוג נשואים
+אחרי 4 שנים במעמד א/5 אפשר לבקש לסיים את ההליך, ובן הזוג הישראלי צריך להודיע לרשות שלושה חודשים מראש. בני הזוג בוחרים בין אזרחות לבין תושבות קבע.
+
+### התנאים לאזרחות
+שהייה בישראל 3 מתוך 4 שנות ה-א/5, כולל השנתיים האחרונות ברצף
+עמידה בתנאי סעיף 7 לחוק האזרחות
+הצהרת אמונים
+לפני ההחלטה בודקים שוב את הקשר, את המגורים המשותפים ואת היעדר המניעה. מאז יולי 2026 גם סגן מנהל לשכה רשאי לאשר בקשות לאזרחות.
+
+### ידועים בציבור ובני אותו מין
+בסוף ההליך לפי נוהל 5.2.0009 מבקשים תושבות קבע בלשכה שבה מתנהל התיק, ושני בני הזוג מתייצבים אישית. אם התנאים עדיין לא מתקיימים, מנהל הלשכה רשאי להאריך את רישיון ה-א/5 בשנה נוספת.
+
+### מה יכול לעכב בשלב הזה
+שהייה ארוכה בחו״ל שפוגעת בתנאי השהייה לאזרחות
+שינוי במצב האישי שלא דווח
+מניעה פלילית או ביטחונית שהתגלתה
+
+
+**מתי מקבלים אזרחות בהליך המדורג?** בני זוג נשואים יכולים לבקש אזרחות אחרי 4 שנים במעמד א/5, אם שהו בישראל 3 מתוך 4 השנים, כולל השנתיים האחרונות ברצף, ועומדים בשאר התנאים.
+
+**האם ידועים בציבור מקבלים אזרחות בסוף ההליך?** בסוף ההליך לפי נוהל 5.2.0009 ניתנת תושבות קבע. אזרחות אינה חלק מהנוהל הזה.
+
+**מה ההבדל בין אזרחות לתושבות קבע?** אזרח מקבל דרכון ישראלי וזכות הצבעה בבחירות לכנסת. תושב קבע חי ועובד בישראל עם רוב הזכויות, אבל בלי דרכון ישראלי ובלי הצבעה לכנסת.
+
+**צריך להודיע מראש על סיום ההליך?** כן. לבני זוג נשואים — בן הזוג הישראלי מודיע לרשות שלושה חודשים לפני הבקשה לסיום ההליך.
+
+## ילדים של בן הזוג הזר בהליך המדורג (he)
+URL: https://ilanaungerlaw.com/yeladim-hlich-medurag/
+
+כשלבן הזוג הזר יש ילדים מקשר קודם, הם יכולים להצטרף להליך — אבל יש תנאים נוספים, והחשוב שבהם הוא עמדת ההורה האחר.
+
+### אילו מסמכים צריך
+לכל ילד קטין: תעודת לידה, דרכון ועמדת ההורה האחר. לילדים מעל גיל 14 צריך גם תעודת יושר.
+
+### עמדת ההורה האחר
+הרשות שולחת להורה האחר הודעה בדואר רשום, ויש לו שישה חודשים להגיב. אם לא הגיב — רואים בכך היעדר התנגדות. אם הוא מתנגד להגירת הילד לישראל, הילד לא יקבל מעמד במסגרת ההליך.
+
+### התנגדות רק לתושבות קבע
+בנוהל לידועים בציבור: אם ההורה האחר מתנגד רק לתושבות קבע, הילד יכול לקבל א/5, אבל תושבות קבע רק בגיל 18.
+
+### ילדים מעל גיל 15
+לילד מעל גיל 15 צריך להוכיח משמורת של שנתיים לפחות לפני הגשת הבקשה.
+
+**האם הילדים של בן הזוג הזר יכולים לקבל מעמד בהליך המדורג?** כן, ילדים קטינים יכולים להצטרף, בכפוף לעמדת ההורה האחר ולתנאים נוספים — למשל משמורת של שנתיים לפחות לילדים מעל גיל 15.
+
+**מה קורה אם ההורה האחר לא עונה?** יש לו שישה חודשים להגיב להודעה בדואר רשום. אם לא הגיב — רואים בכך היעדר התנגדות.
+
+**מה קורה אם ההורה האחר מתנגד?** אם הוא מתנגד להגירת הילד לישראל, הילד לא יקבל מעמד במסגרת ההליך. במצב כזה כדאי להתייעץ על הדרכים המשפטיות האפשריות.
+
+## הפסקת ההליך המדורג: פרידה, פטירה ואלימות (he)
+URL: https://ilanaungerlaw.com/hafsakat-hlich-medurag/
+
+ההליך המדורג מבוסס על הקשר בין בני הזוג, ולכן כשהקשר נגמר — בדרך כלל גם ההליך נעצר. אבל לא תמיד זה הסוף: יש מצבים שבהם אפשר לבקש להישאר.
+
+### מתי ההליך נפסק
+בני הזוג נפרדו או הפסיקו לגור יחד
+בן הזוג הישראלי נפטר
+התגלתה מניעה פלילית או ביטחונית
+על הפסקת ההליך חלים נהלים ייעודיים של הרשות.
+
+### פטירת בן הזוג הישראלי
+במקרה של פטירה ההליך לא ממשיך כרגיל, אבל אפשר לבקש לבחון את המשך המעמד — בהתאם לשלב שבו נמצא ההליך ולקשר של בן הזוג הזר לישראל, למשל ילדים משותפים.
+
+### אלימות במשפחה
+כשהקשר הסתיים בגלל אלימות של בן הזוג הישראלי, יש נוהל שמאפשר לבחון מתן מעמד למרות הפרידה. חשוב לתעד: תלונות, מסמכים רפואיים, פניות לגורמי רווחה. אם אתם במצב כזה — אתם לא חייבים להישאר בקשר מסוכן כדי לשמור על מעמד.
+
+### מה עושים עכשיו
+אם ההליך נעצר ואין עילה הומניטרית, הרשות עשויה לדרוש לצאת מהארץ בתוך תקופה קצרה מההחלטה. לכן חשוב לפנות לעורך דין מוקדם, לפני שמתקבלת החלטה, ולבדוק אם יש בסיס להמשך מעמד — למשל ילדים משותפים בישראל, שלב מתקדם בהליך או שיקולים הומניטריים.
+
+**מה קורה להליך המדורג אחרי גירושין או פרידה?** בדרך כלל ההליך נעצר. במקרים מסוימים — למשל ילדים משותפים בישראל, שלב מתקדם בהליך או אלימות — אפשר לבקש לבחון המשך מעמד.
+
+**מה קורה אם בן הזוג הישראלי נפטר?** יש נוהל ייעודי לבחינת המשך המעמד במקרה של פטירה. הבחינה תלויה בשלב ההליך ובקשר לישראל.
+
+**אני בקשר אלים — האם אאבד את המעמד אם אעזוב?** לא בהכרח. יש נוהל שמאפשר לבחון מעמד למרות הפרידה כשהקשר הסתיים בגלל אלימות. פנו לעורך דין ולגורמי סיוע, ושמרו תיעוד.

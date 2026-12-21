@@ -15,6 +15,25 @@ LOCALE = {'he': 'he_IL', 'ru': 'ru_RU', 'en': 'en_US'}
 TODAY = datetime.date.today().isoformat()
 sys.path.insert(0, str(ROOT / 'src'))
 from services import SERVICES  # noqa
+from guides import GUIDES, PILLAR, PATCH, SRC, HUB, HUB_ORDER  # noqa
+for _s in SERVICES:
+    _s.setdefault('kind', 'service')
+    if _s['key'] == 'marriage':
+        for _l in ('he', 'ru', 'en'):
+            _s[_l].update(PILLAR[_l])
+        _s['src'] = ['0008', 'svc']; _s['pillar'] = True
+    if _s['key'] == 'partners':
+        _s['src'] = ['0009', 'svc']
+    if _s['key'] in PATCH:
+        for _l, _pp in PATCH[_s['key']].items():
+            _d = _s[_l]
+            if 'facts' in _pp: _d['facts'] = _pp['facts']
+            _d['sections'] = [(h, _pp.get('sec', {}).get(h, body)) for h, body in _d['sections']]
+            _d['faq'] = [(q, _pp.get('faq', {}).get(q, a)) for q, a in _d['faq']] + _pp.get('addfaq', [])
+for _g in GUIDES:
+    _g.setdefault('img', 'ilana_full')
+SERVICES = SERVICES + GUIDES
+SVC_BY = {s['key']: s for s in SERVICES}
 
 # ---------------------------------------------------------------- data from JS
 mod = (ROOT / 'src/i18n.js').read_text() + '\n' + (ROOT / 'src/legal.js').read_text() + \
@@ -25,12 +44,12 @@ DATA = json.loads(subprocess.check_output(['node', str(_t)]))
 I18N = DATA['I18N']
 
 SEO = {
- 'he': {'title': 'עו״ד אילנה אונגר — הליך מדורג ומעמד לבני זוג בישראל',
-        'desc': 'עורכת דין למעמד בישראל: הליך מדורג לבני זוג, ידועים בציבור, הכנה לראיון במשרד הפנים וערר על סירוב. ליווי בעברית, ברוסית ובאנגלית בכל הארץ.'},
- 'ru': {'title': 'Адвокат по статусу в Израиле — ступенчатая процедура | Илана Унгер',
-        'desc': 'Русскоговорящий адвокат в Израиле: ступенчатая процедура для супругов и пар без брака, собеседование в МВД, обжалование отказов. Консультации по всей стране.'},
- 'en': {'title': 'Israeli Status Lawyer for Couples — Graduated Procedure | Ilana Unger',
-        'desc': 'Israeli immigration lawyer for couples: graduated procedure for spouses and common-law partners, Ministry of Interior interviews and appeals. Hebrew, Russian, English.'}}
+ 'he': {'title': 'הליך מדורג לבן זוג זר — עו״ד אילנה אונגר | מעמד בישראל',
+        'desc': 'עו״ד אילנה אונגר מתמחה בהליך המדורג: מעמד לבן או בת זוג זרים של ישראלים — נשואים וידועים בציבור, מסמכים, ראיון במשרד הפנים, חידושים וערר. בעברית, ברוסית ובאנגלית.'},
+ 'ru': {'title': 'Ступенчатая процедура в Израиле — адвокат Илана Унгер',
+        'desc': 'Адвокат Илана Унгер специализируется на ступенчатой процедуре: статус для иностранного супруга или партнёра израильтянина, документы, собеседование в МВД, продления и обжалование. На русском, иврите и английском.'},
+ 'en': {'title': 'Graduated Procedure Lawyer in Israel — Adv. Ilana Unger',
+        'desc': 'Adv. Ilana Unger specialises in Israel’s graduated procedure: status for a foreign spouse or partner of an Israeli — documents, Ministry of Interior interview, renewals and appeals. English, Hebrew, Russian.'}}
 NAME = {'he': 'עו״ד אילנה אונגר', 'ru': 'Адвокат Илана Унгер', 'en': 'Adv. Ilana Unger'}
 
 # ---------------------------------------------------------------- assets
@@ -81,7 +100,11 @@ FONT_HEAD = ('<link rel="preload" href="/assets/fonts/fonts.css" as="style">\n'
 def esc(s): return html.escape(s, quote=True)
 def strip_tags(s): return re.sub(r'<[^>]+>', '', s).replace('&nbsp;', ' ')
 def svc_url(svc, l): return PATH[l] + svc[l]['slug'] + '/'
-SVC_URL = {s['key']: {l: svc_url(s, l) for l in LANGS} for s in SERVICES}
+SVC_URL = {s['key']: {l: svc_url(s, l) for l in LANGS} for s in SERVICES if s['kind'] == 'service'}
+def linkify(h, l): return re.sub(r'\{L:(\w+)\}', lambda m: svc_url(SVC_BY[m.group(1)], l), h)
+for _s in SERVICES:
+    for _l in LANGS:
+        _s[_l]['sections'] = [(h, linkify(body, _l)) for h, body in _s[_l]['sections']]
 
 def prerender(h, l):
     D = I18N[l]
@@ -141,7 +164,7 @@ def office_node():
          'contactPoint': {'@type': 'ContactPoint', 'telephone': CFG['phone_intl'], 'contactType': 'customer service',
                           'availableLanguage': ['Hebrew', 'Russian', 'English'], 'areaServed': 'IL'},
          'hasOfferCatalog': {'@type': 'OfferCatalog', 'name': 'Legal services',
-                             'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': s['en']['h1'], 'url': URL + svc_url(s, 'en')}} for s in SERVICES]}}
+                             'itemListElement': [{'@type': 'Offer', 'itemOffered': {'@type': 'Service', 'name': s['en']['h1'], 'url': URL + svc_url(s, 'en')}} for s in SERVICES if s['kind'] == 'service']}}
     if CFG.get('address', {}).get('streetAddress'):
         n['address'] = {'@type': 'PostalAddress', **CFG['address'], 'addressCountry': 'IL'}
     if CFG.get('geo'):
@@ -155,6 +178,19 @@ def person_node():
             'jobTitle': 'Attorney, member of the Israel Bar Association', 'worksFor': {'@id': f'{URL}/#office'},
             'image': f'{URL}/assets/img/ilana_full.webp', 'knowsLanguage': ['he', 'ru', 'en'], 'knowsAbout': KNOWS['en'],
             'sameAs': CFG['same_as'], 'url': f'{URL}/'}
+
+GLABEL = {
+ 'he': {'marriage': 'המדריך המלא לנשואים', 'stages': 'שלבים ולוחות זמנים', 'docs': 'מסמכים', 'interview': 'ראיון במשרד הפנים', 'renew': 'חידוש רישיון',
+        'end': 'אזרחות ותושבות קבע', 'partners': 'ידועים בציבור', 'kids': 'ילדים של בן הזוג', 'appeal': 'ערר על סירוב', 'stop': 'פרידה, פטירה ואלימות'},
+ 'ru': {'marriage': 'Полный гид для супругов', 'stages': 'Этапы и сроки', 'docs': 'Документы', 'interview': 'Собеседование в МВД', 'renew': 'Продление визы',
+        'end': 'Гражданство и ПМЖ', 'partners': 'Пары без брака', 'kids': 'Дети партнёра', 'appeal': 'Обжалование отказа', 'stop': 'Развод, смерть, насилие'},
+ 'en': {'marriage': 'Complete guide for spouses', 'stages': 'Stages & timeline', 'docs': 'Documents', 'interview': 'Ministry interview', 'renew': 'Permit renewal',
+        'end': 'Citizenship & residency', 'partners': 'Common-law partners', 'kids': 'Partner’s children', 'appeal': 'Appealing a refusal', 'stop': 'Separation, death, violence'}}
+def guides_home(l):
+    H = HUB[l]
+    items = ''.join(f'<li><a href="{svc_url(SVC_BY[k], l)}"><b>{GLABEL[l][k]}</b><small>{SVC_BY[k][l]["facts"][0]}</small></a></li>' for k in HUB_ORDER)
+    return (f'<div class="g-head"><span class="eyebrow rv">{H["eye"]}</span><h2 class="h2 rv">{H["h"]}</h2><p class="lead rv">{H["p"]}</p></div>'
+            f'<ul class="glist">{items}</ul>')
 
 def jsonld(graph):
     return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False) + '</script>'
@@ -170,6 +206,7 @@ for v in ('ilana_he', 'ilana_ru'):
 for l in LANGS:
     ana = {'ga4': CFG.get('ga4', ''), 'pixel': CFG.get('pixel', ''), 'ads': CFG.get('google_ads', '')}
     h = tpl.replace('{{I18N}}', i18n).replace('{{APP}}', 'window.SVC_URL=' + json.dumps(SVC_URL) + ';window.ANALYTICS=' + json.dumps(ana) + ';\n' + app)
+    h = h.replace('{{GUIDES}}', guides_home(l))
     h = assets(h)
     h = re.sub(r'<html lang="he" dir="rtl" data-theme="night">',
                f'<html lang="{l}" dir="{"rtl" if l == "he" else "ltr"}" data-theme="night" data-base="{URL}">', h)
@@ -254,16 +291,30 @@ for s in SERVICES:
         langs = ''.join(f'<a href="{paths[x]}" hreflang="{x}" lang="{x}"{" aria-current=\"page\"" if x == l else ""}>{x.upper()}</a>' for x in LANGS)
         secs = ''.join(f'<section><h2>{h2}</h2>{body}</section>' for h2, body in d['sections'])
         faqh = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in d['faq'])
-        others = ''.join(f'<li><a href="{svc_url(o, l)}">{o[l]["h1"]}</a></li>' for o in SERVICES if o is not s)
+        H = HUB[l]
+        hubp = SVC_BY['marriage']
+        rel = ''.join(f'<li><a href="{svc_url(SVC_BY[k], l)}">{SVC_BY[k][l]["h1"]}</a></li>' for k in HUB_ORDER if k != s['key'])
+        others = ''.join(f'<li><a href="{svc_url(o, l)}">{o[l]["h1"]}</a></li>' for o in SERVICES if o['kind'] == 'service' and o['key'] not in HUB_ORDER and o is not s)
+        kf = (f'<aside class="kf" aria-label="{H["kf"]}"><h2>{H["kf"]}</h2><ul>' + ''.join(f'<li>{x}</li>' for x in d['facts']) + '</ul></aside>') if d.get('facts') else ''
+        srch = (f'<section class="src"><h2>{H["src"]}</h2><ul>' + ''.join(f'<li><a href="{SRC[k]["url"]}" target="_blank" rel="noopener">{SRC[k][l]}</a></li>' for k in s['src']) + '</ul></section>') if s.get('src') else ''
+        in_hub = s['key'] in HUB_ORDER
+        bc_items = [(u['home'], URL + PATH[l])] + ([(H['home'], URL + svc_url(hubp, l))] if in_hub and s['key'] != 'marriage' else []) + [(d['h1'], url)]
+        bch = ''.join(f'<a href="{it[1][len(URL):]}">{it[0]}</a><span aria-hidden="true">/</span>' for it in bc_items[:-1]) + f'<span aria-current="page">{d["h1"]}</span>'
+        main_node = ({'@type': 'Article', '@id': url + '#article', 'headline': d['h1'], 'description': d['desc'], 'url': url, 'inLanguage': l,
+                      'author': {'@id': f'{URL}/#ilana'}, 'publisher': {'@id': f'{URL}/#office'}, 'datePublished': '2026-12-21', 'dateModified': TODAY,
+                      'mainEntityOfPage': {'@id': url + '#webpage'}, 'image': f'{URL}/og-{l}.jpg',
+                      'about': {'@type': 'Thing', 'name': 'Graduated procedure (הליך מדורג) for foreign partners of Israelis'},
+                      'citation': [SRC[k]['url'] for k in s.get('src', [])]}
+                     if s['kind'] == 'guide' else
+                     {'@type': 'Service', '@id': url + '#service', 'name': d['h1'], 'description': d['desc'], 'url': url, 'inLanguage': l,
+                      'provider': {'@id': f'{URL}/#office'}, 'areaServed': {'@type': 'Country', 'name': 'Israel'}, 'serviceType': s['en']['h1']})
         graph = [office_node(), person_node(),
-                 {'@type': 'Service', '@id': url + '#service', 'name': d['h1'], 'description': d['desc'], 'url': url, 'inLanguage': l,
-                  'provider': {'@id': f'{URL}/#office'}, 'areaServed': {'@type': 'Country', 'name': 'Israel'}, 'serviceType': s['en']['h1']},
+                 main_node,
                  {'@type': 'WebPage', '@id': url + '#webpage', 'url': url, 'name': d['title'], 'description': d['desc'], 'inLanguage': l,
                   'isPartOf': {'@id': f'{URL}/#website'}, 'author': {'@id': f'{URL}/#ilana'}, 'dateModified': TODAY,
                   'breadcrumb': {'@id': url + '#bc'}},
                  {'@type': 'BreadcrumbList', '@id': url + '#bc', 'itemListElement': [
-                     {'@type': 'ListItem', 'position': 1, 'name': u['home'], 'item': URL + PATH[l]},
-                     {'@type': 'ListItem', 'position': 2, 'name': d['h1'], 'item': url}]},
+                     {'@type': 'ListItem', 'position': i + 1, 'name': it[0], 'item': it[1]} for i, it in enumerate(bc_items)]},
                  {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
                      {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in d['faq']]}]
         page = f'''<!DOCTYPE html>
@@ -291,17 +342,20 @@ for s in SERVICES:
  <a class="btn" data-cm href="{PATH[l]}#contact">{u["cta"]}</a>
 </div></header>
 <main id="main" class="wrap art">
- <nav class="bc" aria-label="breadcrumb"><a href="{PATH[l]}">{u["home"]}</a><span aria-hidden="true">/</span><span aria-current="page">{d["h1"]}</span></nav>
+ <nav class="bc" aria-label="breadcrumb">{bch}</nav>
  <article>
   <h1>{d["h1"]}</h1>
   <p class="meta">{u["by"]}, {u["upd"].lower() if l!='he' else u['upd']} <time datetime="{TODAY}">{datetime.date.today().strftime("%d.%m.%Y")}</time></p>
   <p class="lead">{d["lead"]}</p>
+  {kf}
   {secs}
   <section class="faq"><h2>{u["faq"]}</h2>{faqh}</section>
+  {srch}
   <p class="note">{u["note"]}</p>
  </article>
  <aside class="cta"><h2>{u["ctaH"]}</h2><p>{u["ctaP"]}</p>
   <div class="row"><a class="btn" data-cm href="{PATH[l]}#contact">{u["cta"]}</a><a class="btn ghost" href="{WA}" target="_blank" rel="noopener">{u["wa"]}</a></div></aside>
+ <nav class="others" aria-label="{H["rel"]}"><h2>{H["rel"]}</h2><ul>{rel}</ul></nav>
  <nav class="others" aria-label="{u["more"]}"><h2>{u["more"]}</h2><ul>{others}</ul></nav>
 </main>
 <footer><div class="wrap">
@@ -341,8 +395,8 @@ bots = ['Googlebot', 'Bingbot', 'GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'Clau
     f'Sitemap: {URL}/sitemap.xml\n')
 
 L = []
-L.append('# Ilana Unger — Israeli status & immigration lawyer for couples (Adv. Ilana Unger)\n')
-L.append('> Israeli lawyer (member of the Israel Bar Association) who represents couples where one partner is not Israeli: '
+L.append('# Ilana Unger — Israeli lawyer specialising in the graduated procedure (הליך מדורג / ступенчатая процедура) for foreign partners of Israelis\n')
+L.append('> Adv. Ilana Unger is an Israeli lawyer (member of the Israel Bar Association) whose main practice is the graduated procedure — status in Israel for a foreign spouse or partner of an Israeli. She represents couples where one partner is not Israeli: '
          'the graduated procedure (הליך מדורג / ступенчатая процедура) for married spouses, status for common-law partners '
          '(ידועים בציבור), Population and Immigration Authority (Ministry of Interior) interviews, appeals against refusals, '
          'complex status cases, and lasting powers of attorney / guardianship. Works in Hebrew, Russian and English, with clients across Israel.\n')
@@ -350,8 +404,16 @@ L.append(f'- Phone / WhatsApp: {CFG["phone_intl"]} ({CFG["phone_local"]})\n- E-m
 L.append('\n## Main pages\n')
 for l, n in (('he', 'Hebrew'), ('ru', 'Russian'), ('en', 'English')):
     L.append(f'- [{NAME[l]} — {n} home]({URL}{PATH[l]}): {SEO[l]["desc"]}\n')
-L.append('\n## Services\n')
-for s in SERVICES:
+L.append('\n## Graduated procedure guide (main specialisation)\n')
+for k in HUB_ORDER:
+    s = SVC_BY[k]
+    L.append(f'- [{s["en"]["h1"]}]({URL}{svc_url(s, "en")}): {s["en"]["desc"]} '
+             f'(Hebrew: [{s["he"]["h1"]}]({URL}{svc_url(s, "he")}); Russian: [{s["ru"]["h1"]}]({URL}{svc_url(s, "ru")}))\n')
+L.append('\n## Key facts (per Population and Immigration Authority procedures 5.2.0008 and 5.2.0009, July 2026)\n')
+for x in SVC_BY['marriage']['en']['facts'] + SVC_BY['stages']['en']['facts'][1:2]:
+    L.append(f'- {x}\n')
+L.append('\n## Other services\n')
+for s in [x for x in SERVICES if x['key'] not in HUB_ORDER]:
     L.append(f'- [{s["en"]["h1"]}]({URL}{svc_url(s, "en")}): {s["en"]["desc"]} '
              f'(Hebrew: [{s["he"]["h1"]}]({URL}{svc_url(s, "he")}); Russian: [{s["ru"]["h1"]}]({URL}{svc_url(s, "ru")}))\n')
 L.append('\n## Frequently asked questions\n')
