@@ -1,6 +1,6 @@
 /* ============================ APP ============================ */
 const PHONE='972528445721';
-const VIDEOS={he:['{{VID:ilana_he}}','{{POSTER:poster_he}}'],ru:['{{VID:ilana_ru}}','{{POSTER:poster_ru}}']};VIDEOS.en=VIDEOS.he; // Netlify: ['/vid/ilana_he.mp4','/img/poster_he.jpg']
+const VIDEOS={he:['{{VID:ilana_he}}','{{POSTER:poster2_he}}'],ru:['{{VID:ilana_ru}}','{{POSTER:poster2_ru}}']};VIDEOS.en=VIDEOS.he; // Netlify: ['/vid/ilana_he.mp4','/img/poster_he.jpg']
 let LANG='he';
 const FACE='{{IMG:face}}';
 const PROD=!!document.documentElement.dataset.base;
