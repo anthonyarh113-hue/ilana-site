@@ -2880,7 +2880,7 @@ function revHold(ms){revPause=performance.now()+(ms||5000)}
  function step(t){revT=0;if(!revOn)return;const dt=Math.min(64,t-revLast);revLast=t;
   if(t>revPause&&!document.documentElement.classList.contains('a-motion')){
    const half=tr.scrollWidth/2;if(Math.abs(revAcc-tr.scrollLeft)>2)revAcc=tr.scrollLeft;
-   revAcc+=dt*(innerWidth<760?.032:.042);if(revAcc>=half)revAcc-=half;tr.scrollLeft=revAcc}
+   revAcc+=dt*(innerWidth<760?.045:.05);if(revAcc>=half)revAcc-=half;tr.scrollLeft=revAcc}
   else revAcc=tr.scrollLeft;
   revT=requestAnimationFrame(step)}
 })();
