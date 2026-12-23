@@ -1946,6 +1946,124 @@ html[data-theme=day] .atmos .win.w2{background-image:url("/assets/img/win_day_w2
 }
 @media (min-width:761px){html[lang=he] .pv-line{max-width:min(20ch,54vw)}.pv-line{max-width:min(18ch,54vw)}}
 
+/* ===================== v22 — no scroll-scrubbing anywhere, phone v2 ===================== */
+/* desktop: problem + process are normal sections (time-driven animation, nothing tied to scroll) */
+@media (min-width:761px){
+  html.flow #problem .pv{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,420px);column-gap:clamp(36px,6vw,110px);row-gap:28px;align-items:center;height:auto;padding-top:calc(60px + var(--swfs) * .9 + 10px);padding-bottom:90px}
+  html.flow #problem .pv-top{grid-column:1/-1}
+  html.flow #problem .pv-lines{grid-column:1;margin-top:0;gap:22px}
+  html.flow #problem .pvc{grid-column:2;position:relative;inset:auto;top:auto;width:100%;margin:0;transform:rotate(1.2deg)}
+  html.flow[dir=rtl] #problem .pvc{transform:rotate(-1.2deg)}
+  html.flow .pv-line{font-size:clamp(24px,2.3vw,36px);max-width:none;padding-inline-start:22px}
+  html.flow .pv-final p{font-size:clamp(26px,2.6vw,40px);max-width:none}
+  html.flow #process .prv{height:auto;padding-top:calc(60px + var(--swfs) * .9 + 10px);padding-bottom:90px}
+  html.flow .pp{width:min(560px,100%)}
+  html.flow #problem .stage>.sword,html.flow #process .stage>.sword{top:clamp(40px,5vw,70px)}
+}
+html.flow #problem .pvc{transition:box-shadow .8s,border-color .8s}
+
+/* desktop: about 12% calmer type */
+@media (min-width:761px){
+  :root{--swfs:clamp(64px,10.5vw,190px)}
+  .h2{font-size:clamp(32px,3.3vw,54px)}
+  #about .h2{font-size:clamp(28px,2.9vw,46px)}
+  .hero .h1{font-size:clamp(38px,4vw,66px)}
+  html[lang=ru] .hero .h1{font-size:clamp(36px,4.9vw,80px)}
+  html[lang=he] .hero .h1{font-size:clamp(40px,5.6vw,90px)}
+}
+
+/* services cards (phones) */
+.srow-ill{display:none}
+@media (max-width:760px){
+  .slist{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:6px 16px 20px;scrollbar-width:none;counter-reset:none}
+  .slist::-webkit-scrollbar{display:none}
+  .slist .srow{flex:0 0 76%;scroll-snap-align:center;display:flex;flex-direction:column;border:1px solid var(--line2)!important;border-radius:22px;padding:16px 18px 18px!important;background:var(--card);box-shadow:0 18px 40px -28px rgba(0,0,0,.55)}
+  .slist .srow::before,.slist .srow::after{display:none!important}
+  .slist .srow>div{padding:0!important;display:flex;flex-direction:column;flex:1}
+  .slist .srow .smore{margin-top:auto;padding-top:12px}
+  .srow-ill{display:block;position:relative;height:118px;margin:-2px 0 10px;border-radius:14px;background:radial-gradient(70% 80% at 50% 45%,rgba(var(--acc-rgb),.12),transparent 70%)}
+  .srow-ill svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+  .srow-ill path,.srow-ill circle,.srow-ill rect{fill:none;stroke:var(--acc);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+  html[data-theme=day] .srow-ill path,html[data-theme=day] .srow-ill circle,html[data-theme=day] .srow-ill rect{stroke:#6d4a26}
+  .srow-ill .dk{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.3s var(--ease)}
+  .srow-ill .pk{opacity:0;transform:scale(.5);transition:opacity .5s 1s,transform .6s 1s cubic-bezier(.2,1.3,.4,1)}
+  .srow-ill .rej{opacity:0;transition:opacity .5s 1.1s}
+  .srow.seen .srow-ill .dk{stroke-dashoffset:0}
+  .srow.seen .srow-ill .pk{opacity:1;transform:none}
+  .srow.seen .srow-ill .rej{opacity:1}
+  .srow-ill .seal{fill:rgba(var(--acc-rgb),.16)!important}.srow-ill .tick{stroke-width:3.2!important}
+  .srow-ill .bub{fill:rgba(var(--acc-rgb),.1)!important}.srow-ill .dots{stroke-width:7!important}
+  .srow-ill .fillh{fill:rgba(194,85,63,.85)!important;stroke:none!important}
+  .srow-ill .rej rect,.srow-ill .rej path{stroke:#c2553f!important;stroke-width:3!important}
+  .srow-ill .sealin{stroke-dasharray:3 4}
+  html.a-motion .srow-ill .dk{stroke-dashoffset:0;transition:none}html.a-motion .srow-ill .pk,html.a-motion .srow-ill .rej{opacity:1;transform:none;transition:none}
+  .srow h3{font-size:18px!important}
+  .srow p{font-size:13.5px!important;margin-top:6px}
+}
+
+/* guide (phones): compact rows, first 5 topics + "all topics" */
+.g-more{display:none}
+@media (max-width:760px){
+  .glist small{display:none}
+  .glist a{padding:13px 16px!important;border-radius:14px}
+  .glist b{font-size:16px!important}
+  .glist li:nth-child(n+6){display:none}
+  .glist.all li{display:block}
+  .g-more{display:flex;align-items:center;justify-content:center;width:100%;margin-top:12px;min-height:46px;border-radius:14px;border:1px solid rgba(var(--acc-rgb),.45);background:transparent;color:var(--ink);font:500 13px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase}
+  html[lang=he] .g-more{letter-spacing:.02em;font-size:14px}
+}
+
+/* phones: ~15% further zoomed out, section heads centred */
+@media (max-width:760px){
+  :root{--swfs:clamp(30px,9vw,42px)}
+  .sec{padding-top:46px;padding-bottom:46px}
+  .h2,.prv .h2,#about .h2,#film .h2,#process .prv .h2,html[lang=en] #about .h2{font-size:clamp(21px,5.9vw,25px)!important}
+  .lead{font-size:14px}
+  .eyebrow{font-size:10.5px}
+  html[lang] .hero .h1{font-size:clamp(23px,6.5vw,30px)}
+  html[lang=he] .hero .h1{font-size:clamp(25px,7.2vw,32px)}
+  .hero .lead{font-size:14px}
+  .a-media{width:68%}
+  .a-points li{font-size:13.5px}
+  html.flow .pv-line{font-size:clamp(16px,4.5vw,20px)!important}
+  html.flow .pv-final p{font-size:clamp(18px,5vw,22px)!important}
+  .pr-step b{font-size:19px}.pr-step p{font-size:13.5px}
+  .rev q{font-size:13.5px}
+  .faqgrid button,.qbtn{font-size:13.5px}
+  .qans p{font-size:13.5px}
+  /* centred heads */
+  .svc-head,.rev-top,.guide .g-head,.faqhead,.khead,#film .fgrid>div:first-child,#about .a-text,#process .pr-cap,#problem .pv-top{text-align:center}
+  .svc-head,.rev-top{flex-direction:column;align-items:center}
+  .lead,.svc-head .lead,.khead .lead{margin-inline:auto}
+  #film .fgrid>div:first-child p.lead{margin:14px auto 22px!important}
+  #about .cta-row,#film .fgrid .rv:has(.btn){justify-content:center!important;display:flex}
+  #about .a-points{text-align:start}
+  #about .a-prof{align-items:center}.a-prof-l{justify-content:center}
+  #problem .pv-top{justify-content:center}
+  #process .pr-bars{justify-content:center}
+  #process .pr-step{justify-content:center}
+  .eyebrow{display:block}
+}
+@media (max-width:380px){
+  :root{--swfs:clamp(28px,8.8vw,36px)}
+  .h2,.prv .h2,#about .h2,#film .h2,#process .prv .h2{font-size:21px!important}
+  html[lang] .hero .h1{font-size:23px}
+  .slist .srow{flex-basis:82%}
+}
+@media (max-width:760px){
+  .slist .srow>.srow-ill{flex:0 0 auto!important;display:block!important;height:112px!important;padding:0!important}
+  .slist .srow{flex-basis:74%}
+}
+@media (max-width:760px){
+  .slist{align-items:stretch;height:auto!important;min-height:0!important}
+  .slist .srow{height:auto!important;min-height:0!important;align-items:stretch}
+  .slist .srow>div,.slist .srow>.srow-ill{margin:0!important;width:100%!important}
+  .slist .srow>.srow-ill{margin-bottom:12px!important}
+}
+@media (max-width:760px){.slist .srow .smore{align-self:flex-start}}
+@media (min-width:761px){html.flow .pv-line,html.flow[lang=he] .pv-line,html.flow .pv-final p{max-width:none!important}html.flow #problem .pv-lines{max-width:760px}}
+@media (min-width:761px){html.flow #problem .pv-lines{width:100%;justify-self:stretch}}
+
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
 </head>
@@ -2801,7 +2919,7 @@ function onFrame(){RAF=0;
   if(scrollY<innerHeight*1.4){const a=Math.max(.18,1-scrollY/(innerHeight*1.1)).toFixed(2);if(a!==EL._atm){EL._atm=a;document.documentElement.style.setProperty('--atm',a)}}
   // problem: one statement at a time
   const prob=el('prob','#problem');
-  if(!LITE&&inView(prob)){
+  if(false){
   const pp=secP(prob),L=PV||(PV=$$('#pvLines .pv-line')),N=L.length,fin=ease(seg(pp,.9,.98)),outL=ease(seg(pp,.83,.9));let act=0;
   const PB=EL.pb||(EL.pb=$$('#pvProg b'));
   L.forEach((e,i)=>{const a=.03+i*.205,t=seg(pp,a,a+.205),inn=ease(seg(t,0,.4)),out=i<N-1?ease(seg(t,.74,1)):outL;
@@ -2821,7 +2939,7 @@ function onFrame(){RAF=0;
   }
   // process: passport opens, then stamps
   const proc=el('proc','#process');
-  if(!LITE&&inView(proc)){const q=secP(proc),op=ease(seg(q,.02,.16));el('pp','#pp').style.setProperty('--open',op.toFixed(3));
+  if(false){const q=secP(proc),op=ease(seg(q,.02,.16));el('pp','#pp').style.setProperty('--open',op.toFixed(3));
   const q2=seg(q,.18,.94);setStage(q2<=0?-1:Math.min(4,Math.floor(q2*5)))}
   kick();
 }
@@ -2924,7 +3042,7 @@ $('#cbF').addEventListener('submit',e=>{e.preventDefault();const v=cbI.value.tri
   hashRoute();
   addEventListener('resize',()=>{clearTimeout(window.__rz);window.__rz=setTimeout(()=>{setStage(PS.act===-2?-1:PS.act);revState()},150)});
   dirty=true;kick();
-  if(LITE)flowMode();
+  flowMode();svcCards();
 })();
 
 /* film 3D tilt */
@@ -2970,6 +3088,16 @@ function flowMode(){
  const card=$('#pvc');if(card)io(card,()=>{if(pt)return;if(pi<0){pi=0;show(0)}pt=setInterval(()=>{pi=(pi+1)%5;show(pi);if(pi===3){clearInterval(dt);dt=setInterval(()=>{PVD+=3;const d=$('#pvcDays');if(d)d.textContent=PVD.toLocaleString('ru-RU')},120)}else clearInterval(dt)},2600)},()=>{clearInterval(pt);clearInterval(dt);pt=0});
  const pp=$('#pp');let st=0,si=-1;
  if(pp)io(pp,()=>{if(st)return;pp.classList.add('opened');const nx=()=>{si++;if(si>4)return;setStage(si);st=setTimeout(nx,1800)};st=setTimeout(nx,1100)},()=>{});
+}
+
+/* phones: services become swipeable cards, each with its own line drawing */
+function svcCards(){const ills=$$('#smWords .smw.ill'),rows=$$('#slist .srow');
+ rows.forEach((r,i)=>{if(!ills[i]||r.querySelector('.srow-ill'))return;const k=ills[i].cloneNode(true);k.className='srow-ill';r.prepend(k)});
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}}),{threshold:.5});rows.forEach(r=>io.observe(r));
+ // guide on phones: first 4 topics, then "show all"
+ const gl=$('#guide .glist');if(gl&&!gl.dataset.cut){gl.dataset.cut=1;const b=document.createElement('button');b.className='g-more';b.type='button';
+  b.textContent={he:'כל נושאי המדריך',ru:'Все темы гида',en:'All guide topics'}[document.documentElement.lang]||'All guide topics';
+  b.onclick=()=>{gl.classList.add('all');b.remove()};gl.after(b)}
 }
 
 </script>

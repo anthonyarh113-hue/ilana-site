@@ -190,7 +190,7 @@ function onFrame(){RAF=0;
   if(scrollY<innerHeight*1.4){const a=Math.max(.18,1-scrollY/(innerHeight*1.1)).toFixed(2);if(a!==EL._atm){EL._atm=a;document.documentElement.style.setProperty('--atm',a)}}
   // problem: one statement at a time
   const prob=el('prob','#problem');
-  if(!LITE&&inView(prob)){
+  if(false){
   const pp=secP(prob),L=PV||(PV=$$('#pvLines .pv-line')),N=L.length,fin=ease(seg(pp,.9,.98)),outL=ease(seg(pp,.83,.9));let act=0;
   const PB=EL.pb||(EL.pb=$$('#pvProg b'));
   L.forEach((e,i)=>{const a=.03+i*.205,t=seg(pp,a,a+.205),inn=ease(seg(t,0,.4)),out=i<N-1?ease(seg(t,.74,1)):outL;
@@ -210,7 +210,7 @@ function onFrame(){RAF=0;
   }
   // process: passport opens, then stamps
   const proc=el('proc','#process');
-  if(!LITE&&inView(proc)){const q=secP(proc),op=ease(seg(q,.02,.16));el('pp','#pp').style.setProperty('--open',op.toFixed(3));
+  if(false){const q=secP(proc),op=ease(seg(q,.02,.16));el('pp','#pp').style.setProperty('--open',op.toFixed(3));
   const q2=seg(q,.18,.94);setStage(q2<=0?-1:Math.min(4,Math.floor(q2*5)))}
   kick();
 }
@@ -313,7 +313,7 @@ $('#cbF').addEventListener('submit',e=>{e.preventDefault();const v=cbI.value.tri
   hashRoute();
   addEventListener('resize',()=>{clearTimeout(window.__rz);window.__rz=setTimeout(()=>{setStage(PS.act===-2?-1:PS.act);revState()},150)});
   dirty=true;kick();
-  if(LITE)flowMode();
+  flowMode();svcCards();
 })();
 
 /* film 3D tilt */
@@ -359,4 +359,14 @@ function flowMode(){
  const card=$('#pvc');if(card)io(card,()=>{if(pt)return;if(pi<0){pi=0;show(0)}pt=setInterval(()=>{pi=(pi+1)%5;show(pi);if(pi===3){clearInterval(dt);dt=setInterval(()=>{PVD+=3;const d=$('#pvcDays');if(d)d.textContent=PVD.toLocaleString('ru-RU')},120)}else clearInterval(dt)},2600)},()=>{clearInterval(pt);clearInterval(dt);pt=0});
  const pp=$('#pp');let st=0,si=-1;
  if(pp)io(pp,()=>{if(st)return;pp.classList.add('opened');const nx=()=>{si++;if(si>4)return;setStage(si);st=setTimeout(nx,1800)};st=setTimeout(nx,1100)},()=>{});
+}
+
+/* phones: services become swipeable cards, each with its own line drawing */
+function svcCards(){const ills=$$('#smWords .smw.ill'),rows=$$('#slist .srow');
+ rows.forEach((r,i)=>{if(!ills[i]||r.querySelector('.srow-ill'))return;const k=ills[i].cloneNode(true);k.className='srow-ill';r.prepend(k)});
+ const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('seen');io.unobserve(x.target)}}),{threshold:.5});rows.forEach(r=>io.observe(r));
+ // guide on phones: first 4 topics, then "show all"
+ const gl=$('#guide .glist');if(gl&&!gl.dataset.cut){gl.dataset.cut=1;const b=document.createElement('button');b.className='g-more';b.type='button';
+  b.textContent={he:'כל נושאי המדריך',ru:'Все темы гида',en:'All guide topics'}[document.documentElement.lang]||'All guide topics';
+  b.onclick=()=>{gl.classList.add('all');b.remove()};gl.after(b)}
 }
