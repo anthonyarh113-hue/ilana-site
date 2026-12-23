@@ -92,7 +92,7 @@ function buildPassport(){
   const st=S('steps');$('#stL').innerHTML='';$('#stR').innerHTML='';
   PS.els=st.map((s,i)=>{const P=STAMP_POS[i],d=document.createElement('div');d.className='stamp-el'+(i===4?' final':'');
     d.style.cssText=`left:${P.x}%;top:${P.y}%;width:${P.w}%;--r:${P.r}deg;color:var(--st${i+1})`;d.innerHTML=stampSVG(i,s[0]);$(P.p==='L'?'#stL':'#stR').appendChild(d);return d});
-    PS.act=-2;setStage(-1);
+    PS.act=-2;setStage(-1);buildTimeline();
 }
 function guilloche(){const c='rgba(140,110,70,.55)';let p='';
   for(let k=0;k<26;k++){let d='';for(let t=0;t<=360;t+=3){const a=t*Math.PI/180,r=120+18*Math.sin(7*a+k*.24)+10*Math.cos(13*a-k*.3);d+=(t?'L':'M')+(200+Math.cos(a)*r*(1+k*.012)).toFixed(1)+' '+(280+Math.sin(a)*r*(1+k*.012)).toFixed(1)}p+=`<path d="${d}Z"/>`}
@@ -146,7 +146,7 @@ let revOn=false,revPause=0,revAcc=0,revT=0,revLast=0;
 function revHold(ms){revPause=performance.now()+(ms||5000)}
 (function(){const tr=$('#revTrack');if(!tr||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
  ['pointerdown','touchstart','wheel','focusin'].forEach(e=>tr.addEventListener(e,()=>revHold(),{passive:true}));
- tr.addEventListener('mouseenter',()=>revHold(1e9));tr.addEventListener('mouseleave',()=>revHold(1200));
+ 
  new IntersectionObserver(es=>es.forEach(x=>{revOn=x.isIntersecting;if(revOn&&!revT){revLast=performance.now();revAcc=tr.scrollLeft;revT=requestAnimationFrame(step)}}),{threshold:.1}).observe(tr);
  function step(t){revT=0;if(!revOn)return;const dt=Math.min(64,t-revLast);revLast=t;
   if(t>revPause&&!document.documentElement.classList.contains('a-motion')){
@@ -370,3 +370,10 @@ function svcCards(){const ills=$$('#smWords .smw.ill'),rows=$$('#slist .srow');
   b.textContent={he:'כל נושאי המדריך',ru:'Все темы гида',en:'All guide topics'}[document.documentElement.lang]||'All guide topics';
   b.onclick=()=>{gl.classList.add('all');b.remove()};gl.after(b)}
 }
+
+/* "Путь": five stamps land one after another on a dashed line — no 3D, no scroll-linking */
+function buildTimeline(){const host=$('#process .prv');if(!host)return;let tl=$('#ptl');
+ if(!tl){tl=document.createElement('ol');tl.id='ptl';tl.className='ptl';host.appendChild(tl)}
+ const st=S('steps');tl.innerHTML='<i class="ptl-line" aria-hidden="true"><b></b></i>'+st.map((s,i)=>`<li style="--i:${i}"><div class="ptl-st" style="color:var(--st${i+1});--r:${[-8,6,-4,9,-6][i]}deg">${stampSVG(i,s[0]).replace(/filter="url\(#ink\)"/g,'')}</div><b>${s[0]}</b><p>${s[1]}</p></li>`).join('');
+ if(!tl.dataset.io){tl.dataset.io=1;new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){tl.classList.add('go');o.disconnect()}}),{threshold:.35}).observe(tl)}
+ else tl.classList.add('go')}
