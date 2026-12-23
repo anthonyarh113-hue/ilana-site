@@ -1,6 +1,6 @@
 /* ============================ APP ============================ */
 const PHONE='972528445721';
-const VIDEOS={he:['{{VID:ilana_he}}','{{POSTER:poster2_he}}'],ru:['{{VID:ilana_ru}}','{{POSTER:poster2_ru}}']};VIDEOS.en=VIDEOS.he; // Netlify: ['/vid/ilana_he.mp4','/img/poster_he.jpg']
+const PST=matchMedia('(max-width:760px)').matches?'{{POSTER:poster3_sq}}':'{{POSTER:poster3_wide}}';const VIDEOS={he:['{{VID:ilana_he}}',PST],ru:['{{VID:ilana_ru}}',PST]};VIDEOS.en=VIDEOS.he; // Netlify: ['/vid/ilana_he.mp4','/img/poster_he.jpg']
 let LANG='he';
 const FACE='{{IMG:face}}';
 const PROD=!!document.documentElement.dataset.base;
@@ -110,7 +110,7 @@ function setStage(a){
 }
 
 /* ---------------- reviews slider ---------------- */
-function renderPvc(){const C=PVC[LANG],el=$('#pvc');if(!el)return;
+function renderPvc(){const C=PVC[LANG],el=$('#pvc');if(!el)return;setTimeout(buildPcards,0);
   const ck='<svg viewBox="0 0 16 16"><path d="M3 8.5l3 3 7-7"/></svg>';
   el.innerHTML=`<div class="pvc-h"><span class="pvc-seal">IU</span><div><b>${C.org}</b><small class="ltr">${C.no}</small></div></div>
   <div class="pvc-b">
@@ -375,5 +375,15 @@ function svcCards(){const ills=$$('#smWords .smw.ill'),rows=$$('#slist .srow');
 function buildTimeline(){const host=$('#process .prv');if(!host)return;let tl=$('#ptl');
  if(!tl){tl=document.createElement('ol');tl.id='ptl';tl.className='ptl';host.appendChild(tl)}
  const st=S('steps');tl.innerHTML='<i class="ptl-line" aria-hidden="true"><b></b></i>'+st.map((s,i)=>`<li style="--i:${i}"><div class="ptl-st" style="color:var(--st${i+1});--r:${[-8,6,-4,9,-6][i]}deg">${stampSVG(i,s[0]).replace(/filter="url\(#ink\)"/g,'')}</div><b>${s[0]}</b><p>${s[1]}</p></li>`).join('');
- if(!tl.dataset.io){tl.dataset.io=1;new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){tl.classList.add('go');o.disconnect()}}),{threshold:.35}).observe(tl)}
+ if(!tl.dataset.io){tl.dataset.io=1;new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){tl.classList.add('go');o.disconnect()}}),{threshold:.12}).observe(tl);setTimeout(()=>{const r=tl.getBoundingClientRect();if(r.top<innerHeight)tl.classList.add('go')},2500)}
  else tl.classList.add('go')}
+
+/* "Знакомо?": four official-notice cards, a stamp lands on each as it appears */
+const PCL={ru:['Требуются документы','Отказано','Назначено собеседование','На рассмотрении'],he:['נדרשים מסמכים','נדחה','נקבע ראיון','בטיפול'],en:['Documents required','Refused','Interview scheduled','Under review']};
+function buildPcards(){const top=$('#problem .pv-top');if(!top)return;const C=PVC[LANG]||PVC.he,L=PCL[LANG]||PCL.he;
+ let g=$('#pcards');if(!g){g=document.createElement('div');g.id='pcards';g.className='pcards';top.after(g);const fin=$('#pvFinal');if(fin){fin.classList.add('pv-end');g.after(fin)}}
+ g.innerHTML=[0,1,2,3].map(i=>`<article class="pcard" style="--i:${i}"><header><span class="pc-seal">IU</span><span class="pc-org">${C.org}</span><span class="pc-no ltr">№ 2023-04${17+i*6}</span></header><p class="pc-t">${S('p'+(i+1)).replace(/<br>/g,' ')}</p><span class="pc-stamp pc-s${i}">${L[i]}</span></article>`).join('');
+ if(!g.dataset.io){g.dataset.io=1;const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.3,rootMargin:'0px 0px -6% 0px'});g._io=io}
+ $$('.pcard',g).forEach(c=>g._io.observe(c));const fin=$('#pvFinal');if(fin)new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){fin.classList.add('in');o.disconnect()}}),{threshold:.3}).observe(fin)}
+/* never land at the bottom on (re)load */
+try{if('scrollRestoration' in history)history.scrollRestoration='manual';if(!location.hash)addEventListener('load',()=>setTimeout(()=>{if(scrollY>innerHeight*1.5&&performance.now()<4000)scrollTo(0,0)},0))}catch(e){}

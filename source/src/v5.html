@@ -2125,6 +2125,75 @@ html.a-motion .ptl li,html.a-motion .ptl-st,html.a-motion .ptl-line b{transition
   .srow-ill svg{position:static!important;inset:auto!important;width:auto!important;height:100%!important;max-width:100%;aspect-ratio:4/3;overflow:hidden!important;filter:none!important}
 }
 
+/* ===================== v24 ===================== */
+/* nothing renders lazily (lazy rendering made the page jump and twitch) */
+#reviews,#faq,#contact,footer{content-visibility:visible!important;contain-intrinsic-size:none!important}
+/* video section is not zoomed (Safari + zoom + video = broken preview) */
+@media (min-width:761px){
+  main,footer{zoom:normal}
+  main>*:not(#film),footer{zoom:.85}
+  #film .wrap{max-width:min(1100px,92vw)}
+}
+/* video: the photo fills the frame exactly before play */
+.fframe:not(.playing) .fmain{width:100%!important;height:100%!important;object-fit:cover!important;object-position:50% 30%}
+@media (max-width:760px){.fframe{aspect-ratio:1/1!important}}
+
+/* "Знакомо?": notice cards */
+#problem #pvLines .pv-line,#problem .pvc,#problem .pv-prog{display:none!important}
+#problem #pvLines{display:none!important}
+#problem .pv{display:block!important}
+#problem .pv-top{justify-content:center;text-align:center;margin-bottom:clamp(22px,3vw,40px)}
+.pcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,24px);max-width:980px;margin-inline:auto}
+.pcard{position:relative;overflow:hidden;padding:clamp(18px,1.8vw,26px) clamp(18px,2vw,28px) clamp(56px,4.6vw,70px);border-radius:20px;background:var(--card);border:1px solid var(--line2);box-shadow:0 26px 60px -40px rgba(0,0,0,.7),inset 0 1px 0 var(--card-hi,rgba(255,255,255,.06));
+  opacity:0;transform:translate3d(0,22px,0);transition:opacity .7s calc(var(--i) * .12s) var(--ease),transform .8s calc(var(--i) * .12s) var(--ease)}
+.pcard::before{content:"";position:absolute;inset:0;background-image:url("{{IMG:tex_paper}}");background-size:520px;opacity:.12;pointer-events:none}
+html:not([data-theme=day]) .pcard::before{opacity:.06}
+.pcard.in{opacity:1;transform:none}
+.pcard header{position:relative;display:flex;align-items:center;gap:10px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px dashed var(--line2)}
+.pc-seal{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:500 11px/1 var(--serif);color:var(--acc);border:1px solid rgba(var(--acc-rgb),.5)}
+.pc-org{flex:1;min-width:0;font:600 10.5px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[lang=he] .pc-org{letter-spacing:.02em;font-size:12px}
+.pc-no{flex:none;font-size:11px;color:var(--dim);letter-spacing:.06em}
+.pc-t{position:relative;font-family:var(--serif);font-weight:400;font-size:clamp(19px,1.7vw,25px);line-height:1.25;color:var(--ink)}
+html[lang=he] .pc-t{font-weight:500}
+.pc-stamp{position:absolute;inset-inline-end:clamp(16px,1.8vw,24px);bottom:clamp(14px,1.4vw,20px);padding:6px 12px;border:2px solid currentColor;border-radius:8px;font:700 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--acc);
+  opacity:0;transform:rotate(-6deg) scale(1.9);transition:opacity .2s calc(var(--i) * .12s + .55s),transform .5s calc(var(--i) * .12s + .55s) cubic-bezier(.2,1.5,.4,1)}
+html[lang=he] .pc-stamp{letter-spacing:.03em;font-size:13px}
+.pc-s1{color:#c2553f}
+html[data-theme=day] .pc-stamp{color:#7a5230}html[data-theme=day] .pc-s1{color:#b0442f}
+.pcard.in .pc-stamp{opacity:.92;transform:rotate(-6deg) scale(1)}
+.pcard:nth-child(2n) .pc-stamp,.pcard:nth-child(2n).in .pc-stamp{--rr:5deg}
+.pcard:nth-child(2n).in .pc-stamp{transform:rotate(5deg) scale(1)}
+.pcard:nth-child(2n) .pc-stamp{transform:rotate(5deg) scale(1.9)}
+#problem .pv-end{position:relative!important;inset:auto!important;opacity:0;transform:translate3d(0,18px,0);transition:opacity .8s var(--ease),transform .8s var(--ease);display:flex;flex-direction:column;align-items:center;text-align:center;gap:18px;margin:clamp(30px,4vw,54px) auto 0;pointer-events:auto!important}
+#problem .pv-end.in{opacity:1;transform:none}
+#problem .pv-end p{font-size:clamp(22px,2.4vw,36px)!important;max-width:none!important}
+html.a-motion .pcard,html.a-motion .pc-stamp,html.a-motion #problem .pv-end{transition:none;opacity:1;transform:none}
+@media (max-width:760px){
+  .pcards{grid-template-columns:minmax(0,1fr);gap:12px}
+  .pcard{padding:15px 16px 50px;border-radius:18px}
+  .pc-t{font-size:17px}
+  .pc-org{font-size:9.5px}
+  .pc-stamp{font-size:10px;padding:5px 10px;bottom:13px}
+  #problem .pv-end p{font-size:20px!important}
+}
+
+/* phones: services as a compact vertical list (drawing left, text right) */
+@media (max-width:760px){
+  .slist{display:grid!important;grid-template-columns:minmax(0,1fr);overflow:visible!important;margin-inline:0!important;padding:0!important;gap:10px!important}
+  .slist .srow{flex:none!important;display:grid!important;grid-template-columns:82px minmax(0,1fr);column-gap:14px;align-items:start;padding:14px 14px 14px 12px!important;border-radius:18px}
+  html[dir=rtl] .slist .srow{padding:14px 12px 14px 14px!important}
+  .slist .srow>.srow-ill{grid-row:1/3;height:74px!important;margin:2px 0 0!important;width:82px!important}
+  .slist .srow h3{font-size:17px!important}
+  .slist .srow p{font-size:13px!important;margin-top:4px}
+  .slist .srow .smore{padding-top:8px}
+}
+
+/* FAQ: the chosen question lights up */
+.qbtn{transition:border-color .35s,box-shadow .35s,background .35s,color .35s}
+.qbtn.on,.qbtn[aria-expanded=true]{border-color:rgba(var(--acc-rgb),.75)!important;box-shadow:0 0 0 1px rgba(var(--acc-rgb),.35),0 0 34px -6px rgba(var(--acc-rgb),.55)!important;background:linear-gradient(120deg,rgba(var(--acc-rgb),.18),rgba(var(--acc-rgb),.05))!important;color:var(--ink)!important}
+.qbtn.on .qa,.qbtn[aria-expanded=true] .qa{color:var(--acc)}
+
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
 </head>
