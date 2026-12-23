@@ -1542,3 +1542,32 @@ html.a-motion .pcard,html.a-motion .pc-stamp,html.a-motion #problem .pv-end{tran
 .qbtn{transition:border-color .35s,box-shadow .35s,background .35s,color .35s}
 .qbtn.on,.qbtn[aria-expanded=true]{border-color:rgba(var(--acc-rgb),.75)!important;box-shadow:0 0 0 1px rgba(var(--acc-rgb),.35),0 0 34px -6px rgba(var(--acc-rgb),.55)!important;background:linear-gradient(120deg,rgba(var(--acc-rgb),.18),rgba(var(--acc-rgb),.05))!important;color:var(--ink)!important}
 .qbtn.on .qa,.qbtn[aria-expanded=true] .qa{color:var(--acc)}
+
+/* ===================== v25 — reviews belt + lighter layers ===================== */
+.rev-track{overflow:hidden!important;touch-action:pan-y;cursor:grab;gap:0!important;-webkit-user-select:none;user-select:none}
+.rev-track:active{cursor:grabbing}
+.rev-belt{display:flex;gap:18px;padding-inline-end:18px;width:max-content;will-change:transform;backface-visibility:hidden}
+
+@media (max-width:760px){.rev-belt{gap:12px;padding-inline-end:12px}}
+#revDots{display:none!important}
+.rev img,.rev svg{pointer-events:none}
+/* film grain: viewport-sized, not a 4x oversized layer */
+.atmos .grain{inset:0!important;transform:none!important}
+/* section-word arrival: opacity only (no repainting huge text) */
+.lit .sword,.lit .kword{animation:none!important;transition:opacity .9s var(--ease)}
+/* v25b — no always-running paint animations */
+.btn,.btn-p,.btn-g,.gold-btn,.fbig{animation:none!important}
+.btn-p::before,.btn-p::after{animation:none!important;opacity:0!important}
+.hero .btn-p::before{animation:ctaRing 2.6s cubic-bezier(.2,.6,.3,1) infinite!important;opacity:1!important}
+.btn-p:hover{background-position:100% 0}
+.fbig::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:1.5px solid rgba(var(--acc-rgb),.7);animation:ctaRing 2.6s cubic-bezier(.2,.6,.3,1) infinite;pointer-events:none}
+.av,.cb-head .av,[class*="av"]::before{animation-play-state:paused}
+#cb.open .av{animation-play-state:running}
+.cb-launch::after{animation:none!important}
+.fframe.playing .fbig::after{display:none}
+.fplay{animation:none!important}
+.vbub .av::after{animation:none!important;background:none!important;border-color:rgba(var(--acc-rgb),.6)!important;-webkit-mask:none!important;mask:none!important}
+.cb-launch::before{animation:none!important}
+/* video: the blurred backdrop video only exists while playing; glare without blend mode */
+.fframe:not(.playing) #fbg{display:none!important}
+.fglare{mix-blend-mode:normal!important;opacity:.6}

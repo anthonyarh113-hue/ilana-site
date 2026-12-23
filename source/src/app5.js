@@ -131,7 +131,8 @@ function renderReviews(){
   $('#revDots').innerHTML=list.map((_,i)=>`<button aria-label="${i+1}"></button>`).join('');
   $$('#revDots button').forEach((b,i)=>b.onclick=()=>goRev(i));
   const orig=[...tr.children];orig.forEach(c=>{const k=c.cloneNode(true);k.classList.add('cl');k.setAttribute('aria-hidden','true');tr.appendChild(k)});
-  tr.dataset.dir=LANG==='he'?'rtl':'ltr';tr.scrollLeft=0;requestAnimationFrame(revState);
+  const belt=document.createElement('div');belt.className='rev-belt';belt.append(...tr.children);tr.appendChild(belt);
+  tr.dataset.dir=LANG==='he'?'rtl':'ltr';requestAnimationFrame(revBelt);
 }
 function revCards(){return $$('#revTrack .rev:not(.cl)')}
 function revIdx(){const tr=$('#revTrack'),r=tr.getBoundingClientRect(),pad=parseFloat(getComputedStyle(tr).scrollPaddingInlineStart)||0,rtl=false;
@@ -139,22 +140,22 @@ function revIdx(){const tr=$('#revTrack'),r=tr.getBoundingClientRect(),pad=parse
 function goRev(i){const cs=revCards();i=clamp(i,0,cs.length-1);cs[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}
 function revState(){const i=revIdx(),cs=revCards(),tr=$('#revTrack');$$('#revDots button').forEach((b,k)=>b.classList.toggle('on',k===i));
   $('#rPrev').disabled=false;$('#rNext').disabled=false}
-$('#revTrack').addEventListener('scroll',()=>{clearTimeout(window.__rs);window.__rs=setTimeout(revState,60)},{passive:true});
-$('#rPrev').onclick=()=>{revHold();goRev(revIdx()-1)};$('#rNext').onclick=()=>{revHold();goRev((revIdx()+1)%revCards().length)};
-/* reviews drift slowly on their own; any touch, hover or click pauses them */
-let revOn=false,revPause=0,revAcc=0,revT=0,revLast=0;
-function revHold(ms){revPause=performance.now()+(ms||5000)}
-(function(){const tr=$('#revTrack');if(!tr||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
- ['pointerdown','touchstart','wheel','focusin'].forEach(e=>tr.addEventListener(e,()=>revHold(),{passive:true}));
- 
- new IntersectionObserver(es=>es.forEach(x=>{revOn=x.isIntersecting;if(revOn&&!revT){revLast=performance.now();revAcc=tr.scrollLeft;revT=requestAnimationFrame(step)}}),{threshold:.1}).observe(tr);
- function step(t){revT=0;if(!revOn)return;const dt=Math.min(64,t-revLast);revLast=t;
-  if(t>revPause&&!document.documentElement.classList.contains('a-motion')){
-   const half=tr.scrollWidth/2;if(Math.abs(revAcc-tr.scrollLeft)>2)revAcc=tr.scrollLeft;
-   revAcc+=dt*(innerWidth<760?.045:.05);if(revAcc>=half)revAcc-=half;tr.scrollLeft=revAcc}
-  else revAcc=tr.scrollLeft;
-  revT=requestAnimationFrame(step)}
-})();
+
+const cardW=()=>{const c=$('#revTrack .rev');return c?c.getBoundingClientRect().width+16:320};$('#rPrev').onclick=()=>revNudge(-cardW());$('#rNext').onclick=()=>revNudge(cardW());
+/* reviews: a belt moved by one GPU animation; drag or arrows nudge it, then it carries on */
+let RB=null;
+function revBelt(){const tr=$('#revTrack'),b=$('.rev-belt',tr);if(!b)return;if(RB)RB.cancel();
+ const half=b.scrollWidth/2,speed=innerWidth<760?34:42;
+ RB=b.animate([{transform:'translate3d(0,0,0)'},{transform:`translate3d(${-half}px,0,0)`}],{duration:half/speed*1000,iterations:Infinity,easing:'linear'});
+ if(matchMedia('(prefers-reduced-motion:reduce)').matches||document.documentElement.classList.contains('a-motion'))RB.pause();
+ RB._half=half}
+function revNudge(px){if(!RB)return;const d=RB.effect.getTiming().duration,h=RB._half;let t=(RB.currentTime+px/h*d)%d;if(t<0)t+=d;RB.currentTime=t}
+(function(){const tr=$('#revTrack');if(!tr)return;let x0=null,t0=0,rs=0;
+ tr.addEventListener('pointerdown',e=>{if(!RB)return;x0=e.clientX;t0=RB.currentTime;RB.pause();clearTimeout(rs);tr.setPointerCapture&&tr.setPointerCapture(e.pointerId)});
+ tr.addEventListener('pointermove',e=>{if(x0===null||!RB)return;const d=RB.effect.getTiming().duration;let t=(t0-(e.clientX-x0)/RB._half*d)%d;if(t<0)t+=d;RB.currentTime=t});
+ const up=()=>{if(x0===null)return;x0=null;rs=setTimeout(()=>RB&&RB.play(),1500)};tr.addEventListener('pointerup',up);tr.addEventListener('pointercancel',up);
+ new IntersectionObserver(es=>es.forEach(x=>{if(!RB)return;x.isIntersecting?(x0===null&&RB.play()):RB.pause()})).observe(tr);
+ addEventListener('resize',()=>{clearTimeout(window.__rb);window.__rb=setTimeout(revBelt,300)})})();
 
 /* ---------------- FAQ: chat with Ilana ---------------- */
 let faqTimer;
@@ -187,7 +188,7 @@ function onFrame(){RAF=0;
   if(scrollY===lastY&&!dirty)return;
   lastY=scrollY;dirty=false;
   const hdr=el('hdr','#hdr');if(scrollY>60)hdr.classList.add('solid');else if(scrollY<12)hdr.classList.remove('solid');
-  if(scrollY<innerHeight*1.4){const a=Math.max(.18,1-scrollY/(innerHeight*1.1)).toFixed(2);if(a!==EL._atm){EL._atm=a;document.documentElement.style.setProperty('--atm',a)}}
+  
   // problem: one statement at a time
   const prob=el('prob','#problem');
   if(false){
