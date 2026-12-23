@@ -1788,6 +1788,136 @@ html[dir=rtl] .glist a:hover b::after{transform:translateX(-4px)}
 .glist li:first-child a{border-color:rgba(var(--acc-rgb),.45)}
 @media (max-width:760px){.glist{grid-template-columns:1fr}.glist li:first-child{grid-column:auto}.glist b{font-size:19px}}
 
+/* ===================== v21 — performance + phone sizing ===================== */
+/* nothing on the page animates forever behind the content */
+.atmos .win,.atmos .win.w2{animation:none!important}
+.lit .sword,.lit .kword{animation:swordSheen 2.4s .1s var(--ease) both!important;filter:drop-shadow(0 0 22px rgba(var(--acc-rgb),.3))}
+.cb-launch{animation:none!important}.cb-launch::before{animation:none!important;background:none!important}
+.cm-glow{animation:none!important}
+/* no blur filters in transitions, no glass blur on moving cards */
+.pvs,.pvs.on,.stamp-el,.stamp-el.on{filter:none!important}
+.pvc,.a-badge,.rev,.hero-ph figcaption,.sm-card,.kform,.fc{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.pv-line,.pv-final{will-change:transform,opacity}
+/* reviews: free drift (no snapping) */
+.rev-track{scroll-snap-type:none!important;scroll-behavior:auto!important;direction:ltr}
+.rev-track[data-dir=rtl] .rev{direction:rtl}
+.rev{scroll-snap-align:none}
+
+/* phones: problem + process in normal flow, no pinning */
+@property --open{syntax:'<number>';inherits:true;initial-value:0}
+html.flow #problem,html.flow #process{height:auto}
+html.flow #problem .stage,html.flow #process .stage{position:relative;height:auto!important;overflow:visible}
+html.flow #problem .pv{padding-top:calc(54px + var(--swfs) * .9 + 8px);padding-bottom:54px}
+html.flow #process .prv{padding-top:calc(54px + var(--swfs) * .9 + 8px);padding-bottom:54px}
+html.flow #problem .stage>.sword,html.flow #process .stage>.sword{top:46px}
+html.flow .pv-prog{display:none}
+html.flow .pv-lines{height:auto;display:grid;gap:16px;margin-top:16px}
+html.flow .pv-line{position:relative;inset:auto;opacity:0;visibility:visible;transform:translate3d(0,18px,0);transition:opacity .7s var(--ease),transform .7s var(--ease);font-size:clamp(21px,6vw,26px);line-height:1.18;max-width:none;padding-inline-start:16px;border-inline-start:2px solid rgba(var(--acc-rgb),.45)}
+html.flow .pv-line.in{opacity:1;transform:none}
+html.flow .pv-final{position:relative;inset:auto;opacity:0;transform:translate3d(0,18px,0);transition:opacity .7s var(--ease),transform .7s var(--ease);pointer-events:auto;gap:18px;margin-top:10px}
+html.flow .pv-final.in{opacity:1;transform:none}
+html.flow .pv-final p{font-size:clamp(22px,6.4vw,28px);max-width:none}
+html.flow #problem .pvc{margin-top:26px}
+html.flow #process #pp{max-height:none}
+html.flow .pp{width:100%;transition:--open 1.4s var(--ease)}
+html.flow .pp.opened{--open:1}
+html.flow .pr-step{min-height:0;margin-top:12px}
+html.flow .ppnote{font-size:13px}
+
+@media (max-width:760px){
+  :root{--swfs:clamp(34px,10.5vw,50px)}
+  .sec{padding-top:54px;padding-bottom:54px}
+  #reviews{padding-top:64px}
+  .h2,.prv .h2{font-size:clamp(25px,7vw,30px);line-height:1.12}
+  .lead{font-size:15px;line-height:1.6}
+  .eyebrow{font-size:11px;letter-spacing:.16em}
+  html[lang=he] .eyebrow{font-size:12.5px;letter-spacing:.03em}
+  .hero .h1{font-size:clamp(30px,8.6vw,38px)}
+  /* about */
+  .agrid{gap:30px}
+  .a-media{width:78%;margin-inline:auto}
+  .a-media::before{inset:-10px -10px 10px 10px}
+  .a-photo{aspect-ratio:1/1.1}
+  .a-badge{position:relative;inset:auto;margin:-24px auto 0;width:max-content;max-width:92%;text-align:center;padding:12px 18px;border-radius:16px;z-index:2}
+  .a-badge b{font-size:18px}.a-badge small{font-size:12px}
+  .a-points li{font-size:14.5px;padding:12px 14px}
+  .a-prof-l a{font-size:12.5px;padding:7px 12px}
+  /* services */
+  .svc-head{gap:12px}
+  .srow{padding:18px 0!important}
+  .srow h3{font-size:20px;line-height:1.2}
+  html[lang=he] .srow h3{font-size:21px}
+  .srow p{font-size:14.5px;line-height:1.55}
+  /* process caption */
+  .pr-step b{font-size:21px}.pr-step p{font-size:14px}
+  /* reviews */
+  .rev{flex:0 0 min(80vw,320px);padding:22px 20px}
+  .rev q{font-size:14.5px;line-height:1.6}
+  .rev-track{padding-top:28px;gap:12px}
+  /* guide */
+  .glist{gap:10px}.glist a{padding:15px 16px;gap:5px;border-radius:16px}
+  .glist b{font-size:17px}.glist small{font-size:13px}
+  .guide .g-head{margin-bottom:22px}
+  /* FAQ */
+  .faqgrid button,.qbtn{font-size:14.5px;padding:13px 16px}
+  .qans p{font-size:14.5px;padding:4px 16px 16px}
+  /* contact + footer */
+  .kgrid{gap:18px}
+  footer{font-size:13.5px}
+}
+@media (max-width:380px){
+  :root{--swfs:clamp(30px,10vw,40px)}
+  .h2,.prv .h2{font-size:24px}
+  .hero .h1{font-size:29px}
+  .srow h3{font-size:18.5px}
+  .a-media{width:84%}
+}
+@media (max-width:760px){
+  .srow>div{padding-top:6px!important;padding-bottom:6px!important}
+  .srow p{margin-top:8px}.srow .smore{margin-top:10px}
+  .sgrid{gap:8px!important;margin-top:10px}
+}
+/* v21b — background is pre-blended: no live blend modes, nothing animating behind content */
+.atmos .base{animation:none!important}
+.atmos .grain{animation:none!important;mix-blend-mode:normal!important;opacity:.05!important}
+html:not([data-theme=day]) .atmos .grain{opacity:.07!important}
+.atmos .win,.atmos .win.w2{mix-blend-mode:normal!important;filter:none!important;opacity:1!important}
+.atmos .win::after,.atmos .win.w2::after{content:none!important;display:none!important}
+.atmos .win{background-image:url("{{IMG:win_night_w1}}")!important}
+.atmos .win.w2{background-image:url("{{IMG:win_night_w2}}")!important}
+html[data-theme=day] .atmos .win{background-image:url("{{IMG:win_day_w1}}")!important}
+html[data-theme=day] .atmos .win.w2{background-image:url("{{IMG:win_day_w2}}")!important}
+.atmos{contain:strict}
+/* v21c — headings stay on their two designed lines */
+#about .h2{font-size:clamp(30px,3.3vw,50px)}
+#process .prv .h2{font-size:clamp(28px,2.7vw,42px)}
+#film .h2{font-size:clamp(28px,3.2vw,50px)}
+@media (max-width:760px){
+  .hero .h1{font-size:clamp(26px,7.4vw,34px)}
+  #about .h2,#film .h2,#process .prv .h2{font-size:clamp(22px,6.2vw,28px)}
+  html.flow .pv-line{font-size:clamp(18px,5.2vw,23px)}
+  html.flow .pv-final p{font-size:clamp(20px,5.8vw,25px)}
+}
+@media (max-width:760px){
+  html[lang] .hero .h1{font-size:clamp(25px,7.1vw,33px)}
+  html[lang=he] .hero .h1{font-size:clamp(28px,8vw,36px)}
+  html[lang] .hero .h1 .ln{white-space:nowrap}
+  html[lang=en] .hero .h1{font-size:clamp(25px,7vw,32px)}
+}
+@media (min-width:761px){#problem .pv-final p{max-width:min(22ch,56vw)}}
+@media (max-width:760px){html[lang=en] #about .h2{font-size:clamp(21px,5.8vw,26px)}html.flow .pv-line{font-size:clamp(17px,4.9vw,22px)}}
+@media (min-width:1100px){html[lang=en] #about .h2{font-size:clamp(30px,2.9vw,46px)}}
+@media (min-width:761px){#problem .pv-final p{font-size:clamp(30px,3.5vw,58px);max-width:min(24ch,52vw)}}
+@media (max-width:760px){
+  .a-media::before{display:none}
+  .a-photo{outline:1px solid rgba(var(--acc-rgb),.32);outline-offset:7px}
+  .a-badge{margin:22px auto 0!important;padding:0!important;background:none!important;border:0!important;box-shadow:none!important;border-radius:0}
+  .a-badge::before,.a-badge::after{display:none!important}
+  .srow .smore{opacity:1!important;transform:none!important;pointer-events:auto!important}
+  .srow h3,.srow p{opacity:1!important}
+}
+@media (min-width:761px){html[lang=he] .pv-line{max-width:min(20ch,54vw)}.pv-line{max-width:min(18ch,54vw)}}
+
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
 </head>

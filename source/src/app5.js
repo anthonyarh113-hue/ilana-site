@@ -130,16 +130,31 @@ function renderReviews(){
   tr.innerHTML=list.map(r=>`<figure class="rev"><span class="stars">★★★★★</span><q>${r.q}</q><figcaption class="who">${REV_CFG.photos?`<img src="${AV[r.a]}" alt="" loading="lazy" width="50" height="50">`:`<span class="rv-ini" aria-hidden="true">${ini(r.n)}</span>`}<span><b>${r.n}</b><small><svg width="12" height="12" fill="currentColor"><use href="#i-fb"/></svg>${S('fbRec')}, ${r.d}</small></span></figcaption>${r.t&&trm[r.t]?`<span class="tr">${trm[r.t]}</span>`:''}</figure>`).join('');
   $('#revDots').innerHTML=list.map((_,i)=>`<button aria-label="${i+1}"></button>`).join('');
   $$('#revDots button').forEach((b,i)=>b.onclick=()=>goRev(i));
-  tr.scrollLeft=0;requestAnimationFrame(revState);
+  const orig=[...tr.children];orig.forEach(c=>{const k=c.cloneNode(true);k.classList.add('cl');k.setAttribute('aria-hidden','true');tr.appendChild(k)});
+  tr.dataset.dir=LANG==='he'?'rtl':'ltr';tr.scrollLeft=0;requestAnimationFrame(revState);
 }
-function revCards(){return $$('#revTrack .rev')}
-function revIdx(){const tr=$('#revTrack'),r=tr.getBoundingClientRect(),pad=parseFloat(getComputedStyle(tr).scrollPaddingInlineStart)||0,rtl=LANG==='he';
+function revCards(){return $$('#revTrack .rev:not(.cl)')}
+function revIdx(){const tr=$('#revTrack'),r=tr.getBoundingClientRect(),pad=parseFloat(getComputedStyle(tr).scrollPaddingInlineStart)||0,rtl=false;
   const edge=rtl?r.right-pad:r.left+pad;let best=0,bd=1e9;revCards().forEach((c,i)=>{const cr=c.getBoundingClientRect(),d=Math.abs((rtl?cr.right:cr.left)-edge);if(d<bd){bd=d;best=i}});return best}
 function goRev(i){const cs=revCards();i=clamp(i,0,cs.length-1);cs[i].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'})}
 function revState(){const i=revIdx(),cs=revCards(),tr=$('#revTrack');$$('#revDots button').forEach((b,k)=>b.classList.toggle('on',k===i));
-  const max=tr.scrollWidth-tr.clientWidth,sl=Math.abs(tr.scrollLeft);$('#rPrev').disabled=sl<4;$('#rNext').disabled=sl>max-4}
+  $('#rPrev').disabled=false;$('#rNext').disabled=false}
 $('#revTrack').addEventListener('scroll',()=>{clearTimeout(window.__rs);window.__rs=setTimeout(revState,60)},{passive:true});
-$('#rPrev').onclick=()=>goRev(revIdx()-1);$('#rNext').onclick=()=>goRev(revIdx()+1);
+$('#rPrev').onclick=()=>{revHold();goRev(revIdx()-1)};$('#rNext').onclick=()=>{revHold();goRev((revIdx()+1)%revCards().length)};
+/* reviews drift slowly on their own; any touch, hover or click pauses them */
+let revOn=false,revPause=0,revAcc=0,revT=0,revLast=0;
+function revHold(ms){revPause=performance.now()+(ms||5000)}
+(function(){const tr=$('#revTrack');if(!tr||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+ ['pointerdown','touchstart','wheel','focusin'].forEach(e=>tr.addEventListener(e,()=>revHold(),{passive:true}));
+ tr.addEventListener('mouseenter',()=>revHold(1e9));tr.addEventListener('mouseleave',()=>revHold(1200));
+ new IntersectionObserver(es=>es.forEach(x=>{revOn=x.isIntersecting;if(revOn&&!revT){revLast=performance.now();revAcc=tr.scrollLeft;revT=requestAnimationFrame(step)}}),{threshold:.1}).observe(tr);
+ function step(t){revT=0;if(!revOn)return;const dt=Math.min(64,t-revLast);revLast=t;
+  if(t>revPause&&!document.documentElement.classList.contains('a-motion')){
+   const half=tr.scrollWidth/2;if(Math.abs(revAcc-tr.scrollLeft)>2)revAcc=tr.scrollLeft;
+   revAcc+=dt*(innerWidth<760?.032:.042);if(revAcc>=half)revAcc-=half;tr.scrollLeft=revAcc}
+  else revAcc=tr.scrollLeft;
+  revT=requestAnimationFrame(step)}
+})();
 
 /* ---------------- FAQ: chat with Ilana ---------------- */
 let faqTimer;
@@ -167,26 +182,25 @@ const EL={};function el(k,s){return EL[k]||(EL[k]=$(s))}
 const LITE=matchMedia('(max-width:760px),(prefers-reduced-motion:reduce)').matches;
 let lastY=-1,dirty=true,lastW=innerWidth;addEventListener('resize',()=>{if(innerWidth!==lastW||!LITE){lastW=innerWidth;dirty=true;SR=null}});
 function inView(e){const r=e.getBoundingClientRect();return r.bottom>-50&&r.top<innerHeight+50}
-function onFrame(){
-  if(scrollY===lastY&&!dirty){requestAnimationFrame(onFrame);return}
+let RAF=0;function kick(){if(!RAF)RAF=requestAnimationFrame(onFrame)}addEventListener('scroll',kick,{passive:true});addEventListener('resize',()=>{dirty=true;kick()});
+function onFrame(){RAF=0;
+  if(scrollY===lastY&&!dirty)return;
   lastY=scrollY;dirty=false;
   const hdr=el('hdr','#hdr');if(scrollY>60)hdr.classList.add('solid');else if(scrollY<12)hdr.classList.remove('solid');
-  if(scrollY<innerHeight*1.4)document.documentElement.style.setProperty('--atm',Math.max(.18,1-scrollY/(innerHeight*1.1)).toFixed(3));
+  if(scrollY<innerHeight*1.4){const a=Math.max(.18,1-scrollY/(innerHeight*1.1)).toFixed(2);if(a!==EL._atm){EL._atm=a;document.documentElement.style.setProperty('--atm',a)}}
   // problem: one statement at a time
   const prob=el('prob','#problem');
-  if(inView(prob)){
-  const pp=secP(prob),L=PV||(PV=$$('#pvLines .pv-line')),N=L.length,fin=ease(seg(pp,.86,.97));let act=0;
+  if(!LITE&&inView(prob)){
+  const pp=secP(prob),L=PV||(PV=$$('#pvLines .pv-line')),N=L.length,fin=ease(seg(pp,.9,.98)),outL=ease(seg(pp,.83,.9));let act=0;
   const PB=EL.pb||(EL.pb=$$('#pvProg b'));
-  L.forEach((e,i)=>{const a=.03+i*.205,t=seg(pp,a,a+.205),inn=ease(seg(t,0,.4)),out=i<N-1?ease(seg(t,.74,1)):fin;
+  L.forEach((e,i)=>{const a=.03+i*.205,t=seg(pp,a,a+.205),inn=ease(seg(t,0,.4)),out=i<N-1?ease(seg(t,.74,1)):outL;
     if(inn>.5&&out<.5)act=i;const o=inn*(1-out);
     e.style.opacity=o.toFixed(3);e.style.visibility=o<.01?'hidden':'visible';
     e.style.transform=`translate3d(0,${((1-inn)*70-out*50).toFixed(1)}px,0)`;
-    if(!LITE)e.style.filter=o>.98||o<.01?'none':`blur(${((1-inn)*6+out*8).toFixed(2)}px)`;
-    e.style.clipPath=`inset(${(out*10).toFixed(1)}% 0 ${((1-inn)*100).toFixed(1)}% 0)`;
     if(PB[i])PB[i].style.transform=`scaleX(${seg(t,0,.8).toFixed(3)})`});
   const pst=fin>.5?4:act;if(pst!==PVA){PVA=pst;$$('#pvc .pvs').forEach((s,i)=>s.classList.toggle('on',i===pst));$('#pvc')&&$('#pvc').classList.toggle('pvfin',pst===4)}
   if(pst===3){const n=performance.now();if(n-PVT>90){PVT=n;PVD++;const d=$('#pvcDays');if(d)d.textContent=PVD.toLocaleString('ru-RU')}}
-  const pf=el('pf','#pvFinal');pf.style.opacity=fin;pf.style.transform=`translate3d(0,${((1-fin)*50).toFixed(1)}px,0)`;if(!LITE)pf.style.filter=fin>.98||fin<.01?'none':`blur(${((1-fin)*6).toFixed(2)}px)`;pf.style.pointerEvents=fin>.5?'auto':'none';
+  const pf=el('pf','#pvFinal');pf.style.opacity=fin;pf.style.transform=`translate3d(0,${((1-fin)*50).toFixed(1)}px,0)`;pf.style.pointerEvents=fin>.5?'auto':'none';
   }
   // services: active row nearest viewport centre
   const svc=el('svc','#services');
@@ -196,9 +210,9 @@ function onFrame(){
   }
   // process: passport opens, then stamps
   const proc=el('proc','#process');
-  if(inView(proc)){const q=secP(proc),op=ease(seg(q,.02,.16));el('pp','#pp').style.setProperty('--open',op.toFixed(3));
+  if(!LITE&&inView(proc)){const q=secP(proc),op=ease(seg(q,.02,.16));el('pp','#pp').style.setProperty('--open',op.toFixed(3));
   const q2=seg(q,.18,.94);setStage(q2<=0?-1:Math.min(4,Math.floor(q2*5)))}
-  requestAnimationFrame(onFrame);
+  kick();
 }
 
 /* ---------------- overlays ---------------- */
@@ -298,7 +312,8 @@ $('#cbF').addEventListener('submit',e=>{e.preventDefault();const v=cbI.value.tri
   const c=getConsent();if(c){applyConsent(c);startPopups()}else setTimeout(()=>$('#ck').classList.add('show'),1200);
   hashRoute();
   addEventListener('resize',()=>{clearTimeout(window.__rz);window.__rz=setTimeout(()=>{setStage(PS.act===-2?-1:PS.act);revState()},150)});
-  requestAnimationFrame(onFrame);
+  dirty=true;kick();
+  if(LITE)flowMode();
 })();
 
 /* film 3D tilt */
@@ -334,3 +349,14 @@ document.addEventListener('click',e=>{const a=e.target.closest&&e.target.closest
   $('#cmOvl').classList.add('sent');sess.lead=1;try{sessionStorage.setItem('iu',JSON.stringify(sess))}catch(e){}f.reset()});
  $$('#cmF input').forEach(i=>i.addEventListener('input',()=>{i.closest('.fld')?.classList.remove('err');i.closest('.consent')?.classList.remove('err')}));
  setTimeout(()=>{if(sess.lead||sess.cmAuto||$('.ovl.open')||$('#cb').classList.contains('open')||filmPlaying)return;sess.cmAuto=1;try{sessionStorage.setItem('iu',JSON.stringify(sess))}catch(e){}openCm('auto')},5000)})();
+
+/* phones: problem + process play in normal flow (no pinning), driven by time when visible */
+function flowMode(){
+ const prob=$('#problem'),proc=$('#process');document.documentElement.classList.add('flow');
+ const io=(e,on,off)=>new IntersectionObserver(es=>es.forEach(x=>x.isIntersecting?on():off&&off()),{threshold:.25}).observe(e);
+ $$('#pvLines .pv-line,#pvFinal').forEach(l=>new IntersectionObserver((es,o)=>es.forEach(x=>{if(x.isIntersecting){l.classList.add('in');o.disconnect()}}),{threshold:.4}).observe(l));
+ let pi=-1,pt=0,dt=0;const show=i=>{$$('#pvc .pvs').forEach((s,k)=>s.classList.toggle('on',k===i));const c=$('#pvc');c&&c.classList.toggle('pvfin',i===4)};
+ const card=$('#pvc');if(card)io(card,()=>{if(pt)return;if(pi<0){pi=0;show(0)}pt=setInterval(()=>{pi=(pi+1)%5;show(pi);if(pi===3){clearInterval(dt);dt=setInterval(()=>{PVD+=3;const d=$('#pvcDays');if(d)d.textContent=PVD.toLocaleString('ru-RU')},120)}else clearInterval(dt)},2600)},()=>{clearInterval(pt);clearInterval(dt);pt=0});
+ const pp=$('#pp');let st=0,si=-1;
+ if(pp)io(pp,()=>{if(st)return;pp.classList.add('opened');const nx=()=>{si++;if(si>4)return;setStage(si);st=setTimeout(nx,1800)};st=setTimeout(nx,1100)},()=>{});
+}
