@@ -263,9 +263,19 @@ CMT = {
  'he': ('קביעת פגישת ייעוץ', 'השאירו פרטים — אחזור אליכם ביום העבודה הקרוב.', 'שם', 'טלפון / וואטסאפ', 'אני מסכים/ה ל<a href="/#privacy">מדיניות הפרטיות</a> ולקבלת הודעה בוואטסאפ לגבי הפנייה', 'שלחו בקשה', 'תודה, הבקשה התקבלה. אחזור אליכם בהקדם.'),
  'ru': ('Запись на консультацию', 'Оставьте контакты — я свяжусь с вами в ближайший рабочий день.', 'Имя', 'Телефон / WhatsApp', 'Согласен(на) с <a href="/ru/#privacy">политикой конфиденциальности</a> и на сообщение в WhatsApp по заявке', 'Отправить заявку', 'Спасибо, заявка принята. Скоро свяжусь с вами.'),
  'en': ('Book a consultation', 'Leave your details — I’ll get back to you the next business day.', 'Name', 'Phone / WhatsApp', 'I agree to the <a href="/en/#privacy">Privacy Policy</a> and to a WhatsApp message about my request', 'Send request', 'Thank you, request received. I’ll be in touch soon.')}
+def svc_tracking():
+    ga, px = CFG.get('ga4', ''), CFG.get('pixel', '')
+    return ('<script>(function(){var c={};try{c=JSON.parse(localStorage.getItem("iu_consent")||"{}")}catch(e){}'
+            'window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};'
+            'gtag("consent","default",{analytics_storage:"denied",ad_storage:"denied",ad_user_data:"denied",ad_personalization:"denied"});'
+            'gtag("consent","update",{analytics_storage:c.an?"granted":"denied",ad_storage:c.mk?"granted":"denied",ad_user_data:c.mk?"granted":"denied",ad_personalization:c.mk?"granted":"denied"});'
+            + (f'if(c.an||c.mk){{var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id={ga}";document.head.appendChild(s);gtag("js",new Date());gtag("config","{ga}")}}' if ga else '')
+            + (f'if(c.mk){{!function(f,b,e,v,n,t,s){{if(f.fbq)return;n=f.fbq=function(){{n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)}};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","{px}");fbq("track","PageView")}}' if px else '')
+            + '})();</script>')
+
 def svc_modal(l, topic):
     t, s, n, p, c, go, ok = CMT[l]
-    return f"""<div class="sm-ovl" id="smo" role="dialog" aria-modal="true" aria-labelledby="smoT" hidden><div class="sm-box"><button class="sm-x" aria-label="close">×</button>
+    return svc_tracking() + f"""<div class="sm-ovl" id="smo" role="dialog" aria-modal="true" aria-labelledby="smoT" hidden><div class="sm-box"><button class="sm-x" aria-label="close">×</button>
 <h2 id="smoT">{t}</h2><p>{s}</p><form id="smoF" novalidate><input type="text" name="bot-field" class="hp" tabindex="-1" autocomplete="off">
 <label>{n}<input name="name" required autocomplete="name"></label><label>{p}<input name="phone" type="tel" inputmode="tel" required autocomplete="tel"></label>
 <label class="cc"><input type="checkbox" name="consent" required><span>{c}</span></label><button class="btn" type="submit">{go}</button></form><p class="ok" hidden>{ok}</p></div></div>
@@ -279,7 +289,7 @@ var bad=!f.name.value.trim()||ph.length<9||!f.consent.checked;f.classList.toggle
 var d={{'form-name':'lead',name:f.name.value.trim(),phone:f.phone.value.trim(),topic:{json.dumps(topic,ensure_ascii=False)},source:'service-page',lang:'{l}',page:location.pathname,consent_service:'yes',consent_ts:new Date().toISOString(),consent_text_ver:'2026-11-18'}};
 d.subject='Заявка с сайта · страница услуги · '+d.name+' '+d.phone+' · {l.upper()}';
 fetch('/',{{method:'POST',headers:{{'Content-Type':'application/x-www-form-urlencoded'}},body:new URLSearchParams(d).toString()}}).catch(function(){{}});
-try{{gtag('event','generate_lead',{{source:'service-page'}});fbq&&fbq('track','Lead')}}catch(_){{}}f.hidden=true;o.querySelector('.ok').hidden=false}})}})();</script>"""
+try{{gtag('event','generate_lead',{{source:'service-page'}})}}catch(_){{}}try{{window.fbq&&fbq('track','Lead')}}catch(_){{}}f.hidden=true;o.querySelector('.ok').hidden=false}})}})();</script>"""
 
 WA = 'https://wa.me/' + CFG['phone_intl'].replace('+', '').replace('-', '')
 for s in SERVICES:
