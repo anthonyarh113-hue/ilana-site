@@ -186,6 +186,13 @@ GLABEL = {
         'end': 'Гражданство и ПМЖ', 'partners': 'Пары без брака', 'kids': 'Дети партнёра', 'appeal': 'Обжалование отказа', 'stop': 'Развод, смерть, насилие'},
  'en': {'marriage': 'Complete guide for spouses', 'stages': 'Stages & timeline', 'docs': 'Documents', 'interview': 'Ministry interview', 'renew': 'Permit renewal',
         'end': 'Citizenship & residency', 'partners': 'Common-law partners', 'kids': 'Partner’s children', 'appeal': 'Appealing a refusal', 'stop': 'Separation, death, violence'}}
+FT_H = {'he': ('תחומי עיסוק', 'מדריכים'), 'ru': ('Направления практики', 'Гиды'), 'en': ('Practice areas', 'Guides')}
+def footer_topics(l):
+    sv = ''.join(f'<a href="{svc_url(o, l)}">{o[l]["h1"].split(":")[0]}</a>' for o in SERVICES if o['kind'] == 'service')
+    gd = ''.join(f'<a href="{svc_url(o, l)}">{GLABEL[l][o["key"]]}</a>' for o in SERVICES if o['kind'] == 'guide' and o['key'] in GLABEL[l])
+    return (f'<nav class="flinks ftop" aria-label="{FT_H[l][0]}"><p class="h6" role="heading" aria-level="3">{FT_H[l][0]}</p>{sv}</nav>'
+            f'<nav class="flinks ftop" aria-label="{FT_H[l][1]}"><p class="h6" role="heading" aria-level="3">{FT_H[l][1]}</p>{gd}</nav>')
+
 def guides_home(l):
     H = HUB[l]
     items = ''.join(f'<li><a href="{svc_url(SVC_BY[k], l)}"><b>{GLABEL[l][k]}</b><small>{SVC_BY[k][l]["facts"][0]}</small></a></li>' for k in HUB_ORDER)
@@ -206,7 +213,7 @@ for v in ('ilana_he', 'ilana_ru'):
 for l in LANGS:
     ana = {'ga4': CFG.get('ga4', ''), 'pixel': CFG.get('pixel', ''), 'ads': CFG.get('google_ads', '')}
     h = tpl.replace('{{I18N}}', i18n).replace('{{APP}}', 'window.SVC_URL=' + json.dumps(SVC_URL) + ';window.ANALYTICS=' + json.dumps(ana) + ';\n' + app)
-    h = h.replace('{{GUIDES}}', guides_home(l))
+    h = h.replace('{{GUIDES}}', guides_home(l)).replace('{{FTOPICS}}', footer_topics(l))
     h = assets(h)
     h = re.sub(r'<html lang="he" dir="rtl" data-theme="night">',
                f'<html lang="{l}" dir="{"rtl" if l == "he" else "ltr"}" data-theme="night" data-base="{URL}">', h)
@@ -459,3 +466,36 @@ for f in ('favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'icon-512.png
 if CFG.get('google_site_verification'):
     pass  # added as meta by hand if needed
 print('done ->', OUT)
+
+
+# ---- SEO length pass: titles <= 60, descriptions <= 160 (audit 2026-12-28) ----
+def _fit_title(t):
+    import html as _h
+    s = _h.unescape(t)
+    for sep in (' | ', ' — '):
+        while len(s) > 60 and sep in s:
+            s = s.rsplit(sep, 1)[0]
+    return _h.escape(s, quote=False) if len(s) >= 25 else t
+
+def _fit_desc(d):
+    import html as _h, re as _re
+    s = _h.unescape(d)
+    if len(s) <= 160: return d
+    cut = s[:160]
+    m = max(cut.rfind('. '), cut.rfind('? '), cut.rfind('! '))
+    if m >= 90: s = cut[:m + 1]
+    else:
+        m = max(cut.rfind(', '), cut.rfind(' — '), cut.rfind(': '))
+        s = (cut[:m] if m >= 90 else cut[:cut.rfind(' ')]).rstrip(' ,—:') + '.'
+    return _h.escape(s)
+
+def _seo_pass(root):
+    import re as _re, pathlib as _pl
+    for f in _pl.Path(root).rglob('*.html'):
+        h = f.read_text(encoding='utf-8'); o = h
+        h = _re.sub(r'<title>(.*?)</title>', lambda m: f'<title>{_fit_title(m.group(1))}</title>', h, count=1, flags=_re.S)
+        h = _re.sub(r'(<meta (?:property|name)="(?:og|twitter):title" content=")([^"]*)(")', lambda m: m.group(1) + _fit_title(m.group(2)) + m.group(3), h)
+        h = _re.sub(r'(<meta (?:name="description"|property="og:description"|name="twitter:description") content=")([^"]*)(")', lambda m: m.group(1) + _fit_desc(m.group(2)) + m.group(3), h)
+        if h != o: f.write_text(h, encoding='utf-8')
+
+_seo_pass(OUT if 'OUT' in globals() else os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'site'))

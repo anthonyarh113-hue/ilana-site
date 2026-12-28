@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Graduated Procedure Lawyer in Israel — Adv. Ilana Unger</title>
-<meta name="description" content="Adv. Ilana Unger specialises in Israel’s graduated procedure: status for a foreign spouse or partner of an Israeli — documents, Ministry of Interior interview, renewals and appeals. English, Hebrew, Russian.">
+<meta name="description" content="Adv. Ilana Unger specialises in Israel’s graduated procedure: status for a foreign spouse or partner of an Israeli — documents, Ministry of Interior interview.">
 <link rel="canonical" href="https://ilanaungerlaw.com/en/">
 <link rel="alternate" hreflang="he" href="https://ilanaungerlaw.com/">
 <link rel="alternate" hreflang="ru" href="https://ilanaungerlaw.com/ru/">
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Adv. Ilana Unger">
 <meta property="og:title" content="Graduated Procedure Lawyer in Israel — Adv. Ilana Unger">
-<meta property="og:description" content="Adv. Ilana Unger specialises in Israel’s graduated procedure: status for a foreign spouse or partner of an Israeli — documents, Ministry of Interior interview, renewals and appeals. English, Hebrew, Russian.">
+<meta property="og:description" content="Adv. Ilana Unger specialises in Israel’s graduated procedure: status for a foreign spouse or partner of an Israeli — documents, Ministry of Interior interview.">
 <meta property="og:url" content="https://ilanaungerlaw.com/en/">
 <meta property="og:image" content="https://ilanaungerlaw.com/og-en.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -25,7 +25,7 @@
 <meta property="og:locale:alternate" content="ru_RU">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Graduated Procedure Lawyer in Israel — Adv. Ilana Unger">
-<meta name="twitter:description" content="Adv. Ilana Unger specialises in Israel’s graduated procedure: status for a foreign spouse or partner of an Israeli — documents, Ministry of Interior interview, renewals and appeals. English, Hebrew, Russian.">
+<meta name="twitter:description" content="Adv. Ilana Unger specialises in Israel’s graduated procedure: status for a foreign spouse or partner of an Israeli — documents, Ministry of Interior interview.">
 <meta name="twitter:image" content="https://ilanaungerlaw.com/og-en.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32">
@@ -1390,9 +1390,9 @@ footer{color:var(--mut);font-size:14.5px;padding:50px 0 40px;position:relative}
 footer::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.28));pointer-events:none}
 html[data-theme=day] footer::before{background:linear-gradient(180deg,transparent,rgba(255,255,255,.35))}
 footer .fin{position:relative;grid-template-columns:1.3fr 1fr 1fr;gap:34px 40px;border-top:1px solid rgba(var(--acc-rgb),.3)}
-footer .fin h6{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
-html[lang=he] footer .fin h6{letter-spacing:.04em;font-size:14px}
-html[data-theme=day] footer .fin h6{color:#6d4a26}
+footer .fin  .h6{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+html[lang=he] footer .fin  .h6{letter-spacing:.04em;font-size:14px}
+html[data-theme=day] footer .fin  .h6{color:#6d4a26}
 .fdisc{color:var(--mut);max-width:420px;line-height:1.6}
 footer .fin .lic{font-family:var(--sans);font-size:13px;color:var(--mut);margin-top:10px}
 .flinks,.fcontact{display:flex;flex-direction:column;align-items:flex-start;gap:9px;justify-content:flex-start}
@@ -2260,6 +2260,13 @@ html.a-motion .pcard,html.a-motion .pc-stamp,html.a-motion #problem .pv-end{tran
 html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl] .pcard svg text.t{direction:rtl;unicode-bidi:plaintext;letter-spacing:0}
 @media (min-width:1000px){#about .h2{font-size:clamp(28px,2.4vw,38px);text-wrap:balance}}
 .svc-head,.svc-head>div{text-align:center;justify-content:center;margin-inline:auto}
+/* footer topic links (internal linking) */
+@media (min-width:1001px){footer .fin{grid-template-columns:1.25fr repeat(4,minmax(0,1fr));gap:30px 34px}}
+@media (min-width:640px) and (max-width:1000px){footer .fin{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer .ftop a{display:block;font-size:13px;line-height:1.45;padding:4px 0;opacity:.82;text-decoration:none;color:inherit}
+footer .ftop a:hover{opacity:1;color:var(--acc)}
+@media (max-width:639px){footer .ftop{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}footer .ftop .h6{grid-column:1/-1}}
+.a11y-p .h6{font-weight:700;font-size:13px;margin:0 0 10px}
 
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
@@ -2500,8 +2507,9 @@ html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl
   <div class="wrap fin">
     <div class="fbrand"><a href="#top" class="logo"><b data-i18n="logo">Ilana Unger</b><small data-i18n="logoSub">Law Office</small></a>
       <p class="fdisc" data-i18n="disc">Information on this site is general and is not legal advice.</p><p class="lic" data-i18n="fLic">Adv. Ilana Unger — licensed attorney, member of the Israel Bar Association, license No. 88986</p></div>
-    <nav class="flinks" aria-label="Legal"><h6 data-i18n="fLegalH">Legal</h6><button data-legal="privacy" data-i18n="fPriv">Privacy Policy</button><button data-legal="cookies" data-i18n="fCookP">Cookie Policy</button><button data-cookie-settings data-i18n="fCook">Cookie settings</button><button data-legal="accessibility" data-i18n="fAcc">Accessibility Statement</button><button data-legal="terms" data-i18n="fTerms">Terms of Use</button></nav>
-    <div class="fcontact"><h6 data-i18n="fContH">Contact</h6><a href="https://wa.me/972528445721" target="_blank" rel="noopener" data-wa>WhatsApp</a><a href="tel:+972528445721" class="ltr">052-8445721</a><a href="mailto:ilana.unger.law@gmail.com" class="ltr">ilana.unger.law@gmail.com</a><a href="https://instagram.com/ilana.unger.law" target="_blank" rel="noopener" class="ltr">@ilana.unger.law</a><a href="https://www.linkedin.com/in/ilana-unger-7841a62a3/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prLi">LinkedIn</span></a><a href="https://aic.org.il/lawyers/adv-ilana-unger/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prAic">AIC · Association for International Couples</span></a><a href="https://pravoisrael.us/team/ilana-unger-2/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prPr">Profile at Pravo Israel</span></a></div>
+    <nav class="flinks ftop" aria-label="Practice areas"><p class="h6" role="heading" aria-level="3">Practice areas</p><a href="/en/graduated-procedure-spouses/">Graduated Procedure</a><a href="/en/common-law-partners-status/">Status for common-law partners</a><a href="/en/interview-preparation/">Ministry of Interior interview preparation</a><a href="/en/appeal-refusal/">Appealing a Ministry of Interior refusal</a><a href="/en/complex-cases/">Complex status cases</a><a href="/en/lasting-power-of-attorney/">Lasting power of attorney & guardianship</a></nav><nav class="flinks ftop" aria-label="Guides"><p class="h6" role="heading" aria-level="3">Guides</p><a href="/en/graduated-procedure-stages-timeline/">Stages & timeline</a><a href="/en/graduated-procedure-documents/">Documents</a><a href="/en/graduated-procedure-permit-renewal/">Permit renewal</a><a href="/en/citizenship-after-graduated-procedure/">Citizenship & residency</a><a href="/en/children-graduated-procedure/">Partner’s children</a><a href="/en/graduated-procedure-termination/">Separation, death, violence</a></nav>
+    <nav class="flinks" aria-label="Legal"><p class="h6" role="heading" aria-level="3" data-i18n="fLegalH">Legal</p><button data-legal="privacy" data-i18n="fPriv">Privacy Policy</button><button data-legal="cookies" data-i18n="fCookP">Cookie Policy</button><button data-cookie-settings data-i18n="fCook">Cookie settings</button><button data-legal="accessibility" data-i18n="fAcc">Accessibility Statement</button><button data-legal="terms" data-i18n="fTerms">Terms of Use</button></nav>
+    <div class="fcontact"><p class="h6" role="heading" aria-level="3" data-i18n="fContH">Contact</p><a href="https://wa.me/972528445721" target="_blank" rel="noopener" data-wa>WhatsApp</a><a href="tel:+972528445721" class="ltr">052-8445721</a><a href="mailto:ilana.unger.law@gmail.com" class="ltr">ilana.unger.law@gmail.com</a><a href="https://instagram.com/ilana.unger.law" target="_blank" rel="noopener" class="ltr">@ilana.unger.law</a><a href="https://www.linkedin.com/in/ilana-unger-7841a62a3/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prLi">LinkedIn</span></a><a href="https://aic.org.il/lawyers/adv-ilana-unger/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prAic">AIC · Association for International Couples</span></a><a href="https://pravoisrael.us/team/ilana-unger-2/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prPr">Profile at Pravo Israel</span></a></div>
     <div class="fbot"><span>© 2026 Ilana Unger Law Office</span><span data-i18n="fRights">All rights reserved</span></div>
   </div>
 </footer>
@@ -2526,7 +2534,7 @@ html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl
 </div>
 <!-- accessibility -->
 <button class="a11y-b" id="a11yB" aria-label="Accessibility"><svg viewBox="0 0 24 24"><path d="M12 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm8 6.5-5.5.9V13l2 8h-2.1L12.7 14h-1.4l-1.7 7H7.5l2-8V9.4L4 8.5l.3-1.7 7.7 1.2 7.7-1.2.3 1.7Z"/></svg></button>
-<div class="a11y-p" id="a11yP" role="dialog"><h6 data-i18n="a11y">Accessibility</h6><div class="g">
+<div class="a11y-p" id="a11yP" role="dialog"><p class="h6" role="heading" aria-level="3" data-i18n="a11y">Accessibility</p><div class="g">
   <button data-a="t1" data-i18n="aBig">Larger text</button><button data-a="t-1" data-i18n="aSmall">Smaller text</button><button data-a="contrast" data-i18n="aContrast">High contrast</button><button data-a="links" data-i18n="aLinks">Highlight links</button><button data-a="motion" data-i18n="aMotion">Stop animations</button><button data-a="font" data-i18n="aFont">Readable font</button><button data-a="reset" data-i18n="aReset" style="grid-column:1/-1">Reset</button>
 </div><button class="st" data-legal="accessibility" data-i18n="aStatement">Accessibility Statement</button></div>
 <!-- chatbot -->
@@ -2703,9 +2711,9 @@ en:{org:'Population and Immigration Authority',no:'Case No. 2023-0417',
 /* ---------- legal documents — v2 (Amendment 13 / IS 5568 / §30A / Bar advertising rules)
    Placeholders in [square brackets] must be filled by Ilana before launch. ---------- */
 const OFFICE={
- he:{name:'עו״ד אילנה אונגר',lic:'מ.ר. [מספר רישיון]',addr:'[כתובת המשרד]'},
- ru:{name:'адвокат Илана Унгер',lic:'лицензия № [номер]',addr:'[адрес офиса]'},
- en:{name:'Adv. Ilana Unger',lic:'Bar licence No. [number]',addr:'[office address]'}
+ he:{name:'עו״ד אילנה אונגר',lic:'מ.ר. 88986',addr:'ישראל'},
+ ru:{name:'адвокат Илана Унгер',lic:'лицензия № 88986',addr:'Израиль'},
+ en:{name:'Adv. Ilana Unger',lic:'Bar licence No. 88986',addr:'Israel'}
 };
 const MAIL='ilana.unger.law@gmail.com',TEL='052-8445721';
 const LEGAL={

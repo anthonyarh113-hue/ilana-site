@@ -1,9 +1,9 @@
 /* ---------- legal documents — v2 (Amendment 13 / IS 5568 / §30A / Bar advertising rules)
    Placeholders in [square brackets] must be filled by Ilana before launch. ---------- */
 const OFFICE={
- he:{name:'עו״ד אילנה אונגר',lic:'מ.ר. [מספר רישיון]',addr:'[כתובת המשרד]'},
- ru:{name:'адвокат Илана Унгер',lic:'лицензия № [номер]',addr:'[адрес офиса]'},
- en:{name:'Adv. Ilana Unger',lic:'Bar licence No. [number]',addr:'[office address]'}
+ he:{name:'עו״ד אילנה אונגר',lic:'מ.ר. 88986',addr:'ישראל'},
+ ru:{name:'адвокат Илана Унгер',lic:'лицензия № 88986',addr:'Израиль'},
+ en:{name:'Adv. Ilana Unger',lic:'Bar licence No. 88986',addr:'Israel'}
 };
 const MAIL='ilana.unger.law@gmail.com',TEL='052-8445721';
 const LEGAL={

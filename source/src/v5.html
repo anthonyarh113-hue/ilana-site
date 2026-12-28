@@ -1362,9 +1362,9 @@ footer{color:var(--mut);font-size:14.5px;padding:50px 0 40px;position:relative}
 footer::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.28));pointer-events:none}
 html[data-theme=day] footer::before{background:linear-gradient(180deg,transparent,rgba(255,255,255,.35))}
 footer .fin{position:relative;grid-template-columns:1.3fr 1fr 1fr;gap:34px 40px;border-top:1px solid rgba(var(--acc-rgb),.3)}
-footer .fin h6{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
-html[lang=he] footer .fin h6{letter-spacing:.04em;font-size:14px}
-html[data-theme=day] footer .fin h6{color:#6d4a26}
+footer .fin  .h6{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+html[lang=he] footer .fin  .h6{letter-spacing:.04em;font-size:14px}
+html[data-theme=day] footer .fin  .h6{color:#6d4a26}
 .fdisc{color:var(--mut);max-width:420px;line-height:1.6}
 footer .fin .lic{font-family:var(--sans);font-size:13px;color:var(--mut);margin-top:10px}
 .flinks,.fcontact{display:flex;flex-direction:column;align-items:flex-start;gap:9px;justify-content:flex-start}
@@ -2232,6 +2232,13 @@ html.a-motion .pcard,html.a-motion .pc-stamp,html.a-motion #problem .pv-end{tran
 html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl] .pcard svg text.t{direction:rtl;unicode-bidi:plaintext;letter-spacing:0}
 @media (min-width:1000px){#about .h2{font-size:clamp(28px,2.4vw,38px);text-wrap:balance}}
 .svc-head,.svc-head>div{text-align:center;justify-content:center;margin-inline:auto}
+/* footer topic links (internal linking) */
+@media (min-width:1001px){footer .fin{grid-template-columns:1.25fr repeat(4,minmax(0,1fr));gap:30px 34px}}
+@media (min-width:640px) and (max-width:1000px){footer .fin{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer .ftop a{display:block;font-size:13px;line-height:1.45;padding:4px 0;opacity:.82;text-decoration:none;color:inherit}
+footer .ftop a:hover{opacity:1;color:var(--acc)}
+@media (max-width:639px){footer .ftop{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}footer .ftop .h6{grid-column:1/-1}}
+.a11y-p .h6{font-weight:700;font-size:13px;margin:0 0 10px}
 
 </style>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500});</script>
@@ -2472,8 +2479,9 @@ html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl
   <div class="wrap fin">
     <div class="fbrand"><a href="#top" class="logo"><b data-i18n="logo"></b><small data-i18n="logoSub"></small></a>
       <p class="fdisc" data-i18n="disc"></p><p class="lic" data-i18n="fLic"></p></div>
-    <nav class="flinks" aria-label="Legal"><h6 data-i18n="fLegalH"></h6><button data-legal="privacy" data-i18n="fPriv"></button><button data-legal="cookies" data-i18n="fCookP"></button><button data-cookie-settings data-i18n="fCook"></button><button data-legal="accessibility" data-i18n="fAcc"></button><button data-legal="terms" data-i18n="fTerms"></button></nav>
-    <div class="fcontact"><h6 data-i18n="fContH"></h6><a href="https://wa.me/972528445721" target="_blank" rel="noopener" data-wa>WhatsApp</a><a href="tel:+972528445721" class="ltr">052-8445721</a><a href="mailto:ilana.unger.law@gmail.com" class="ltr">ilana.unger.law@gmail.com</a><a href="https://instagram.com/ilana.unger.law" target="_blank" rel="noopener" class="ltr">@ilana.unger.law</a><a href="https://www.linkedin.com/in/ilana-unger-7841a62a3/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prLi"></span></a><a href="https://aic.org.il/lawyers/adv-ilana-unger/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prAic"></span></a><a href="https://pravoisrael.us/team/ilana-unger-2/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prPr"></span></a></div>
+    {{FTOPICS}}
+    <nav class="flinks" aria-label="Legal"><p class="h6" role="heading" aria-level="3" data-i18n="fLegalH"></p><button data-legal="privacy" data-i18n="fPriv"></button><button data-legal="cookies" data-i18n="fCookP"></button><button data-cookie-settings data-i18n="fCook"></button><button data-legal="accessibility" data-i18n="fAcc"></button><button data-legal="terms" data-i18n="fTerms"></button></nav>
+    <div class="fcontact"><p class="h6" role="heading" aria-level="3" data-i18n="fContH"></p><a href="https://wa.me/972528445721" target="_blank" rel="noopener" data-wa>WhatsApp</a><a href="tel:+972528445721" class="ltr">052-8445721</a><a href="mailto:ilana.unger.law@gmail.com" class="ltr">ilana.unger.law@gmail.com</a><a href="https://instagram.com/ilana.unger.law" target="_blank" rel="noopener" class="ltr">@ilana.unger.law</a><a href="https://www.linkedin.com/in/ilana-unger-7841a62a3/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prLi"></span></a><a href="https://aic.org.il/lawyers/adv-ilana-unger/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prAic"></span></a><a href="https://pravoisrael.us/team/ilana-unger-2/" target="_blank" rel="me noopener" class="fprof"><span data-i18n="prPr"></span></a></div>
     <div class="fbot"><span>© 2026 Ilana Unger Law Office</span><span data-i18n="fRights"></span></div>
   </div>
 </footer>
@@ -2498,7 +2506,7 @@ html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl
 </div>
 <!-- accessibility -->
 <button class="a11y-b" id="a11yB" aria-label="Accessibility"><svg viewBox="0 0 24 24"><path d="M12 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4Zm8 6.5-5.5.9V13l2 8h-2.1L12.7 14h-1.4l-1.7 7H7.5l2-8V9.4L4 8.5l.3-1.7 7.7 1.2 7.7-1.2.3 1.7Z"/></svg></button>
-<div class="a11y-p" id="a11yP" role="dialog"><h6 data-i18n="a11y"></h6><div class="g">
+<div class="a11y-p" id="a11yP" role="dialog"><p class="h6" role="heading" aria-level="3" data-i18n="a11y"></p><div class="g">
   <button data-a="t1" data-i18n="aBig"></button><button data-a="t-1" data-i18n="aSmall"></button><button data-a="contrast" data-i18n="aContrast"></button><button data-a="links" data-i18n="aLinks"></button><button data-a="motion" data-i18n="aMotion"></button><button data-a="font" data-i18n="aFont"></button><button data-a="reset" data-i18n="aReset" style="grid-column:1/-1"></button>
 </div><button class="st" data-legal="accessibility" data-i18n="aStatement"></button></div>
 <!-- chatbot -->

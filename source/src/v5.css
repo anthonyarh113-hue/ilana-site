@@ -711,9 +711,9 @@ footer{color:var(--mut);font-size:14.5px;padding:50px 0 40px;position:relative}
 footer::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent,rgba(0,0,0,.28));pointer-events:none}
 html[data-theme=day] footer::before{background:linear-gradient(180deg,transparent,rgba(255,255,255,.35))}
 footer .fin{position:relative;grid-template-columns:1.3fr 1fr 1fr;gap:34px 40px;border-top:1px solid rgba(var(--acc-rgb),.3)}
-footer .fin h6{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
-html[lang=he] footer .fin h6{letter-spacing:.04em;font-size:14px}
-html[data-theme=day] footer .fin h6{color:#6d4a26}
+footer .fin  .h6{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:12px}
+html[lang=he] footer .fin  .h6{letter-spacing:.04em;font-size:14px}
+html[data-theme=day] footer .fin  .h6{color:#6d4a26}
 .fdisc{color:var(--mut);max-width:420px;line-height:1.6}
 footer .fin .lic{font-family:var(--sans);font-size:13px;color:var(--mut);margin-top:10px}
 .flinks,.fcontact{display:flex;flex-direction:column;align-items:flex-start;gap:9px;justify-content:flex-start}
@@ -1581,3 +1581,10 @@ html.a-motion .pcard,html.a-motion .pc-stamp,html.a-motion #problem .pv-end{tran
 html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl] .pcard svg text.t{direction:rtl;unicode-bidi:plaintext;letter-spacing:0}
 @media (min-width:1000px){#about .h2{font-size:clamp(28px,2.4vw,38px);text-wrap:balance}}
 .svc-head,.svc-head>div{text-align:center;justify-content:center;margin-inline:auto}
+/* footer topic links (internal linking) */
+@media (min-width:1001px){footer .fin{grid-template-columns:1.25fr repeat(4,minmax(0,1fr));gap:30px 34px}}
+@media (min-width:640px) and (max-width:1000px){footer .fin{grid-template-columns:repeat(2,minmax(0,1fr))}}
+footer .ftop a{display:block;font-size:13px;line-height:1.45;padding:4px 0;opacity:.82;text-decoration:none;color:inherit}
+footer .ftop a:hover{opacity:1;color:var(--acc)}
+@media (max-width:639px){footer .ftop{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}footer .ftop .h6{grid-column:1/-1}}
+.a11y-p .h6{font-weight:700;font-size:13px;margin:0 0 10px}

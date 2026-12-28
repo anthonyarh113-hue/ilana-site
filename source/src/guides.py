@@ -337,7 +337,7 @@ GUIDES = [
     ('Что будет, если второй родитель не отвечает?', 'У него есть шесть месяцев на ответ на уведомление заказным письмом. Если ответа нет — считается, что возражений нет.'),
     ('Что будет, если второй родитель против?', 'Если он возражает против переезда ребёнка в Израиль, ребёнок не получит статус в рамках процедуры. В такой ситуации стоит обсудить возможные юридические пути.')]},
   'en': {'slug': 'children-graduated-procedure',
-   'title': 'Children of a Foreign Partner in Israel’s Graduated Procedure',
+   'title': 'Foreign Partner’s Children in Israel’s Graduated Procedure',
    'desc': 'How a foreign partner’s minor children join the graduated procedure: the other parent’s position, 6 months to respond, custody for children over 15. Under procedures 5.2.0008 and 5.2.0009.',
    'h1': 'Children of the Foreign Partner in the Procedure',
    'lead': 'If the foreign partner has children from a previous relationship, they can join the procedure — but there are extra conditions, the most important being the other parent’s position.',
