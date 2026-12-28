@@ -2455,10 +2455,10 @@ html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl
         <p hidden><label>Don't fill: <input name="bot-field"></label></p>
         <div class="kf-h"><a class="ki kf-wa" href="https://wa.me/972528445721" target="_blank" rel="noopener" data-wa data-track="contact_whatsapp" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a><b data-i18n="formH"></b></div>
         <div class="kf-grid">
-          <label class="fld"><span><span data-i18n="fName"></span> <i>*</i></span><input name="name" autocomplete="name" required></label>
-          <label class="fld"><span><span data-i18n="fPhone"></span> <i>*</i></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required dir="ltr"></label>
+          <label class="fld"><span><span data-i18n="fName"></span> <i>*</i></span><input name="name" maxlength="80" autocomplete="name" required></label>
+          <label class="fld"><span><span data-i18n="fPhone"></span> <i>*</i></span><input name="phone" maxlength="20" type="tel" inputmode="tel" autocomplete="tel" required dir="ltr"></label>
           <label class="fld full"><span><span data-i18n="fTopic"></span> <i>*</i></span><select name="topic" required><option value="" data-i18n="o0"></option><option data-i18n="o1"></option><option data-i18n="o2"></option><option data-i18n="o3"></option><option data-i18n="o4"></option></select></label>
-          <label class="fld full"><span><span data-i18n="fMsg"></span> <em>(<span data-i18n="opt"></span>)</em></span><textarea name="message" aria-describedby="fSens"></textarea><small class="fhint" id="fSens" data-i18n="fSens"></small></label>
+          <label class="fld full"><span><span data-i18n="fMsg"></span> <em>(<span data-i18n="opt"></span>)</em></span><textarea name="message" maxlength="2000" aria-describedby="fSens"></textarea><small class="fhint" id="fSens" data-i18n="fSens"></small></label>
         </div>
         <label class="consent"><input type="checkbox" name="consent" required><span data-i18n="fConsent"></span></label>
         <label class="consent mkt"><input type="checkbox" name="marketing" value="yes"><span data-i18n="fMkt"></span></label>
@@ -2513,8 +2513,8 @@ html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl
       <form id="cmF" novalidate>
         <input type="text" name="bot-field" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
         <div class="cm-grid">
-          <label class="fld"><span><span data-i18n="fName"></span> <i>*</i></span><input name="name" autocomplete="name" required></label>
-          <label class="fld"><span><span data-i18n="fPhone"></span> <i>*</i></span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required></label>
+          <label class="fld"><span><span data-i18n="fName"></span> <i>*</i></span><input name="name" maxlength="80" autocomplete="name" required></label>
+          <label class="fld"><span><span data-i18n="fPhone"></span> <i>*</i></span><input name="phone" maxlength="20" type="tel" inputmode="tel" autocomplete="tel" required></label>
           <label class="fld full"><span><span data-i18n="fTopic"></span></span><select name="topic"><option value="" data-i18n="o0"></option><option data-i18n="o1"></option><option data-i18n="o2"></option><option data-i18n="o3"></option><option data-i18n="o4"></option></select></label>
         </div>
         <label class="consent"><input type="checkbox" name="consent" required><span data-i18n="fConsent"></span></label>
@@ -2530,7 +2530,7 @@ html[dir=rtl] .ptl-st svg text.t,html[dir=rtl] .stamp-el svg text.t,html[dir=rtl
   <div class="cb-h"><span class="mono" aria-hidden="true">IU</span><div><b data-i18n="cbN"></b><small data-i18n="cbS"></small></div><button class="x" id="cbX" aria-label="close"></button></div>
   <div class="cb-b" id="cbB"></div>
   <p class="cb-disc" data-i18n="cbDisc"></p>
-  <form class="cb-f" id="cbF"><input id="cbI" autocomplete="off"><button type="submit" aria-label="send"><svg viewBox="0 0 24 24"><path d="M3 20.5 21 12 3 3.5v6.6L15 12 3 13.9z"/></svg></button></form>
+  <form class="cb-f" id="cbF"><input id="cbI" maxlength="200" autocomplete="off"><button type="submit" aria-label="send"><svg viewBox="0 0 24 24"><path d="M3 20.5 21 12 3 3.5v6.6L15 12 3 13.9z"/></svg></button></form>
 </div>
 
 <script>

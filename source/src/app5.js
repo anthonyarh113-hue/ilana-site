@@ -274,7 +274,7 @@ async function sendLead(data){data['form-name']='lead';data.lang=LANG;data.page=
   try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()})}catch(e){}
   track('generate_lead',{source:data.source,lead_lang:LANG,topic:data.topic||''})}
 const validPhone=v=>v.replace(/\D/g,'').length>=9;
-$('#leadForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target,name=f.name.value.trim(),phone=f.phone.value.trim();let bad=false;
+$('#leadForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(f['bot-field']&&f['bot-field'].value)return;const name=f.name.value.trim(),phone=f.phone.value.trim();let bad=false;
   [['name',!name],['phone',!validPhone(phone)],['topic',!f.topic.value]].forEach(([k,b])=>{f[k].closest('.fld').classList.toggle('err',b);if(b)bad=true});
   $('.consent',f).classList.toggle('err',!f.consent.checked);if(!f.consent.checked)bad=true;
   if(bad){const er=$('.err',f);er&&er.scrollIntoView({behavior:'smooth',block:'center'});return}
@@ -287,18 +287,19 @@ const cb=$('#cb'),cbB=$('#cbB'),cbI=$('#cbI');let chat={step:0},chatStarted=fals
 function openChat(){cb.classList.add('open');$('#cbL').classList.add('open-state');$('#cbTip').classList.remove('show');$('.dotn')&&$('.dotn').remove();if(!chatStarted){chatStarted=true;startChat()}}
 $('#cbL').onclick=()=>cb.classList.contains('open')?cb.classList.remove('open'):openChat();
 $('#cbX').onclick=()=>cb.classList.remove('open');
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function add(html,who){const m=document.createElement('div');m.className='msg '+who;m.innerHTML=html;cbB.appendChild(m);cbB.scrollTop=1e6;return m}
 function bot(html,cb2){const ty=add('<span class="typing"><i></i><i></i><i></i></span>','bot');ty.style.padding='0';setTimeout(()=>{ty.style.padding='';ty.innerHTML=html;cbB.scrollTop=1e6;cb2&&cb2()},800)}
 function startChat(){chat={step:1};bot(S('b1'),()=>{const o=document.createElement('div');o.className='opts';o.innerHTML=['o1','o2','o3','o4'].map(k=>`<button>${S(k)}</button>`).join('');cbB.appendChild(o);cbB.scrollTop=1e6;
-  $$('button',o).forEach(b=>b.onclick=()=>{o.remove();chat.topic=b.textContent;add(b.textContent,'me');chat.step=2;bot(S('b2'))})})}
-$('#cbF').addEventListener('submit',e=>{e.preventDefault();const v=cbI.value.trim();if(!v)return;cbI.value='';
-  if(chat.step<=1){chat.topic=v;add(v,'me');chat.step=2;bot(S('b2'));return}
-  if(chat.step===2){chat.name=v;add(v,'me');chat.step=3;cbI.type='tel';bot(S('b3').replace('{n}',v)+'<br>'+S('bPriv'));return}
-  if(chat.step===3){add(v,'me');if(!validPhone(v)){bot(S('bErr'));return}chat.phone=v;chat.step=4;cbI.type='text';
+  $$('button',o).forEach(b=>b.onclick=()=>{o.remove();chat.topic=b.textContent;add(esc(b.textContent),'me');chat.step=2;bot(S('b2'))})})}
+$('#cbF').addEventListener('submit',e=>{e.preventDefault();const v=cbI.value.trim().slice(0,200);if(!v)return;const ve=esc(v);cbI.value='';
+  if(chat.step<=1){chat.topic=v;add(ve,'me');chat.step=2;bot(S('b2'));return}
+  if(chat.step===2){chat.name=v;add(ve,'me');chat.step=3;cbI.type='tel';bot(S('b3').replace('{n}',ve)+'<br>'+S('bPriv'));return}
+  if(chat.step===3){add(ve,'me');if(!validPhone(v)){bot(S('bErr'));return}chat.phone=v;chat.step=4;cbI.type='text';
     sendLead({name:chat.name,phone:v,topic:chat.topic||'',source:'chat',consent_service:'chat-notice',consent_ts:new Date().toISOString(),consent_text_ver:'2026-11-18'});
     bot(S('b4'),()=>{const o=document.createElement('div');o.className='opts';o.style.flexDirection='column';o.style.alignItems='stretch';
       o.innerHTML=`<a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(chat.name,chat.topic)}" data-track="contact_whatsapp"><svg class="ico" fill="#fff"><use href="#i-wa"/></svg>${S('okWa')}</a><a class="btn btn-g" href="tel:+${PHONE}" data-track="contact_phone"><svg class="ico" fill="currentColor"><use href="#i-ph"/></svg>${S('call')} · <span class="ltr">052-8445721</span></a>`;cbB.appendChild(o);cbB.scrollTop=1e6});return}
-  add(v,'me');bot(S('b4'))});
+  add(ve,'me');bot(S('b4'))});
 (function(){const tip=$('#cbTip');let closed=false;
   $('#cbTipX').addEventListener('click',e=>{e.stopPropagation();closed=true;tip.classList.remove('show')});
   tip.addEventListener('click',()=>openChat());
