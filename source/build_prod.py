@@ -158,7 +158,7 @@ def office_node():
          'name': 'Ilana Unger Law Office', 'alternateName': ['משרד עורכת הדין אילנה אונגר', 'Адвокатская контора Иланы Унгер', 'Adv. Ilana Unger'],
          'url': f'{URL}/', 'telephone': CFG['phone_intl'], 'email': CFG['email'],
          'image': f'{URL}/assets/img/ilana_full.webp', 'logo': f'{URL}/apple-touch-icon.png',
-         'founder': {'@id': f'{URL}/#ilana'}, 'areaServed': {'@type': 'Country', 'name': 'Israel'},
+         'founder': {'@id': f'{URL}/#ilana'}, 'areaServed': {'@type': 'Country', 'name': 'Israel'}, 'address': {'@type': 'PostalAddress', 'addressCountry': 'IL'}, 'priceRange': '₪₪',
          'availableLanguage': ['Hebrew', 'Russian', 'English'], 'knowsAbout': KNOWS['en'],
          'sameAs': CFG['same_as'],
          'contactPoint': {'@type': 'ContactPoint', 'telephone': CFG['phone_intl'], 'contactType': 'customer service',
@@ -305,7 +305,7 @@ for s in SERVICES:
         d, u = s[l], UI[l]
         url = URL + paths[l]
         D = I18N[l]
-        langs = ''.join(f'<a href="{paths[x]}" hreflang="{x}" lang="{x}"{" aria-current=\"page\"" if x == l else ""}>{x.upper()}</a>' for x in LANGS)
+        langs = ''.join(f'<a href="{paths[x]}" hreflang="{x}" lang="{x}"{" aria-current=\"page\"" if x == l else ""}>{x.upper()}</a>' for x in LANGS if x != 'en' or l == 'en')
         secs = ''.join(f'<section><h2>{h2}</h2>{body}</section>' for h2, body in d['sections'])
         faqh = ''.join(f'<details><summary>{q}</summary><p>{a}</p></details>' for q, a in d['faq'])
         H = HUB[l]
