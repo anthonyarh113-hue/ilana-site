@@ -176,7 +176,7 @@ def office_node():
 def person_node():
     return {'@type': 'Person', '@id': f'{URL}/#ilana', 'name': 'Ilana Unger', 'alternateName': ['אילנה אונגר', 'Илана Унгер'],
             'jobTitle': 'Attorney, member of the Israel Bar Association', 'worksFor': {'@id': f'{URL}/#office'},
-            'image': f'{URL}/assets/img/ilana_full.webp', 'knowsLanguage': ['he', 'ru', 'en'], 'knowsAbout': KNOWS['en'],
+            'image': f'{URL}/assets/img/ilana_full.webp', 'knowsLanguage': ['he', 'ru', 'en'], 'memberOf': {'@type': 'Organization', 'name': 'Israel Bar Association', 'alternateName': 'לשכת עורכי הדין בישראל', 'url': 'https://www.israelbar.org.il'}, 'hasCredential': {'@type': 'EducationalOccupationalCredential', 'credentialCategory': 'license', 'name': 'Israeli attorney license No. 88986', 'recognizedBy': {'@type': 'Organization', 'name': 'Israel Bar Association'}}, 'knowsAbout': KNOWS['en'],
             'sameAs': CFG['same_as'], 'url': f'{URL}/'}
 
 GLABEL = {
