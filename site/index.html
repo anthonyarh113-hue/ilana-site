@@ -3191,8 +3191,12 @@ async function sendLead(data){data['form-name']='lead';data.lang=LANG;data.page=
   const src={form:'טופס',chat:'צ׳אט'}[data.source]||data.source;
   data.subject=`Заявка с сайта · ${{chat:'чат',popup:'всплывающее окно',modal:'кнопка консультации'}[data.source]||'форма'} · ${data.name||''} ${data.phone||''} · ${LANG.toUpperCase()}`.replace(/\s+/g,' ').trim();
   try{const u=new URLSearchParams(location.search);['utm_source','utm_medium','utm_campaign','utm_term','utm_content'].forEach(k=>u.get(k)&&(data[k]=u.get(k)))}catch(e){}
-  try{await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()})}catch(e){}
+  const post=()=>fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()}).then(r=>r.ok).catch(()=>false);
+  let ok=await post();if(!ok){await new Promise(r=>setTimeout(r,1500));ok=await post()}
+  if(!ok){try{const q=JSON.parse(LS.get('iu_q')||'[]');q.push(data);LS.set('iu_q',JSON.stringify(q.slice(-5)))}catch(e){}}
   track('generate_lead',{source:data.source,lead_lang:LANG,topic:data.topic||''})}
+/* resend requests that could not be sent last time */
+setTimeout(()=>{let q=[];try{q=JSON.parse(LS.get('iu_q')||'[]')}catch(e){}if(!q.length)return;LS.set('iu_q','[]');q.forEach(d=>fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(d).toString()}).then(r=>{if(!r.ok)throw 0}).catch(()=>{try{const k=JSON.parse(LS.get('iu_q')||'[]');k.push(d);LS.set('iu_q',JSON.stringify(k.slice(-5)))}catch(e){}}))},4000);
 const validPhone=v=>v.replace(/\D/g,'').length>=9;
 $('#leadForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(f['bot-field']&&f['bot-field'].value)return;const name=f.name.value.trim(),phone=f.phone.value.trim();let bad=false;
   [['name',!name],['phone',!validPhone(phone)],['topic',!f.topic.value]].forEach(([k,b])=>{f[k].closest('.fld').classList.toggle('err',b);if(b)bad=true});
