@@ -302,7 +302,7 @@ $('#cbF').addEventListener('submit',e=>{e.preventDefault();const v=cbI.value.tri
 (function(){const tip=$('#cbTip');let closed=false;
   $('#cbTipX').addEventListener('click',e=>{e.stopPropagation();closed=true;tip.classList.remove('show')});
   tip.addEventListener('click',()=>openChat());
-  const pulse=()=>{if(closed||cb.classList.contains('open')||$('.ovl.open')||$('#ck').classList.contains('show'))return;tip.classList.add('show');setTimeout(()=>tip.classList.remove('show'),innerWidth<640?5000:8000)};
+  const pulse=()=>{if(closed||cb.classList.contains('open')||$('.ovl.open')||$('#ck')?.classList.contains('show'))return;tip.classList.add('show');setTimeout(()=>tip.classList.remove('show'),innerWidth<640?5000:8000)};
   setTimeout(pulse,14000);setInterval(pulse,45000)})();
 
 /* ---------------- init ---------------- */
