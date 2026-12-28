@@ -461,6 +461,7 @@ for f in ('favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'icon-512.png
     if (ROOT / 'brand' / f).exists():
         shutil.copy(ROOT / 'brand' / f, OUT / f)
 (OUT / f"{CFG['indexnow_key']}.txt").write_text(CFG['indexnow_key'])
+(OUT / '6bf794c686184941a0e04e4de5dc3a57.txt').write_text('6bf794c686184941a0e04e4de5dc3a57')  # OpenSEO IndexNow key
 (OUT / '.well-known').mkdir(exist_ok=True)
 (OUT / '.well-known/security.txt').write_text(f'Contact: mailto:{CFG["email"]}\nPreferred-Languages: he, ru, en\nExpires: {(datetime.date.today()+datetime.timedelta(days=365)).isoformat()}T00:00:00Z\n')
 if CFG.get('google_site_verification'):
